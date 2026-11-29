@@ -1,0 +1,29 @@
+name: Weekly exam calendar check
+
+on:
+  schedule:
+    - cron: '30 5 * * 1'   # Monday 09:00 Tehran
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only print the report (1) or send it (0)'
+        default: '1'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check data/exams/exam-data.json and report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_REVIEW_CHAT_ID }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || '0' }}
+        run: node scripts/check-exams.mjs
