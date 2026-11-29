@@ -1,5 +1,5 @@
 {
- "_readme": "Single source for telc and Goethe exam dates in Türkiye used by danrc.com (/post/telc-tr, /post/goethe-tr, /services/german-exam-calendar-turkey). OSD is NOT kept here. telc rows: [date, city, district, format, time, fee_EUR, status(open|few|full|ask), seats_left|null, last_change_date]; levels a2,b1,b2,c1h=C1 Hochschule,pflege=Pflege B1-B2. Full sessions stay listed with status full. goethe rows: [date, city(ist|ank|izm|gaz), format(pap|dig), time, fee_TRY, module_fee_TRY, flag('ex' express or ''), book_to_date, status, modules]. Goethe deadline = book_to from goethe.de (about 7-10 days before the exam). telc: registration follows the centre's status; last_change_date is only the last day to change level/date. Edit \"updated\" on every change.",
+ "_readme": "Single source for telc and Goethe exam dates in Türkiye used by danrc.com (/post/telc-tr, /post/goethe-tr, /services/german-exam-calendar-turkey). OSD is NOT kept here. telc rows: [date, city, district, format, time, fee_EUR, status(open|few|full|ask), seats_left|null, last_change_date]; levels a2,b1,b2,c1h=C1 Hochschule,pflege=Pflege B1-B2. Full sessions stay listed with status full. goethe rows: [date, city(ist|ank|izm|gaz), format(pap|dig), time, fee_TRY, module_fee_TRY, flag('ex' express or ''), book_to_date, status]. Goethe deadline = book_to from goethe.de (about 7-10 days before the exam). telc: registration follows the centre's status; last_change_date is only the last day to change level/date. Edit \"updated\" on every change.",
  "updated": "2026-11-29",
  "sources_note": "Dates are provided by Daneshyar (Dr. Majid Aghlmand), who receives them directly from the telc centre (Yabancı Hocam, Istanbul) and the Goethe-Institut centres in Türkiye.",
  "sources": {
@@ -284,8 +284,7 @@
     0,
     "ex",
     "2026-11-29",
-    "full",
-    null
+    "full"
    ],
    [
     "2026-12-18",
@@ -296,8 +295,7 @@
     0,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2026-12-21",
@@ -308,8 +306,7 @@
     0,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2026-12-23",
@@ -320,8 +317,7 @@
     0,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-04",
@@ -332,8 +328,7 @@
     0,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-08",
@@ -344,8 +339,7 @@
     0,
     "",
     "2027-01-01",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-09",
@@ -356,8 +350,7 @@
     0,
     "",
     "2027-01-01",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-11",
@@ -368,8 +361,7 @@
     0,
     "",
     "2027-01-04",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-12",
@@ -380,8 +372,7 @@
     0,
     "",
     "2027-01-05",
-    "full",
-    null
+    "full"
    ],
    [
     "2027-01-14",
@@ -392,8 +383,7 @@
     0,
     "",
     "2027-01-07",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-14",
@@ -404,8 +394,7 @@
     0,
     "",
     "2027-01-07",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-18",
@@ -416,8 +405,7 @@
     0,
     "",
     "2027-01-11",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-21",
@@ -428,8 +416,7 @@
     0,
     "",
     "2027-01-14",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-25",
@@ -440,8 +427,7 @@
     0,
     "",
     "2027-01-18",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-26",
@@ -452,8 +438,7 @@
     0,
     "",
     "2027-01-19",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-28",
@@ -464,8 +449,7 @@
     0,
     "",
     "2027-01-21",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-28",
@@ -476,8 +460,7 @@
     0,
     "",
     "2027-01-21",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-11",
@@ -488,8 +471,7 @@
     0,
     "",
     "2027-02-04",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-12",
@@ -500,8 +482,7 @@
     0,
     "",
     "2027-02-04",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-18",
@@ -512,8 +493,7 @@
     0,
     "",
     "2027-02-11",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-04",
@@ -524,8 +504,7 @@
     0,
     "",
     "2027-02-25",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-05",
@@ -536,8 +515,7 @@
     0,
     "",
     "2027-02-25",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-25",
@@ -548,8 +526,7 @@
     0,
     "",
     "2027-03-18",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-30",
@@ -560,8 +537,7 @@
     0,
     "",
     "2027-03-23",
-    "open",
-    null
+    "open"
    ]
   ],
   "a2": [
@@ -574,8 +550,7 @@
     0,
     "ex",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2026-12-14",
@@ -586,8 +561,7 @@
     0,
     "ex",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-08",
@@ -598,8 +572,7 @@
     0,
     "",
     "2026-12-30",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-13",
@@ -610,8 +583,7 @@
     0,
     "",
     "2027-01-04",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-21",
@@ -622,8 +594,7 @@
     0,
     "",
     "2027-01-14",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-27",
@@ -634,8 +605,7 @@
     0,
     "",
     "2027-01-18",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-09",
@@ -646,8 +616,7 @@
     0,
     "",
     "2027-02-02",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-10",
@@ -658,8 +627,7 @@
     0,
     "",
     "2027-01-28",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-01",
@@ -670,8 +638,7 @@
     0,
     "",
     "2027-02-18",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-02",
@@ -682,8 +649,7 @@
     0,
     "",
     "2027-02-23",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-19",
@@ -694,8 +660,7 @@
     0,
     "",
     "2027-03-11",
-    "open",
-    null
+    "open"
    ]
   ],
   "b1": [
@@ -708,14 +673,7 @@
     5730,
     "",
     "2026-11-29",
-    "open",
-    {
-     "lesen": "full",
-     "hoeren": "full",
-     "schreiben": "few",
-     "sprechen": "full",
-     "checked": "2026-11-29"
-    }
+    "open"
    ],
    [
     "2026-12-16",
@@ -726,8 +684,7 @@
     5730,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2026-12-16",
@@ -738,14 +695,7 @@
     5730,
     "",
     "2026-11-29",
-    "open",
-    {
-     "lesen": "full",
-     "hoeren": "full",
-     "schreiben": "open",
-     "sprechen": "few",
-     "checked": "2026-11-29"
-    }
+    "open"
    ],
    [
     "2026-12-22",
@@ -756,8 +706,7 @@
     5730,
     "",
     "2026-12-14",
-    "open",
-    null
+    "open"
    ],
    [
     "2026-12-23",
@@ -768,8 +717,7 @@
     5730,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-06",
@@ -780,8 +728,7 @@
     6300,
     "",
     "2026-12-25",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-22",
@@ -792,8 +739,7 @@
     6300,
     "",
     "2027-01-14",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-22",
@@ -804,8 +750,7 @@
     6300,
     "",
     "2027-01-14",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-03",
@@ -816,8 +761,7 @@
     6300,
     "",
     "2027-01-22",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-04",
@@ -828,8 +772,7 @@
     6300,
     "",
     "2027-01-28",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-17",
@@ -840,8 +783,7 @@
     6300,
     "",
     "2027-02-08",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-23",
@@ -852,8 +794,7 @@
     6300,
     "",
     "2027-02-16",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-15",
@@ -864,8 +805,7 @@
     6300,
     "",
     "2027-03-08",
-    "open",
-    null
+    "open"
    ]
   ],
   "b2": [
@@ -878,8 +818,7 @@
     6410,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-06",
@@ -890,8 +829,7 @@
     7050,
     "",
     "2026-12-25",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-15",
@@ -902,8 +840,7 @@
     7050,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-29",
@@ -914,8 +851,7 @@
     7050,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-02-03",
@@ -926,8 +862,7 @@
     7050,
     "",
     "2027-01-22",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-05",
@@ -938,8 +873,7 @@
     7050,
     "",
     "2027-01-28",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-05",
@@ -950,8 +884,7 @@
     7050,
     "",
     "2027-01-28",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-17",
@@ -962,8 +895,7 @@
     7050,
     "",
     "2027-02-08",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-26",
@@ -974,8 +906,7 @@
     7050,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-02-26",
@@ -986,8 +917,7 @@
     7050,
     "",
     "2027-02-19",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-16",
@@ -998,8 +928,7 @@
     7050,
     "",
     "2027-03-09",
-    "open",
-    null
+    "open"
    ]
   ],
   "c1": [
@@ -1012,8 +941,7 @@
     8570,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2026-12-09",
@@ -1024,8 +952,7 @@
     8570,
     "",
     "2026-11-30",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-13",
@@ -1036,8 +963,7 @@
     9430,
     "",
     "2027-01-04",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-19",
@@ -1048,8 +974,7 @@
     9430,
     "",
     "2027-01-12",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-16",
@@ -1060,8 +985,7 @@
     9430,
     "",
     "2027-02-09",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-24",
@@ -1072,8 +996,7 @@
     9430,
     "",
     "2027-02-14",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-23",
@@ -1084,8 +1007,7 @@
     9430,
     "",
     "2027-03-16",
-    "open",
-    null
+    "open"
    ]
   ],
   "c2": [
@@ -1098,8 +1020,7 @@
     8930,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2026-12-09",
@@ -1110,8 +1031,7 @@
     8930,
     "",
     null,
-    "unlisted",
-    null
+    "unlisted"
    ],
    [
     "2027-01-19",
@@ -1122,8 +1042,7 @@
     9820,
     "",
     "2027-01-12",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-01-20",
@@ -1134,8 +1053,7 @@
     9820,
     "",
     "2027-01-11",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-16",
@@ -1146,8 +1064,7 @@
     9820,
     "",
     "2027-02-09",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-02-24",
@@ -1158,8 +1075,7 @@
     9820,
     "",
     "2027-02-12",
-    "open",
-    null
+    "open"
    ],
    [
     "2027-03-23",
@@ -1170,11 +1086,10 @@
     9820,
     "",
     "2027-03-16",
-    "open",
-    null
+    "open"
    ]
   ]
  },
  "telc_status_source": "Kayıt Durumu column on yabancihocam.com.tr/telc-sinav-tarihleri, checked 2026-11-29",
- "goethe_status_note": "status: open=bookable on goethe.de, full=fully booked, unlisted=announced earlier but no longer on goethe.de (show as no capacity; ask), soon=booking not open yet. Source: public goethe.de exam finder list only. modules (lesen/hoeren/schreiben/sprechen = open|few|full) known only for B1 Izmir 7 and 16 Dec 2026; for all other dates show «وضعیت مدول‌ها را در تلگرام بپرسید». Module status is not collected automatically (it would require opening bookings on goethe.de)."
+ "goethe_status_note": "status: open=bookable on goethe.de, full=fully booked, unlisted=announced earlier but no longer on goethe.de (show as no capacity; ask), soon=booking not open yet. Source: public goethe.de exam finder list. Goethe module capacity is NOT published on danrc.com (user decision 2026-11-29): dates only."
 }
