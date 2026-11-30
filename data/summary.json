@@ -1,32 +1,32 @@
 {
- "day": "2026-11-29",
- "updated": "2026-11-29T01:41:17.866Z",
+ "day": "2026-11-30",
+ "updated": "2026-11-30T02:13:45.890Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23135,
-  "spec:Gesundheits- und Krankenpfleger": 16459,
-  "spec:Altenpfleger": 17606,
-  "spec:Intensivpflege": 3398,
-  "spec:OP-Pflege": 965,
-  "spec:Kinderkrankenpfleger": 3917,
-  "spec:Pflegehelfer": 3308,
-  "spec:Hebamme": 164,
-  "all": 23135,
-  "city:Berlin": 1212,
-  "city:Hamburg": 785,
-  "city:München": 455,
+  "spec:Pflegefachkraft": 22979,
+  "spec:Gesundheits- und Krankenpfleger": 16318,
+  "spec:Altenpfleger": 17476,
+  "spec:Intensivpflege": 3385,
+  "spec:OP-Pflege": 962,
+  "spec:Kinderkrankenpfleger": 3884,
+  "spec:Pflegehelfer": 3300,
+  "spec:Hebamme": 163,
+  "all": 22979,
+  "city:Berlin": 1205,
+  "city:Hamburg": 781,
+  "city:München": 452,
   "city:Köln": 649,
-  "city:Frankfurt am Main": 458,
-  "city:Stuttgart": 573,
-  "city:Düsseldorf": 886,
-  "city:Leipzig": 318,
-  "city:Dortmund": 689,
-  "city:Essen": 917,
-  "city:Bremen": 400,
-  "city:Dresden": 417,
-  "city:Hannover": 390,
-  "city:Nürnberg": 403,
-  "anerkennung": 1127
+  "city:Frankfurt am Main": 457,
+  "city:Stuttgart": 567,
+  "city:Düsseldorf": 880,
+  "city:Leipzig": 314,
+  "city:Dortmund": 687,
+  "city:Essen": 912,
+  "city:Bremen": 395,
+  "city:Dresden": 402,
+  "city:Hannover": 387,
+  "city:Nürnberg": 400,
+  "anerkennung": 1120
  },
  "regions": [
   {
@@ -39,19 +39,19 @@
   },
   {
    "region": "BAYERN",
-   "n": 125
+   "n": 126
   },
   {
    "region": "NIEDERSACHSEN",
-   "n": 119
+   "n": 118
   },
   {
    "region": "SACHSEN",
-   "n": 100
+   "n": 98
   },
   {
    "region": "HESSEN",
-   "n": 82
+   "n": 81
   },
   {
    "region": "BERLIN",
@@ -67,11 +67,11 @@
   },
   {
    "region": "SCHLESWIG_HOLSTEIN",
-   "n": 41
+   "n": 40
   },
   {
    "region": "THUERINGEN",
-   "n": 36
+   "n": 35
   },
   {
    "region": "SACHSEN_ANHALT",
@@ -79,7 +79,7 @@
   },
   {
    "region": "MECKLENBURG_VORPOMMERN",
-   "n": 29
+   "n": 28
   },
   {
    "region": "HAMBURG",
@@ -94,7 +94,7 @@
    "n": 2
   }
  ],
- "newToday": 14,
+ "newToday": 1,
  "history": [
   {
    "day": "2026-11-23",
@@ -144,6 +144,13 @@
    "anerkennung": 1127,
    "active": 1126,
    "new": 14
+  },
+  {
+   "day": "2026-11-30",
+   "all": 22979,
+   "anerkennung": 1120,
+   "active": 1120,
+   "new": 1
   }
  ]
 }
