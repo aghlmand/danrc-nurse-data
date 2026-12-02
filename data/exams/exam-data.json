@@ -1,6 +1,6 @@
 {
- "_readme": "Single source for telc and Goethe exam dates in Türkiye used by danrc.com (/post/telc-tr, /post/goethe-tr, /services/german-exam-calendar-turkey). OSD is NOT kept here. telc rows: [date, city, district, format, time, fee_EUR, status(open|few|full|ask), seats_left|null, last_change_date]; levels a2,b1,b2,c1h=C1 Hochschule,pflege=Pflege B1-B2. Full sessions stay listed with status full. goethe rows: [date, city(ist|ank|izm|gaz), format(pap|dig), time, fee_TRY, module_fee_TRY, flag('ex' express or ''), book_to_date, status]. Goethe deadline = book_to from goethe.de (about 7-10 days before the exam). telc: registration follows the centre's status; last_change_date is only the last day to change level/date. Edit \"updated\" on every change.",
- "updated": "2026-11-29",
+ "_readme": "Single source for telc and Goethe exam dates in Türkiye used by danrc.com (/post/telc-tr, /post/goethe-tr, /services/german-exam-calendar-turkey). OSD is NOT kept here. telc rows: [date, city, district, format, time, fee_EUR, status(open|few|full|ask), seats_left|null, last_change_date|null, centre(yh|ifb)]; levels a1,a2,b1,b2,c1h=C1 Hochschule,pflege=Pflege B1-B2. Full sessions stay listed with status full. goethe rows: [date, city(ist|ank|izm|gaz), format(pap|dig), time, fee_TRY, module_fee_TRY, flag('ex' express or ''), book_to_date, status]. Goethe deadline = book_to from goethe.de (about 7-10 days before the exam). telc: registration follows the centre's status; last_change_date is only the last day to change level/date. Edit \"updated\" on every change.",
+ "updated": "2026-12-02",
  "sources_note": "Dates are provided by Daneshyar (Dr. Majid Aghlmand), who receives them directly from the telc centre (Yabancı Hocam, Istanbul) and the Goethe-Institut centres in Türkiye.",
  "sources": {
   "telc": "https://www.telc.net/",
@@ -9,6 +9,32 @@
  },
  "telc_note": "telc in Türkiye only for holders of a Turkish residence permit or Turkish citizens.",
  "telc": {
+  "a1": [
+   [
+    "2026-12-28",
+    "ist",
+    "بشیکتاش",
+    "dig",
+    "",
+    179,
+    "open",
+    null,
+    null,
+    "ifb"
+   ],
+   [
+    "2026-12-30",
+    "ank",
+    "چانکایا",
+    "dig",
+    "",
+    179,
+    "open",
+    null,
+    null,
+    "ifb"
+   ]
+  ],
   "a2": [
    [
     "2026-12-04",
@@ -19,7 +45,8 @@
     190,
     "few",
     3,
-    "2026-11-20"
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-04",
@@ -28,9 +55,10 @@
     "dig",
     "15:00",
     190,
-    "few",
-    1,
-    "2026-11-20"
+    "full",
+    0,
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -41,7 +69,8 @@
     190,
     "few",
     2,
-    "2026-11-28"
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -51,8 +80,9 @@
     "15:00",
     190,
     "few",
-    3,
-    "2026-11-28"
+    1,
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-22",
@@ -63,7 +93,32 @@
     190,
     "full",
     0,
-    "2026-12-08"
+    "2026-12-08",
+    "yh"
+   ],
+   [
+    "2026-12-28",
+    "ist",
+    "بشیکتاش",
+    "dig",
+    "",
+    179,
+    "open",
+    null,
+    null,
+    "ifb"
+   ],
+   [
+    "2026-12-30",
+    "ank",
+    "چانکایا",
+    "dig",
+    "",
+    179,
+    "open",
+    null,
+    null,
+    "ifb"
    ]
   ],
   "b1": [
@@ -76,7 +131,8 @@
     230,
     "few",
     1,
-    "2026-11-20"
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-04",
@@ -87,7 +143,8 @@
     230,
     "few",
     1,
-    "2026-11-20"
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -98,7 +155,8 @@
     230,
     "full",
     0,
-    "2026-11-28"
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -109,7 +167,8 @@
     230,
     "few",
     3,
-    "2026-11-28"
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-22",
@@ -118,9 +177,10 @@
     "dig",
     "09:00",
     230,
-    "few",
-    1,
-    "2026-12-08"
+    "full",
+    0,
+    "2026-12-08",
+    "yh"
    ],
    [
     "2026-12-22",
@@ -131,7 +191,32 @@
     230,
     "full",
     0,
-    "2026-12-08"
+    "2026-12-08",
+    "yh"
+   ],
+   [
+    "2026-12-29",
+    "ist",
+    "بشیکتاش",
+    "dig",
+    "",
+    219,
+    "open",
+    null,
+    null,
+    "ifb"
+   ],
+   [
+    "2026-12-31",
+    "ank",
+    "چانکایا",
+    "dig",
+    "",
+    219,
+    "open",
+    null,
+    null,
+    "ifb"
    ]
   ],
   "b2": [
@@ -144,7 +229,8 @@
     230,
     "few",
     2,
-    "2026-11-20"
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-04",
@@ -155,7 +241,8 @@
     230,
     "few",
     3,
-    "2026-11-20"
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -164,9 +251,10 @@
     "dig",
     "09:00",
     230,
-    "few",
-    1,
-    "2026-11-28"
+    "full",
+    0,
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -177,7 +265,8 @@
     230,
     "few",
     2,
-    "2026-11-28"
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-22",
@@ -187,8 +276,9 @@
     "09:00",
     230,
     "few",
-    3,
-    "2026-12-08"
+    1,
+    "2026-12-08",
+    "yh"
    ],
    [
     "2026-12-22",
@@ -199,7 +289,32 @@
     230,
     "full",
     0,
-    "2026-12-08"
+    "2026-12-08",
+    "yh"
+   ],
+   [
+    "2026-12-29",
+    "ist",
+    "بشیکتاش",
+    "dig",
+    "",
+    219,
+    "open",
+    null,
+    null,
+    "ifb"
+   ],
+   [
+    "2026-12-31",
+    "ank",
+    "چانکایا",
+    "dig",
+    "",
+    219,
+    "open",
+    null,
+    null,
+    "ifb"
    ]
   ],
   "c1h": [
@@ -212,7 +327,8 @@
     270,
     "few",
     4,
-    "2026-11-20"
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-04",
@@ -222,8 +338,9 @@
     "15:00",
     270,
     "few",
-    5,
-    "2026-11-20"
+    4,
+    "2026-11-20",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -233,8 +350,9 @@
     "09:00",
     270,
     "few",
-    2,
-    "2026-11-28"
+    1,
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-12",
@@ -245,7 +363,8 @@
     270,
     "open",
     null,
-    "2026-11-28"
+    "2026-11-28",
+    "yh"
    ],
    [
     "2026-12-22",
@@ -254,9 +373,34 @@
     "dig",
     "15:00",
     270,
-    "ask",
+    "full",
     0,
-    "2026-12-08"
+    "2026-12-08",
+    "yh"
+   ],
+   [
+    "2026-12-29",
+    "ist",
+    "بشیکتاش",
+    "dig",
+    "",
+    259,
+    "open",
+    null,
+    null,
+    "ifb"
+   ],
+   [
+    "2026-12-31",
+    "ank",
+    "چانکایا",
+    "dig",
+    "",
+    259,
+    "open",
+    null,
+    null,
+    "ifb"
    ]
   ],
   "pflege": [
@@ -269,7 +413,8 @@
     270,
     "open",
     null,
-    "2026-12-08"
+    "2026-12-08",
+    "yh"
    ]
   ]
  },
@@ -284,7 +429,7 @@
     0,
     "ex",
     "2026-11-29",
-    "full"
+    "unlisted"
    ],
    [
     "2026-12-18",
@@ -334,7 +479,7 @@
     "2027-01-08",
     "gaz",
     "pap",
-    "08:30 / 14:00",
+    "14:00",
     19810,
     0,
     "",
@@ -356,12 +501,23 @@
     "2027-01-11",
     "ank",
     "pap",
-    "09:30 / 13:30",
+    "09:30",
     17810,
     0,
     "",
     "2027-01-04",
     "open"
+   ],
+   [
+    "2027-01-11",
+    "ank",
+    "pap",
+    "13:30",
+    17810,
+    0,
+    "",
+    "2027-01-04",
+    "full"
    ],
    [
     "2027-01-12",
@@ -372,7 +528,7 @@
     0,
     "",
     "2027-01-05",
-    "full"
+    "unlisted"
    ],
    [
     "2027-01-14",
@@ -417,6 +573,28 @@
     "",
     "2027-01-14",
     "open"
+   ],
+   [
+    "2027-01-22",
+    "izm",
+    "pap",
+    "10:00",
+    17810,
+    0,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-01-22",
+    "izm",
+    "pap",
+    "10:00",
+    35620,
+    0,
+    "ex",
+    "2027-01-17",
+    "soon"
    ],
    [
     "2027-01-25",
@@ -463,6 +641,39 @@
     "open"
    ],
    [
+    "2027-01-29",
+    "izm",
+    "pap",
+    "14:00",
+    35620,
+    0,
+    "ex",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-02-05",
+    "izm",
+    "pap",
+    "10:00",
+    35620,
+    0,
+    "ex",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-02-05",
+    "izm",
+    "pap",
+    "10:00 / 14:00",
+    17810,
+    0,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
     "2027-02-11",
     "ist",
     "pap",
@@ -485,6 +696,28 @@
     "open"
    ],
    [
+    "2027-02-12",
+    "izm",
+    "pap",
+    "10:00",
+    35620,
+    0,
+    "ex",
+    "2027-01-24",
+    "soon"
+   ],
+   [
+    "2027-02-12",
+    "izm",
+    "pap",
+    "10:00 / 14:00",
+    17810,
+    0,
+    "",
+    "2027-01-24",
+    "soon"
+   ],
+   [
     "2027-02-18",
     "ist",
     "pap",
@@ -494,6 +727,28 @@
     "",
     "2027-02-11",
     "open"
+   ],
+   [
+    "2027-02-26",
+    "izm",
+    "pap",
+    "10:00",
+    35620,
+    0,
+    "ex",
+    "2027-02-14",
+    "soon"
+   ],
+   [
+    "2027-02-26",
+    "izm",
+    "pap",
+    "10:00 / 14:00",
+    17810,
+    0,
+    "",
+    "2027-02-14",
+    "soon"
    ],
    [
     "2027-03-04",
@@ -594,7 +849,29 @@
     0,
     "",
     "2027-01-14",
-    "open"
+    "unlisted"
+   ],
+   [
+    "2027-01-22",
+    "izm",
+    "pap",
+    "14:00",
+    18390,
+    0,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-01-22",
+    "izm",
+    "pap",
+    "14:00",
+    36780,
+    0,
+    "ex",
+    "2027-01-17",
+    "soon"
    ],
    [
     "2027-01-27",
@@ -606,6 +883,50 @@
     "",
     "2027-01-18",
     "open"
+   ],
+   [
+    "2027-01-29",
+    "izm",
+    "pap",
+    "10:00",
+    18390,
+    0,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-01-29",
+    "izm",
+    "pap",
+    "10:00",
+    36780,
+    0,
+    "ex",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-02-08",
+    "izm",
+    "pap",
+    "10:00",
+    36780,
+    0,
+    "ex",
+    "2027-01-24",
+    "soon"
+   ],
+   [
+    "2027-02-08",
+    "izm",
+    "pap",
+    "14:00",
+    18390,
+    0,
+    "",
+    "2027-01-24",
+    "soon"
    ],
    [
     "2027-02-09",
@@ -628,6 +949,28 @@
     "",
     "2027-01-28",
     "open"
+   ],
+   [
+    "2027-02-19",
+    "izm",
+    "pap",
+    "10:00",
+    18390,
+    0,
+    "",
+    "2027-02-07",
+    "soon"
+   ],
+   [
+    "2027-02-19",
+    "izm",
+    "pap",
+    "10:00",
+    36780,
+    0,
+    "ex",
+    "2027-02-07",
+    "soon"
    ],
    [
     "2027-03-01",
@@ -673,7 +1016,7 @@
     5730,
     "",
     "2026-11-29",
-    "open"
+    "unlisted"
    ],
    [
     "2026-12-16",
@@ -695,7 +1038,7 @@
     5730,
     "",
     "2026-11-29",
-    "open"
+    "unlisted"
    ],
    [
     "2026-12-22",
@@ -753,6 +1096,39 @@
     "open"
    ],
    [
+    "2027-01-27",
+    "izm",
+    "dig",
+    "10:00",
+    19010,
+    6300,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-01-27",
+    "izm",
+    "pap",
+    "10:00",
+    19010,
+    6300,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-02-01",
+    "izm",
+    "dig",
+    "10:00",
+    19010,
+    6300,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
     "2027-02-03",
     "ank",
     "dig",
@@ -775,6 +1151,28 @@
     "open"
    ],
    [
+    "2027-02-11",
+    "izm",
+    "dig",
+    "10:00",
+    19010,
+    6300,
+    "",
+    "2027-01-24",
+    "soon"
+   ],
+   [
+    "2027-02-11",
+    "izm",
+    "pap",
+    "10:00",
+    19010,
+    6300,
+    "",
+    "2027-01-24",
+    "soon"
+   ],
+   [
     "2027-02-17",
     "ank",
     "pap",
@@ -795,6 +1193,17 @@
     "",
     "2027-02-16",
     "open"
+   ],
+   [
+    "2027-02-24",
+    "izm",
+    "dig",
+    "10:00",
+    19010,
+    6300,
+    "",
+    "2027-02-07",
+    "soon"
    ],
    [
     "2027-03-15",
@@ -829,7 +1238,7 @@
     7050,
     "",
     "2026-12-25",
-    "open"
+    "unlisted"
    ],
    [
     "2027-01-15",
@@ -843,6 +1252,28 @@
     "unlisted"
    ],
    [
+    "2027-01-25",
+    "izm",
+    "dig",
+    "10:00",
+    19650,
+    7050,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
+    "2027-01-25",
+    "izm",
+    "pap",
+    "10:00",
+    19650,
+    7050,
+    "",
+    "2027-01-17",
+    "soon"
+   ],
+   [
     "2027-01-29",
     "ist",
     "pap",
@@ -850,8 +1281,19 @@
     19650,
     7050,
     "",
-    null,
-    "unlisted"
+    "2027-01-21",
+    "open"
+   ],
+   [
+    "2027-02-01",
+    "izm",
+    "dig",
+    "10:00",
+    19650,
+    7050,
+    "",
+    "2027-01-17",
+    "soon"
    ],
    [
     "2027-02-03",
@@ -887,6 +1329,28 @@
     "open"
    ],
    [
+    "2027-02-09",
+    "izm",
+    "dig",
+    "10:00",
+    19650,
+    7050,
+    "",
+    "2027-01-24",
+    "soon"
+   ],
+   [
+    "2027-02-09",
+    "izm",
+    "pap",
+    "10:00",
+    19650,
+    7050,
+    "",
+    "2027-01-24",
+    "soon"
+   ],
+   [
     "2027-02-17",
     "ank",
     "pap",
@@ -896,6 +1360,17 @@
     "",
     "2027-02-08",
     "open"
+   ],
+   [
+    "2027-02-22",
+    "izm",
+    "dig",
+    "10:00",
+    19650,
+    7050,
+    "",
+    "2027-02-07",
+    "soon"
    ],
    [
     "2027-02-26",
@@ -933,17 +1408,6 @@
   ],
   "c1": [
    [
-    "2026-12-01",
-    "ist",
-    "pap",
-    "09:00",
-    19030,
-    8570,
-    "",
-    null,
-    "unlisted"
-   ],
-   [
     "2026-12-09",
     "ank",
     "dig",
@@ -952,7 +1416,7 @@
     8570,
     "",
     "2026-11-30",
-    "open"
+    "unlisted"
    ],
    [
     "2027-01-13",
@@ -975,6 +1439,17 @@
     "",
     "2027-01-12",
     "open"
+   ],
+   [
+    "2027-02-10",
+    "izm",
+    "pap",
+    "10:00",
+    20930,
+    9430,
+    "",
+    "2027-01-24",
+    "soon"
    ],
    [
     "2027-02-16",
@@ -1012,17 +1487,6 @@
   ],
   "c2": [
    [
-    "2026-12-01",
-    "ist",
-    "pap",
-    "09:00",
-    19700,
-    8930,
-    "",
-    null,
-    "unlisted"
-   ],
-   [
     "2026-12-09",
     "ank",
     "pap",
@@ -1054,6 +1518,17 @@
     "",
     "2027-01-11",
     "open"
+   ],
+   [
+    "2027-02-10",
+    "izm",
+    "pap",
+    "10:00",
+    21670,
+    9820,
+    "",
+    "2027-01-24",
+    "soon"
    ],
    [
     "2027-02-16",
@@ -1090,6 +1565,18 @@
    ]
   ]
  },
- "telc_status_source": "Kayıt Durumu column on yabancihocam.com.tr/telc-sinav-tarihleri, checked 2026-11-29",
- "goethe_status_note": "status: open=bookable on goethe.de, full=fully booked, unlisted=announced earlier but no longer on goethe.de (show as no capacity; ask), soon=booking not open yet. Source: public goethe.de exam finder list. Goethe module capacity is NOT published on danrc.com (user decision 2026-11-29): dates only."
+ "telc_status_source": "Yabancı Hocam: Kayıt Durumu column; IFB: \"Katılım talebi açık\" (no capacity numbers, no time, no deadline published). Checked 2026-12-02.",
+ "goethe_status_note": "status: open=bookable on goethe.de, full=fully booked, unlisted=announced earlier but no longer on goethe.de (show as no capacity; ask), soon=booking not open yet. Source: public goethe.de exam finder list. Goethe module capacity is NOT published on danrc.com (user decision 2026-11-29): dates only.",
+ "telc_centres": {
+  "yh": {
+   "name": "Yabancı Hocam",
+   "city": "İstanbul, Mecidiyeköy",
+   "source": "https://yabancihocam.com.tr/telc-sinav-tarihleri"
+  },
+  "ifb": {
+   "name": "IFB – Institut für Bildung",
+   "city": "İstanbul (Beşiktaş) / Ankara (Çankaya)",
+   "source": "https://ifb-istanbul.com/telc-sinav-tarihleri/ ; https://ifb-turkiye.com/sinav-tarihleri/"
+  }
+ }
 }
