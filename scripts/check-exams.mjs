@@ -30,7 +30,7 @@ for (const ex of ['telc', 'goethe']) {
     if (!open) problems.push(`${C.name} ${U(l)}: هیچ نوبت باز ندارد`);
   }
   lines.push(`<b>${C.name}</b> (نوبت باز): ${lv.join(' | ')}`);
-  if (full) lines.push(`${C.name}: ${fa(full)} نوبت پر یا بسته (روی سایت با «ظرفیت ندارد» می‌ماند)`);
+  if (full) lines.push(`${C.name}: ${fa(full)} نوبت پر، بسته یا هنوز باز نشده (روی سایت با وضعیتش می‌ماند)`);
   if (last < addDays(today, 45)) problems.push(`${C.name}: آخرین تاریخ تقویم ${jd(last)} است؛ تاریخ‌های جدید را اضافه کنید`);
   if (past) lines.push(`${C.name}: ${fa(past)} نوبت گذشته در فایل (روی سایت خودکار پنهان می‌شود)`);
 }
