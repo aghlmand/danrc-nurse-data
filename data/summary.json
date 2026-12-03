@@ -1,32 +1,32 @@
 {
- "day": "2026-12-03",
- "updated": "2026-12-02T21:12:18.747Z",
+ "day": "2026-12-04",
+ "updated": "2026-12-03T20:45:42.428Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23063,
-  "spec:Gesundheits- und Krankenpfleger": 16170,
-  "spec:Altenpfleger": 17457,
-  "spec:Intensivpflege": 3350,
-  "spec:OP-Pflege": 939,
-  "spec:Kinderkrankenpfleger": 3870,
-  "spec:Pflegehelfer": 3296,
-  "spec:Hebamme": 162,
-  "all": 23063,
-  "city:Berlin": 1254,
-  "city:Hamburg": 757,
-  "city:München": 442,
-  "city:Köln": 638,
-  "city:Frankfurt am Main": 464,
-  "city:Stuttgart": 572,
-  "city:Düsseldorf": 866,
-  "city:Leipzig": 328,
-  "city:Dortmund": 700,
-  "city:Essen": 913,
-  "city:Bremen": 403,
-  "city:Dresden": 389,
-  "city:Hannover": 408,
-  "city:Nürnberg": 398,
-  "anerkennung": 1113
+  "spec:Pflegefachkraft": 22971,
+  "spec:Gesundheits- und Krankenpfleger": 16089,
+  "spec:Altenpfleger": 17359,
+  "spec:Intensivpflege": 3347,
+  "spec:OP-Pflege": 933,
+  "spec:Kinderkrankenpfleger": 3874,
+  "spec:Pflegehelfer": 3289,
+  "spec:Hebamme": 163,
+  "all": 22971,
+  "city:Berlin": 1252,
+  "city:Hamburg": 752,
+  "city:München": 443,
+  "city:Köln": 630,
+  "city:Frankfurt am Main": 461,
+  "city:Stuttgart": 557,
+  "city:Düsseldorf": 867,
+  "city:Leipzig": 332,
+  "city:Dortmund": 701,
+  "city:Essen": 914,
+  "city:Bremen": 396,
+  "city:Dresden": 387,
+  "city:Hannover": 400,
+  "city:Nürnberg": 396,
+  "anerkennung": 1112
  },
  "regions": [
   {
@@ -43,7 +43,7 @@
   },
   {
    "region": "BAYERN",
-   "n": 121
+   "n": 119
   },
   {
    "region": "SACHSEN",
@@ -54,11 +54,11 @@
    "n": 83
   },
   {
-   "region": "BRANDENBURG",
-   "n": 58
+   "region": "BERLIN",
+   "n": 59
   },
   {
-   "region": "BERLIN",
+   "region": "BRANDENBURG",
    "n": 58
   },
   {
@@ -75,19 +75,19 @@
   },
   {
    "region": "THUERINGEN",
-   "n": 32
+   "n": 33
   },
   {
    "region": "MECKLENBURG_VORPOMMERN",
-   "n": 27
+   "n": 26
   },
   {
    "region": "BREMEN",
-   "n": 20
+   "n": 21
   },
   {
    "region": "HAMBURG",
-   "n": 18
+   "n": 17
   },
   {
    "region": "SAARLAND",
@@ -171,6 +171,13 @@
    "all": 23063,
    "anerkennung": 1113,
    "active": 1113,
+   "new": 10
+  },
+  {
+   "day": "2026-12-04",
+   "all": 22971,
+   "anerkennung": 1112,
+   "active": 1112,
    "new": 10
   }
  ]
