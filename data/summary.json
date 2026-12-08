@@ -1,57 +1,57 @@
 {
- "day": "2026-12-07",
- "updated": "2026-12-07T02:05:27.523Z",
+ "day": "2026-12-08",
+ "updated": "2026-12-08T06:55:16.260Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 22843,
-  "spec:Gesundheits- und Krankenpfleger": 15869,
-  "spec:Altenpfleger": 17244,
-  "spec:Intensivpflege": 3336,
-  "spec:OP-Pflege": 928,
-  "spec:Kinderkrankenpfleger": 3861,
-  "spec:Pflegehelfer": 3274,
-  "spec:Hebamme": 157,
-  "all": 22843,
-  "city:Berlin": 1242,
-  "city:Hamburg": 754,
-  "city:München": 440,
-  "city:Köln": 635,
-  "city:Frankfurt am Main": 463,
-  "city:Stuttgart": 555,
-  "city:Düsseldorf": 860,
-  "city:Leipzig": 324,
-  "city:Dortmund": 696,
-  "city:Essen": 911,
-  "city:Bremen": 394,
-  "city:Dresden": 388,
-  "city:Hannover": 402,
-  "city:Nürnberg": 385,
-  "anerkennung": 1154
+  "spec:Pflegefachkraft": 22872,
+  "spec:Gesundheits- und Krankenpfleger": 15871,
+  "spec:Altenpfleger": 17273,
+  "spec:Intensivpflege": 3317,
+  "spec:OP-Pflege": 929,
+  "spec:Kinderkrankenpfleger": 3879,
+  "spec:Pflegehelfer": 3288,
+  "spec:Hebamme": 149,
+  "all": 22872,
+  "city:Berlin": 1252,
+  "city:Hamburg": 753,
+  "city:München": 436,
+  "city:Köln": 637,
+  "city:Frankfurt am Main": 465,
+  "city:Stuttgart": 557,
+  "city:Düsseldorf": 876,
+  "city:Leipzig": 323,
+  "city:Dortmund": 713,
+  "city:Essen": 926,
+  "city:Bremen": 398,
+  "city:Dresden": 389,
+  "city:Hannover": 401,
+  "city:Nürnberg": 382,
+  "anerkennung": 1160
  },
  "regions": [
   {
    "region": "NORDRHEIN_WESTFALEN",
-   "n": 217
+   "n": 227
   },
   {
    "region": "BADEN_WUERTTEMBERG",
-   "n": 139
-  },
-  {
-   "region": "NIEDERSACHSEN",
-   "n": 126
+   "n": 138
   },
   {
    "region": "BAYERN",
-   "n": 123
+   "n": 126
+  },
+  {
+   "region": "NIEDERSACHSEN",
+   "n": 124
   },
   {
    "region": "SACHSEN",
-   "n": 95
+   "n": 91
   },
   {
    "region": "HESSEN",
-   "n": 88
+   "n": 85
   },
   {
    "region": "BERLIN",
@@ -59,7 +59,7 @@
   },
   {
    "region": "BRANDENBURG",
-   "n": 58
+   "n": 57
   },
   {
    "region": "RHEINLAND_PFALZ",
@@ -83,18 +83,18 @@
   },
   {
    "region": "BREMEN",
-   "n": 21
+   "n": 23
   },
   {
    "region": "HAMBURG",
-   "n": 19
+   "n": 20
   },
   {
    "region": "SAARLAND",
    "n": 4
   }
  ],
- "newToday": 0,
+ "newToday": 36,
  "history": [
   {
    "day": "2026-11-23",
@@ -200,6 +200,13 @@
    "anerkennung": 1154,
    "active": 1154,
    "new": 0
+  },
+  {
+   "day": "2026-12-08",
+   "all": 22872,
+   "anerkennung": 1160,
+   "active": 1158,
+   "new": 36
   }
  ]
 }
