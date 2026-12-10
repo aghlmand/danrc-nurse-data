@@ -1,85 +1,85 @@
 {
- "day": "2026-12-09",
- "updated": "2026-12-09T05:05:27.108Z",
+ "day": "2026-12-10",
+ "updated": "2026-12-10T09:03:35.726Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23005,
-  "spec:Gesundheits- und Krankenpfleger": 15930,
-  "spec:Altenpfleger": 17342,
-  "spec:Intensivpflege": 3355,
-  "spec:OP-Pflege": 936,
-  "spec:Kinderkrankenpfleger": 3899,
-  "spec:Pflegehelfer": 3290,
-  "spec:Hebamme": 147,
-  "all": 23005,
-  "city:Berlin": 1267,
-  "city:Hamburg": 753,
-  "city:München": 440,
-  "city:Köln": 643,
-  "city:Frankfurt am Main": 472,
-  "city:Stuttgart": 557,
+  "spec:Pflegefachkraft": 22963,
+  "spec:Gesundheits- und Krankenpfleger": 15950,
+  "spec:Altenpfleger": 17373,
+  "spec:Intensivpflege": 3330,
+  "spec:OP-Pflege": 924,
+  "spec:Kinderkrankenpfleger": 3894,
+  "spec:Pflegehelfer": 3284,
+  "spec:Hebamme": 143,
+  "all": 22963,
+  "city:Berlin": 1272,
+  "city:Hamburg": 757,
+  "city:München": 431,
+  "city:Köln": 635,
+  "city:Frankfurt am Main": 473,
+  "city:Stuttgart": 545,
   "city:Düsseldorf": 874,
-  "city:Leipzig": 324,
-  "city:Dortmund": 716,
-  "city:Essen": 914,
-  "city:Bremen": 396,
-  "city:Dresden": 391,
+  "city:Leipzig": 321,
+  "city:Dortmund": 706,
+  "city:Essen": 897,
+  "city:Bremen": 403,
+  "city:Dresden": 389,
   "city:Hannover": 404,
-  "city:Nürnberg": 379,
-  "anerkennung": 1175
+  "city:Nürnberg": 380,
+  "anerkennung": 1172
  },
  "regions": [
   {
    "region": "NORDRHEIN_WESTFALEN",
-   "n": 235
+   "n": 233
   },
   {
    "region": "BADEN_WUERTTEMBERG",
-   "n": 139
+   "n": 138
   },
   {
    "region": "BAYERN",
-   "n": 125
+   "n": 124
   },
   {
    "region": "NIEDERSACHSEN",
    "n": 123
   },
   {
-   "region": "SACHSEN",
-   "n": 91
-  },
-  {
    "region": "HESSEN",
-   "n": 88
+   "n": 89
   },
   {
-   "region": "BERLIN",
-   "n": 59
+   "region": "SACHSEN",
+   "n": 87
   },
   {
    "region": "BRANDENBURG",
-   "n": 58
+   "n": 60
+  },
+  {
+   "region": "BERLIN",
+   "n": 60
   },
   {
    "region": "RHEINLAND_PFALZ",
-   "n": 53
+   "n": 56
   },
   {
    "region": "SCHLESWIG_HOLSTEIN",
    "n": 50
   },
   {
-   "region": "SACHSEN_ANHALT",
+   "region": "THUERINGEN",
    "n": 35
   },
   {
-   "region": "THUERINGEN",
+   "region": "SACHSEN_ANHALT",
    "n": 34
   },
   {
    "region": "MECKLENBURG_VORPOMMERN",
-   "n": 29
+   "n": 28
   },
   {
    "region": "BREMEN",
@@ -94,7 +94,7 @@
    "n": 4
   }
  ],
- "newToday": 22,
+ "newToday": 18,
  "history": [
   {
    "day": "2026-11-23",
@@ -214,6 +214,13 @@
    "anerkennung": 1175,
    "active": 1174,
    "new": 22
+  },
+  {
+   "day": "2026-12-10",
+   "all": 22963,
+   "anerkennung": 1172,
+   "active": 1172,
+   "new": 18
   }
  ]
 }
