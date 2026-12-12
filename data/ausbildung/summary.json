@@ -1,21 +1,21 @@
 {
- "day": "2026-12-12",
- "updated": "2026-12-11T22:00:33.865Z",
+ "day": "2026-12-13",
+ "updated": "2026-12-12T20:34:56.518Z",
  "source": "Bundesagentur für Arbeit – Jobsuche (Ausbildung)",
- "total": 203437,
+ "total": 203367,
  "start": {
-  "10_01_01-now": 20109,
-  "26_12_01-27_01_01": 9138,
-  "27_01_01-27_02_01": 355,
+  "10_01_01-now": 20415,
+  "26_12_01-27_01_01": 9105,
+  "27_01_01-27_02_01": 357,
   "27_02_01-27_03_01": 1057,
-  "27_03_01-27_04_01": 405,
-  "27_04_01-27_05_01": 1186,
+  "27_03_01-27_04_01": 407,
+  "27_04_01-27_05_01": 1185,
   "27_05_01-27_06_01": 69,
   "27_06_01-27_07_01": 59,
   "27_07_01-27_08_01": 626,
-  "27_08_01-27_09_01": 105428,
-  "27_09_01-27_10_01": 69042,
-  "27_10_01-27_11_01": 3708,
+  "27_08_01-27_09_01": 105423,
+  "27_09_01-27_10_01": 69026,
+  "27_10_01-27_11_01": 3706,
   "27_11_01-27_12_01": 39,
   "27_12_01-28_01_01": 14,
   "28_01_01-28_02_01": 5,
@@ -29,18 +29,18 @@
   "28_11_01-28_12_01": 2
  },
  "school": {
-  "0": 48708,
-  "1": 48990,
-  "2": 117826,
-  "3": 186614,
-  "4": 198139,
-  "5": 200428,
-  "6": 203437,
-  "11": 49055,
-  "12": 133887
+  "0": 48671,
+  "1": 48954,
+  "2": 117776,
+  "3": 186550,
+  "4": 198067,
+  "5": 200356,
+  "6": 203367,
+  "11": 49019,
+  "12": 133836
  },
- "paid": 26424,
- "external": 32024,
+ "paid": 26427,
+ "external": 31986,
  "profs": [
   {
    "key": "kaufmann-einzelhandel",
@@ -49,22 +49,22 @@
    "g": "sales",
    "d": 3,
    "t": "dual",
-   "total": 28365,
+   "total": 28363,
    "cities": {
-    "Berlin": 1076,
-    "Hamburg": 716,
-    "München": 787,
-    "Köln": 613,
-    "Frankfurt am Main": 525,
-    "Stuttgart": 603,
-    "Düsseldorf": 727,
-    "Leipzig": 302,
-    "Dortmund": 720,
-    "Essen": 1024,
-    "Bremen": 377,
-    "Dresden": 354,
-    "Hannover": 466,
-    "Nürnberg": 512
+    "Berlin": 1095,
+    "Hamburg": 715,
+    "München": 796,
+    "Köln": 610,
+    "Frankfurt am Main": 523,
+    "Stuttgart": 615,
+    "Düsseldorf": 707,
+    "Leipzig": 309,
+    "Dortmund": 710,
+    "Essen": 1004,
+    "Bremen": 373,
+    "Dresden": 362,
+    "Hannover": 467,
+    "Nürnberg": 520
    },
    "regions": {
     "SACHSEN_ANHALT": 5,
@@ -131,7 +131,7 @@
    "g": "trans",
    "d": 3,
    "t": "dual",
-   "total": 6165,
+   "total": 6161,
    "cities": {
     "Berlin": 108,
     "Hamburg": 165,
@@ -215,7 +215,7 @@
    "g": "office",
    "d": 3,
    "t": "dual",
-   "total": 5241,
+   "total": 5236,
    "cities": {
     "Berlin": 102,
     "Hamburg": 134,
@@ -258,7 +258,7 @@
    "g": "office",
    "d": 3,
    "t": "dual",
-   "total": 4830,
+   "total": 4828,
    "cities": {
     "Berlin": 41,
     "Hamburg": 78,
@@ -344,20 +344,20 @@
    "g": "metal",
    "d": 3.5,
    "t": "dual",
-   "total": 3549,
+   "total": 3548,
    "cities": {
-    "Berlin": 44,
-    "Hamburg": 44,
-    "München": 25,
+    "Berlin": 42,
+    "Hamburg": 46,
+    "München": 26,
     "Köln": 52,
-    "Frankfurt am Main": 27,
-    "Stuttgart": 67,
-    "Düsseldorf": 79,
-    "Leipzig": 18,
-    "Dortmund": 80,
-    "Essen": 77,
+    "Frankfurt am Main": 26,
+    "Stuttgart": 66,
+    "Düsseldorf": 77,
+    "Leipzig": 17,
+    "Dortmund": 82,
+    "Essen": 76,
     "Bremen": 32,
-    "Dresden": 33,
+    "Dresden": 35,
     "Hannover": 31,
     "Nürnberg": 26
    },
@@ -385,7 +385,7 @@
    "g": "sales",
    "d": 3,
    "t": "dual",
-   "total": 3457,
+   "total": 3456,
    "cities": {
     "Berlin": 65,
     "Hamburg": 86,
@@ -403,8 +403,8 @@
     "Nürnberg": 58
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 17,
     "NORDRHEIN_WESTFALEN": 37,
+    "BADEN_WUERTTEMBERG": 17,
     "THUERINGEN": 1,
     "MECKLENBURG_VORPOMMERN": 3,
     "HAMBURG": 12,
@@ -488,8 +488,9 @@
     "Nürnberg": 47
    },
    "regions": {
+    "BREMEN": 2,
     "BAYERN": 37,
-    "NIEDERSACHSEN": 24,
+    "NIEDERSACHSEN": 23,
     "SACHSEN_ANHALT": 4,
     "BRANDENBURG": 12,
     "NORDRHEIN_WESTFALEN": 36,
@@ -502,8 +503,7 @@
     "BERLIN": 6,
     "BADEN_WUERTTEMBERG": 32,
     "SCHLESWIG_HOLSTEIN": 4,
-    "HAMBURG": 3,
-    "BREMEN": 1
+    "HAMBURG": 3
    }
   },
   {
@@ -513,7 +513,7 @@
    "g": "build",
    "d": 3.5,
    "t": "dual",
-   "total": 2820,
+   "total": 2819,
    "cities": {
     "Berlin": 33,
     "Hamburg": 52,
@@ -531,9 +531,9 @@
     "Nürnberg": 43
    },
    "regions": {
+    "BAYERN": 39,
     "BERLIN": 5,
     "NIEDERSACHSEN": 28,
-    "BAYERN": 39,
     "NORDRHEIN_WESTFALEN": 38,
     "HAMBURG": 6,
     "RHEINLAND_PFALZ": 9,
@@ -556,7 +556,7 @@
    "g": "office",
    "d": 3,
    "t": "dual",
-   "total": 2291,
+   "total": 2294,
    "cities": {
     "Berlin": 40,
     "Hamburg": 55,
@@ -574,15 +574,15 @@
     "Nürnberg": 50
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 54,
+    "BADEN_WUERTTEMBERG": 55,
+    "RHEINLAND_PFALZ": 5,
     "BAYERN": 17,
     "SAARLAND": 1,
     "BRANDENBURG": 8,
     "HESSEN": 18,
-    "NORDRHEIN_WESTFALEN": 31,
+    "NORDRHEIN_WESTFALEN": 29,
     "SCHLESWIG_HOLSTEIN": 24,
     "BREMEN": 1,
-    "RHEINLAND_PFALZ": 4,
     "MECKLENBURG_VORPOMMERN": 20,
     "SACHSEN_ANHALT": 4,
     "NIEDERSACHSEN": 7,
@@ -599,7 +599,7 @@
    "g": "elec",
    "d": 3.5,
    "t": "dual",
-   "total": 2698,
+   "total": 2697,
    "cities": {
     "Berlin": 34,
     "Hamburg": 48,
@@ -642,30 +642,30 @@
    "g": "health",
    "d": 3,
    "t": "dual",
-   "total": 2699,
+   "total": 2700,
    "cities": {
-    "Berlin": 36,
-    "Hamburg": 43,
-    "München": 29,
+    "Berlin": 38,
+    "Hamburg": 50,
+    "München": 26,
     "Köln": 74,
-    "Frankfurt am Main": 43,
-    "Stuttgart": 128,
-    "Düsseldorf": 115,
+    "Frankfurt am Main": 46,
+    "Stuttgart": 130,
+    "Düsseldorf": 111,
     "Leipzig": 11,
-    "Dortmund": 95,
-    "Essen": 148,
+    "Dortmund": 97,
+    "Essen": 146,
     "Bremen": 13,
     "Dresden": 20,
-    "Hannover": 33,
-    "Nürnberg": 32
+    "Hannover": 36,
+    "Nürnberg": 33
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 28,
+    "SCHLESWIG_HOLSTEIN": 13,
+    "BAYERN": 33,
+    "BADEN_WUERTTEMBERG": 27,
     "NIEDERSACHSEN": 26,
     "BERLIN": 3,
     "NORDRHEIN_WESTFALEN": 48,
-    "BAYERN": 33,
-    "SCHLESWIG_HOLSTEIN": 12,
     "HESSEN": 14,
     "BREMEN": 2,
     "BRANDENBURG": 4,
@@ -685,7 +685,7 @@
    "g": "elec",
    "d": 3.5,
    "t": "dual",
-   "total": 2527,
+   "total": 2528,
    "cities": {
     "Berlin": 12,
     "Hamburg": 42,
@@ -703,10 +703,11 @@
     "Nürnberg": 17
    },
    "regions": {
+    "THUERINGEN": 5,
     "RHEINLAND_PFALZ": 11,
     "NORDRHEIN_WESTFALEN": 30,
     "MECKLENBURG_VORPOMMERN": 11,
-    "BAYERN": 35,
+    "BAYERN": 34,
     "HESSEN": 10,
     "BADEN_WUERTTEMBERG": 24,
     "NIEDERSACHSEN": 35,
@@ -716,7 +717,6 @@
     "HAMBURG": 2,
     "SAARLAND": 10,
     "BREMEN": 1,
-    "THUERINGEN": 4,
     "BRANDENBURG": 6
    }
   },
@@ -770,7 +770,7 @@
    "g": "metal",
    "d": 3.5,
    "t": "dual",
-   "total": 2176,
+   "total": 2175,
    "cities": {
     "Berlin": 24,
     "Hamburg": 23,
@@ -812,7 +812,7 @@
    "g": "it",
    "d": 3,
    "t": "it",
-   "total": 2060,
+   "total": 2058,
    "cities": {
     "Berlin": 26,
     "Hamburg": 43,
@@ -852,7 +852,7 @@
    "g": "sales",
    "d": 3,
    "t": "dual",
-   "total": 2137,
+   "total": 2136,
    "cities": {
     "Berlin": 49,
     "Hamburg": 57,
@@ -893,7 +893,7 @@
    "g": "health",
    "d": 3,
    "t": "dual",
-   "total": 2150,
+   "total": 2151,
    "cities": {
     "Berlin": 47,
     "Hamburg": 38,
@@ -911,17 +911,17 @@
     "Nürnberg": 45
    },
    "regions": {
+    "NIEDERSACHSEN": 27,
     "BADEN_WUERTTEMBERG": 35,
     "THUERINGEN": 2,
-    "NIEDERSACHSEN": 25,
     "HESSEN": 8,
     "BAYERN": 39,
     "SACHSEN": 7,
     "BREMEN": 1,
     "RHEINLAND_PFALZ": 9,
     "HAMBURG": 3,
-    "SCHLESWIG_HOLSTEIN": 8,
-    "NORDRHEIN_WESTFALEN": 49,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "NORDRHEIN_WESTFALEN": 48,
     "BERLIN": 9,
     "BRANDENBURG": 3,
     "SAARLAND": 1
@@ -936,20 +936,20 @@
    "t": "dual",
    "total": 1880,
    "cities": {
-    "Berlin": 34,
-    "Hamburg": 49,
+    "Berlin": 33,
+    "Hamburg": 50,
     "München": 37,
-    "Köln": 29,
-    "Frankfurt am Main": 28,
-    "Stuttgart": 34,
+    "Köln": 27,
+    "Frankfurt am Main": 27,
+    "Stuttgart": 33,
     "Düsseldorf": 60,
     "Leipzig": 12,
-    "Dortmund": 72,
-    "Essen": 62,
-    "Bremen": 33,
+    "Dortmund": 74,
+    "Essen": 64,
+    "Bremen": 34,
     "Dresden": 7,
-    "Hannover": 31,
-    "Nürnberg": 30
+    "Hannover": 30,
+    "Nürnberg": 31
    },
    "regions": {
     "SCHLESWIG_HOLSTEIN": 12,
@@ -1039,21 +1039,21 @@
     "Nürnberg": 21
    },
    "regions": {
-    "BAYERN": 30,
-    "SAARLAND": 27,
-    "SCHLESWIG_HOLSTEIN": 3,
     "BADEN_WUERTTEMBERG": 20,
+    "NIEDERSACHSEN": 6,
+    "RHEINLAND_PFALZ": 20,
+    "BAYERN": 30,
+    "HAMBURG": 4,
+    "SAARLAND": 32,
+    "SACHSEN": 8,
+    "NORDRHEIN_WESTFALEN": 31,
+    "SCHLESWIG_HOLSTEIN": 3,
     "SACHSEN_ANHALT": 4,
     "BRANDENBURG": 4,
     "HESSEN": 15,
-    "RHEINLAND_PFALZ": 20,
-    "NORDRHEIN_WESTFALEN": 38,
     "THUERINGEN": 1,
-    "HAMBURG": 3,
     "MECKLENBURG_VORPOMMERN": 3,
-    "BERLIN": 12,
-    "NIEDERSACHSEN": 5,
-    "SACHSEN": 7
+    "BERLIN": 11
    }
   },
   {
@@ -1063,7 +1063,7 @@
    "g": "metal",
    "d": 3.5,
    "t": "dual",
-   "total": 1817,
+   "total": 1816,
    "cities": {
     "Berlin": 15,
     "Hamburg": 19,
@@ -1082,18 +1082,19 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 46,
-    "NIEDERSACHSEN": 26,
-    "BAYERN": 33,
-    "BADEN_WUERTTEMBERG": 25,
-    "HAMBURG": 2,
     "SACHSEN": 8,
-    "HESSEN": 10,
-    "RHEINLAND_PFALZ": 8,
+    "NIEDERSACHSEN": 27,
+    "BAYERN": 31,
+    "BADEN_WUERTTEMBERG": 26,
     "SCHLESWIG_HOLSTEIN": 8,
     "SACHSEN_ANHALT": 8,
-    "BERLIN": 2,
     "SAARLAND": 6,
+    "HESSEN": 10,
+    "THUERINGEN": 1,
     "BREMEN": 2,
+    "HAMBURG": 2,
+    "RHEINLAND_PFALZ": 7,
+    "BERLIN": 2,
     "MECKLENBURG_VORPOMMERN": 8,
     "BRANDENBURG": 8
    }
@@ -1105,7 +1106,7 @@
    "g": "office",
    "d": 3,
    "t": "dual",
-   "total": 1722,
+   "total": 1721,
    "cities": {
     "Berlin": 27,
     "Hamburg": 17,
@@ -1166,21 +1167,21 @@
     "Nürnberg": 17
    },
    "regions": {
-    "SACHSEN": 16,
     "BADEN_WUERTTEMBERG": 32,
-    "BRANDENBURG": 11,
-    "MECKLENBURG_VORPOMMERN": 8,
-    "BAYERN": 58,
-    "NORDRHEIN_WESTFALEN": 21,
-    "HESSEN": 5,
-    "NIEDERSACHSEN": 13,
-    "BERLIN": 3,
-    "SCHLESWIG_HOLSTEIN": 10,
-    "THUERINGEN": 4,
+    "THUERINGEN": 5,
     "RHEINLAND_PFALZ": 7,
-    "HAMBURG": 3,
+    "NORDRHEIN_WESTFALEN": 21,
+    "SAARLAND": 3,
+    "SACHSEN": 15,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "BAYERN": 58,
+    "NIEDERSACHSEN": 13,
     "SACHSEN_ANHALT": 6,
-    "SAARLAND": 3
+    "HESSEN": 5,
+    "MECKLENBURG_VORPOMMERN": 8,
+    "BRANDENBURG": 11,
+    "BERLIN": 3,
+    "HAMBURG": 3
    }
   },
   {
@@ -1233,29 +1234,29 @@
    "g": "health",
    "d": 3,
    "t": "dual",
-   "total": 1491,
+   "total": 1471,
    "cities": {
-    "Berlin": 59,
+    "Berlin": 60,
     "Hamburg": 45,
     "München": 26,
     "Köln": 40,
     "Frankfurt am Main": 34,
     "Stuttgart": 33,
-    "Düsseldorf": 46,
-    "Leipzig": 13,
-    "Dortmund": 46,
-    "Essen": 66,
+    "Düsseldorf": 50,
+    "Leipzig": 14,
+    "Dortmund": 54,
+    "Essen": 71,
     "Bremen": 13,
-    "Dresden": 20,
-    "Hannover": 22,
+    "Dresden": 19,
+    "Hannover": 23,
     "Nürnberg": 32
    },
    "regions": {
     "NIEDERSACHSEN": 18,
     "BADEN_WUERTTEMBERG": 14,
-    "BAYERN": 26,
+    "BAYERN": 27,
     "HESSEN": 17,
-    "NORDRHEIN_WESTFALEN": 98,
+    "NORDRHEIN_WESTFALEN": 97,
     "SACHSEN": 6,
     "SAARLAND": 1,
     "SCHLESWIG_HOLSTEIN": 2,
@@ -1336,19 +1337,19 @@
     "Nürnberg": 16
    },
    "regions": {
-    "MECKLENBURG_VORPOMMERN": 11,
-    "BAYERN": 23,
-    "SACHSEN": 4,
-    "NIEDERSACHSEN": 16,
-    "NORDRHEIN_WESTFALEN": 43,
-    "HESSEN": 6,
     "SCHLESWIG_HOLSTEIN": 56,
+    "HESSEN": 6,
+    "BADEN_WUERTTEMBERG": 16,
+    "MECKLENBURG_VORPOMMERN": 11,
+    "BAYERN": 22,
+    "SACHSEN": 3,
+    "NIEDERSACHSEN": 14,
+    "NORDRHEIN_WESTFALEN": 42,
     "HAMBURG": 7,
     "BRANDENBURG": 6,
-    "BADEN_WUERTTEMBERG": 10,
     "SAARLAND": 2,
-    "THUERINGEN": 2,
     "BERLIN": 11,
+    "THUERINGEN": 1,
     "RHEINLAND_PFALZ": 2,
     "SACHSEN_ANHALT": 1
    }
@@ -1360,7 +1361,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 1354,
+   "total": 1352,
    "cities": {
     "Berlin": 23,
     "Hamburg": 26,
@@ -1378,22 +1379,22 @@
     "Nürnberg": 16
    },
    "regions": {
-    "SAARLAND": 9,
-    "SACHSEN_ANHALT": 8,
     "RHEINLAND_PFALZ": 14,
-    "NIEDERSACHSEN": 19,
-    "HESSEN": 15,
-    "BAYERN": 33,
-    "BADEN_WUERTTEMBERG": 18,
+    "HESSEN": 14,
     "NORDRHEIN_WESTFALEN": 34,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "BREMEN": 4,
-    "BERLIN": 5,
-    "HAMBURG": 5,
-    "SACHSEN": 9,
     "THUERINGEN": 5,
     "SCHLESWIG_HOLSTEIN": 12,
-    "BRANDENBURG": 7
+    "BREMEN": 4,
+    "SAARLAND": 9,
+    "MECKLENBURG_VORPOMMERN": 3,
+    "NIEDERSACHSEN": 19,
+    "SACHSEN": 9,
+    "BAYERN": 34,
+    "HAMBURG": 5,
+    "BADEN_WUERTTEMBERG": 18,
+    "BRANDENBURG": 7,
+    "BERLIN": 5,
+    "SACHSEN_ANHALT": 8
    }
   },
   {
@@ -1421,21 +1422,21 @@
     "Nürnberg": 16
    },
    "regions": {
-    "RHEINLAND_PFALZ": 13,
-    "THUERINGEN": 6,
-    "SAARLAND": 8,
+    "SCHLESWIG_HOLSTEIN": 12,
+    "NORDRHEIN_WESTFALEN": 58,
+    "HESSEN": 22,
     "BADEN_WUERTTEMBERG": 13,
     "NIEDERSACHSEN": 26,
-    "SACHSEN": 4,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "NORDRHEIN_WESTFALEN": 58,
-    "SCHLESWIG_HOLSTEIN": 12,
     "BAYERN": 16,
-    "SACHSEN_ANHALT": 3,
-    "HESSEN": 22,
-    "BRANDENBURG": 6,
-    "BERLIN": 3,
+    "RHEINLAND_PFALZ": 14,
+    "THUERINGEN": 6,
+    "SAARLAND": 8,
     "BREMEN": 2,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "SACHSEN": 4,
+    "SACHSEN_ANHALT": 3,
+    "BRANDENBURG": 5,
+    "BERLIN": 3,
     "HAMBURG": 2
    }
   },
@@ -1464,22 +1465,22 @@
     "Nürnberg": 10
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 34,
-    "BAYERN": 27,
-    "HESSEN": 15,
-    "SACHSEN": 4,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "BRANDENBURG": 7,
-    "NIEDERSACHSEN": 36,
-    "BADEN_WUERTTEMBERG": 20,
+    "BADEN_WUERTTEMBERG": 21,
+    "THUERINGEN": 10,
+    "NORDRHEIN_WESTFALEN": 36,
+    "BREMEN": 2,
     "RHEINLAND_PFALZ": 11,
+    "NIEDERSACHSEN": 36,
+    "HESSEN": 13,
+    "BAYERN": 27,
+    "SCHLESWIG_HOLSTEIN": 5,
     "SACHSEN_ANHALT": 9,
-    "THUERINGEN": 13,
+    "MECKLENBURG_VORPOMMERN": 7,
+    "SACHSEN": 4,
+    "BRANDENBURG": 7,
     "SAARLAND": 8,
     "BERLIN": 1,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "HAMBURG": 3,
-    "BREMEN": 3
+    "HAMBURG": 3
    }
   },
   {
@@ -1507,9 +1508,9 @@
     "Nürnberg": 18
    },
    "regions": {
+    "NORDRHEIN_WESTFALEN": 62,
     "RHEINLAND_PFALZ": 17,
     "BRANDENBURG": 2,
-    "NORDRHEIN_WESTFALEN": 62,
     "HESSEN": 10,
     "SCHLESWIG_HOLSTEIN": 3,
     "NIEDERSACHSEN": 19,
@@ -1531,40 +1532,40 @@
    "g": "metal",
    "d": 2,
    "t": "dual",
-   "total": 1234,
+   "total": 1233,
    "cities": {
     "Berlin": 15,
     "Hamburg": 14,
     "München": 7,
     "Köln": 12,
-    "Frankfurt am Main": 11,
+    "Frankfurt am Main": 9,
     "Stuttgart": 11,
-    "Düsseldorf": 24,
-    "Leipzig": 5,
+    "Düsseldorf": 23,
+    "Leipzig": 4,
     "Dortmund": 25,
-    "Essen": 26,
+    "Essen": 25,
     "Bremen": 7,
     "Dresden": 21,
     "Hannover": 11,
     "Nürnberg": 3
    },
    "regions": {
-    "SACHSEN_ANHALT": 15,
-    "NIEDERSACHSEN": 23,
-    "THUERINGEN": 9,
-    "BAYERN": 27,
     "BADEN_WUERTTEMBERG": 23,
     "NORDRHEIN_WESTFALEN": 47,
-    "RHEINLAND_PFALZ": 8,
-    "SCHLESWIG_HOLSTEIN": 12,
-    "HESSEN": 11,
-    "SACHSEN": 9,
+    "THUERINGEN": 10,
+    "SACHSEN_ANHALT": 15,
+    "NIEDERSACHSEN": 23,
     "BERLIN": 4,
+    "SACHSEN": 9,
+    "MECKLENBURG_VORPOMMERN": 3,
+    "BAYERN": 26,
+    "RHEINLAND_PFALZ": 8,
+    "HESSEN": 11,
+    "SCHLESWIG_HOLSTEIN": 12,
     "BRANDENBURG": 4,
     "SAARLAND": 2,
     "HAMBURG": 2,
-    "BREMEN": 1,
-    "MECKLENBURG_VORPOMMERN": 3
+    "BREMEN": 1
    }
   },
   {
@@ -1635,21 +1636,21 @@
     "Nürnberg": 10
    },
    "regions": {
-    "SCHLESWIG_HOLSTEIN": 11,
-    "NORDRHEIN_WESTFALEN": 33,
-    "BADEN_WUERTTEMBERG": 37,
-    "RHEINLAND_PFALZ": 5,
-    "NIEDERSACHSEN": 20,
-    "SAARLAND": 5,
     "SACHSEN": 7,
-    "SACHSEN_ANHALT": 7,
     "BERLIN": 11,
+    "THUERINGEN": 6,
+    "RHEINLAND_PFALZ": 5,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "NIEDERSACHSEN": 20,
+    "SCHLESWIG_HOLSTEIN": 11,
+    "NORDRHEIN_WESTFALEN": 32,
+    "SACHSEN_ANHALT": 8,
+    "BADEN_WUERTTEMBERG": 37,
+    "SAARLAND": 5,
     "BAYERN": 26,
     "HESSEN": 17,
     "BRANDENBURG": 7,
-    "SONSTIGES": 1,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "THUERINGEN": 6
+    "SONSTIGES": 1
    }
   },
   {
@@ -1677,22 +1678,22 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 25,
-    "BAYERN": 27,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "RHEINLAND_PFALZ": 8,
     "NIEDERSACHSEN": 32,
-    "SACHSEN": 5,
-    "BERLIN": 4,
-    "HESSEN": 17,
-    "SACHSEN_ANHALT": 10,
-    "SAARLAND": 5,
-    "BRANDENBURG": 8,
-    "HAMBURG": 2,
-    "SCHLESWIG_HOLSTEIN": 9,
+    "BADEN_WUERTTEMBERG": 24,
+    "BAYERN": 28,
+    "RHEINLAND_PFALZ": 8,
     "NORDRHEIN_WESTFALEN": 37,
-    "SONSTIGES": 1,
-    "THUERINGEN": 4
+    "HESSEN": 17,
+    "SCHLESWIG_HOLSTEIN": 9,
+    "SAARLAND": 5,
+    "SACHSEN": 5,
+    "THUERINGEN": 4,
+    "BRANDENBURG": 8,
+    "SACHSEN_ANHALT": 10,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "BERLIN": 4,
+    "HAMBURG": 2,
+    "SONSTIGES": 1
    }
   },
   {
@@ -1720,21 +1721,21 @@
     "Nürnberg": 15
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 26,
+    "SACHSEN_ANHALT": 29,
     "NORDRHEIN_WESTFALEN": 41,
+    "SAARLAND": 5,
+    "SACHSEN": 14,
+    "NIEDERSACHSEN": 36,
+    "BRANDENBURG": 2,
+    "THUERINGEN": 1,
+    "BADEN_WUERTTEMBERG": 27,
     "BAYERN": 14,
-    "SACHSEN_ANHALT": 27,
-    "BRANDENBURG": 6,
     "SCHLESWIG_HOLSTEIN": 5,
     "BERLIN": 11,
-    "NIEDERSACHSEN": 38,
-    "SACHSEN": 13,
     "RHEINLAND_PFALZ": 3,
     "HAMBURG": 3,
     "HESSEN": 2,
-    "THUERINGEN": 1,
     "MECKLENBURG_VORPOMMERN": 3,
-    "SAARLAND": 3,
     "BREMEN": 4
    }
   },
@@ -1832,37 +1833,37 @@
    "t": "dual",
    "total": 1132,
    "cities": {
-    "Berlin": 17,
-    "Hamburg": 15,
+    "Berlin": 18,
+    "Hamburg": 14,
     "München": 5,
     "Köln": 11,
-    "Frankfurt am Main": 5,
+    "Frankfurt am Main": 6,
     "Stuttgart": 15,
     "Düsseldorf": 18,
     "Leipzig": 9,
-    "Dortmund": 20,
+    "Dortmund": 21,
     "Essen": 20,
-    "Bremen": 25,
+    "Bremen": 26,
     "Dresden": 16,
     "Hannover": 2,
     "Nürnberg": 1
    },
    "regions": {
-    "NIEDERSACHSEN": 18,
-    "NORDRHEIN_WESTFALEN": 36,
-    "BAYERN": 22,
-    "SACHSEN": 13,
     "BADEN_WUERTTEMBERG": 33,
-    "HESSEN": 8,
-    "SACHSEN_ANHALT": 14,
-    "BERLIN": 6,
-    "MECKLENBURG_VORPOMMERN": 11,
-    "THUERINGEN": 10,
+    "BAYERN": 23,
+    "NORDRHEIN_WESTFALEN": 36,
+    "HESSEN": 7,
+    "SACHSEN_ANHALT": 16,
     "SCHLESWIG_HOLSTEIN": 4,
     "RHEINLAND_PFALZ": 12,
-    "BRANDENBURG": 5,
-    "BREMEN": 6,
-    "HAMBURG": 2
+    "MECKLENBURG_VORPOMMERN": 11,
+    "THUERINGEN": 9,
+    "SACHSEN": 13,
+    "NIEDERSACHSEN": 18,
+    "BERLIN": 6,
+    "BRANDENBURG": 4,
+    "HAMBURG": 2,
+    "BREMEN": 6
    }
   },
   {
@@ -1890,20 +1891,20 @@
     "Nürnberg": 3
    },
    "regions": {
-    "RHEINLAND_PFALZ": 13,
-    "SAARLAND": 5,
-    "SCHLESWIG_HOLSTEIN": 13,
-    "BAYERN": 62,
     "NORDRHEIN_WESTFALEN": 14,
-    "BADEN_WUERTTEMBERG": 41,
-    "THUERINGEN": 4,
-    "NIEDERSACHSEN": 24,
+    "RHEINLAND_PFALZ": 13,
+    "NIEDERSACHSEN": 23,
+    "BAYERN": 62,
+    "SAARLAND": 5,
     "SACHSEN_ANHALT": 5,
-    "SACHSEN": 4,
-    "MECKLENBURG_VORPOMMERN": 5,
+    "BADEN_WUERTTEMBERG": 42,
     "HESSEN": 7,
-    "BERLIN": 1,
-    "BRANDENBURG": 2
+    "THUERINGEN": 4,
+    "SCHLESWIG_HOLSTEIN": 13,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "SACHSEN": 4,
+    "BRANDENBURG": 2,
+    "BERLIN": 1
    }
   },
   {
@@ -1913,7 +1914,7 @@
    "g": "it",
    "d": 3,
    "t": "it",
-   "total": 971,
+   "total": 970,
    "cities": {
     "Berlin": 11,
     "Hamburg": 26,
@@ -1931,6 +1932,7 @@
     "Nürnberg": 25
    },
    "regions": {
+    "BAYERN": 32,
     "NORDRHEIN_WESTFALEN": 69,
     "HAMBURG": 10,
     "BADEN_WUERTTEMBERG": 24,
@@ -1938,7 +1940,6 @@
     "SACHSEN_ANHALT": 4,
     "BERLIN": 2,
     "RHEINLAND_PFALZ": 5,
-    "BAYERN": 32,
     "NIEDERSACHSEN": 26,
     "HESSEN": 12,
     "BREMEN": 2,
@@ -1955,7 +1956,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 993,
+   "total": 992,
    "cities": {
     "Berlin": 8,
     "Hamburg": 15,
@@ -1973,22 +1974,22 @@
     "Nürnberg": 9
    },
    "regions": {
-    "HAMBURG": 5,
-    "SACHSEN": 19,
-    "BERLIN": 3,
     "NORDRHEIN_WESTFALEN": 41,
-    "BAYERN": 27,
-    "BREMEN": 3,
     "BADEN_WUERTTEMBERG": 24,
-    "NIEDERSACHSEN": 15,
-    "SCHLESWIG_HOLSTEIN": 9,
     "MECKLENBURG_VORPOMMERN": 11,
-    "SACHSEN_ANHALT": 10,
-    "HESSEN": 7,
-    "RHEINLAND_PFALZ": 13,
     "THUERINGEN": 5,
+    "BAYERN": 27,
+    "SACHSEN_ANHALT": 10,
+    "BREMEN": 3,
+    "HAMBURG": 5,
+    "SCHLESWIG_HOLSTEIN": 9,
+    "NIEDERSACHSEN": 15,
+    "HESSEN": 7,
+    "BERLIN": 3,
+    "BRANDENBURG": 5,
     "SAARLAND": 3,
-    "BRANDENBURG": 5
+    "RHEINLAND_PFALZ": 13,
+    "SACHSEN": 19
    }
   },
   {
@@ -2016,19 +2017,19 @@
     "Nürnberg": 16
    },
    "regions": {
+    "BAYERN": 31,
     "BADEN_WUERTTEMBERG": 45,
-    "BAYERN": 32,
+    "NIEDERSACHSEN": 6,
     "NORDRHEIN_WESTFALEN": 58,
-    "SACHSEN": 19,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "BRANDENBURG": 6,
+    "THUERINGEN": 8,
+    "SAARLAND": 1,
     "RHEINLAND_PFALZ": 6,
     "SACHSEN_ANHALT": 6,
+    "BRANDENBURG": 6,
     "HESSEN": 7,
-    "NIEDERSACHSEN": 6,
-    "THUERINGEN": 8,
+    "SACHSEN": 20,
     "SCHLESWIG_HOLSTEIN": 2,
-    "SAARLAND": 1,
+    "MECKLENBURG_VORPOMMERN": 3,
     "BERLIN": 1
    }
   },
@@ -2057,22 +2058,22 @@
     "Nürnberg": 10
    },
    "regions": {
-    "HESSEN": 12,
-    "NORDRHEIN_WESTFALEN": 57,
-    "BAYERN": 31,
-    "THUERINGEN": 12,
-    "SACHSEN": 12,
+    "BADEN_WUERTTEMBERG": 25,
     "NIEDERSACHSEN": 22,
-    "SACHSEN_ANHALT": 7,
-    "BADEN_WUERTTEMBERG": 26,
+    "NORDRHEIN_WESTFALEN": 58,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "THUERINGEN": 12,
+    "HESSEN": 12,
     "SAARLAND": 2,
     "BRANDENBURG": 7,
-    "BREMEN": 3,
     "RHEINLAND_PFALZ": 3,
-    "BERLIN": 1,
+    "BREMEN": 3,
+    "BAYERN": 31,
     "SCHLESWIG_HOLSTEIN": 2,
-    "HAMBURG": 1,
-    "MECKLENBURG_VORPOMMERN": 2
+    "SACHSEN_ANHALT": 7,
+    "SACHSEN": 12,
+    "BERLIN": 1,
+    "HAMBURG": 1
    }
   },
   {
@@ -2100,20 +2101,20 @@
     "Nürnberg": 7
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 25,
-    "NIEDERSACHSEN": 37,
-    "RHEINLAND_PFALZ": 10,
-    "BAYERN": 26,
-    "BRANDENBURG": 13,
-    "SCHLESWIG_HOLSTEIN": 12,
-    "NORDRHEIN_WESTFALEN": 31,
-    "HESSEN": 11,
-    "HAMBURG": 4,
     "SACHSEN_ANHALT": 7,
-    "THUERINGEN": 9,
-    "SACHSEN": 7,
+    "NIEDERSACHSEN": 37,
+    "BAYERN": 26,
+    "NORDRHEIN_WESTFALEN": 31,
     "MECKLENBURG_VORPOMMERN": 6,
-    "SAARLAND": 2
+    "SCHLESWIG_HOLSTEIN": 12,
+    "SACHSEN": 7,
+    "HESSEN": 11,
+    "RHEINLAND_PFALZ": 10,
+    "BRANDENBURG": 13,
+    "BADEN_WUERTTEMBERG": 25,
+    "THUERINGEN": 9,
+    "SAARLAND": 2,
+    "HAMBURG": 4
    }
   },
   {
@@ -2125,39 +2126,39 @@
    "t": "dual",
    "total": 782,
    "cities": {
-    "Berlin": 20,
-    "Hamburg": 18,
+    "Berlin": 21,
+    "Hamburg": 19,
     "München": 7,
     "Köln": 11,
     "Frankfurt am Main": 3,
-    "Stuttgart": 24,
+    "Stuttgart": 23,
     "Düsseldorf": 27,
     "Leipzig": 2,
     "Dortmund": 38,
-    "Essen": 41,
+    "Essen": 40,
     "Bremen": 16,
     "Dresden": 8,
     "Hannover": 8,
     "Nürnberg": 9
    },
    "regions": {
+    "BADEN_WUERTTEMBERG": 33,
     "NORDRHEIN_WESTFALEN": 40,
-    "BADEN_WUERTTEMBERG": 34,
-    "HESSEN": 5,
-    "HAMBURG": 6,
-    "SAARLAND": 6,
-    "BERLIN": 9,
-    "SCHLESWIG_HOLSTEIN": 9,
     "BAYERN": 32,
-    "NIEDERSACHSEN": 28,
-    "RHEINLAND_PFALZ": 5,
-    "SACHSEN_ANHALT": 4,
-    "SACHSEN": 3,
-    "BRANDENBURG": 8,
-    "BREMEN": 3,
     "MECKLENBURG_VORPOMMERN": 5,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "NIEDERSACHSEN": 28,
+    "SAARLAND": 6,
+    "SACHSEN_ANHALT": 4,
+    "BRANDENBURG": 9,
+    "HAMBURG": 6,
+    "BREMEN": 3,
+    "RHEINLAND_PFALZ": 5,
+    "BERLIN": 8,
+    "SONSTIGES": 1,
     "THUERINGEN": 2,
-    "SONSTIGES": 1
+    "HESSEN": 5,
+    "SACHSEN": 3
    }
   },
   {
@@ -2185,21 +2186,21 @@
     "Nürnberg": 7
    },
    "regions": {
-    "BAYERN": 38,
-    "NORDRHEIN_WESTFALEN": 41,
-    "BADEN_WUERTTEMBERG": 35,
-    "BRANDENBURG": 5,
-    "NIEDERSACHSEN": 23,
-    "HAMBURG": 2,
-    "SCHLESWIG_HOLSTEIN": 7,
-    "SACHSEN": 11,
-    "HESSEN": 11,
     "THUERINGEN": 4,
-    "MECKLENBURG_VORPOMMERN": 5,
+    "NORDRHEIN_WESTFALEN": 41,
     "SAARLAND": 6,
+    "BRANDENBURG": 5,
+    "BREMEN": 1,
+    "BADEN_WUERTTEMBERG": 35,
+    "BAYERN": 38,
+    "HAMBURG": 2,
+    "SACHSEN": 11,
+    "NIEDERSACHSEN": 23,
+    "HESSEN": 11,
     "RHEINLAND_PFALZ": 10,
-    "SACHSEN_ANHALT": 1,
-    "BREMEN": 1
+    "SCHLESWIG_HOLSTEIN": 7,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "SACHSEN_ANHALT": 1
    }
   },
   {
@@ -2227,21 +2228,21 @@
     "Nürnberg": 12
    },
    "regions": {
-    "SACHSEN_ANHALT": 6,
-    "BADEN_WUERTTEMBERG": 37,
-    "NORDRHEIN_WESTFALEN": 31,
-    "BRANDENBURG": 12,
-    "SCHLESWIG_HOLSTEIN": 7,
-    "SACHSEN": 20,
-    "BAYERN": 35,
-    "BERLIN": 5,
-    "NIEDERSACHSEN": 7,
-    "RHEINLAND_PFALZ": 5,
-    "HESSEN": 6,
-    "HAMBURG": 11,
-    "MECKLENBURG_VORPOMMERN": 5,
     "THUERINGEN": 5,
-    "SAARLAND": 5
+    "RHEINLAND_PFALZ": 5,
+    "SAARLAND": 5,
+    "SACHSEN_ANHALT": 6,
+    "NORDRHEIN_WESTFALEN": 30,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "BAYERN": 35,
+    "BADEN_WUERTTEMBERG": 37,
+    "BRANDENBURG": 12,
+    "HAMBURG": 11,
+    "SACHSEN": 20,
+    "NIEDERSACHSEN": 8,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "HESSEN": 6,
+    "BERLIN": 5
    }
   },
   {
@@ -2270,21 +2271,21 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 55,
-    "NIEDERSACHSEN": 22,
-    "BREMEN": 7,
-    "BADEN_WUERTTEMBERG": 17,
-    "BERLIN": 2,
-    "SACHSEN": 7,
-    "BAYERN": 37,
-    "HAMBURG": 4,
+    "BAYERN": 35,
     "SAARLAND": 10,
-    "RHEINLAND_PFALZ": 7,
-    "THUERINGEN": 3,
-    "SCHLESWIG_HOLSTEIN": 6,
-    "HESSEN": 17,
+    "BREMEN": 7,
     "MECKLENBURG_VORPOMMERN": 2,
+    "BADEN_WUERTTEMBERG": 17,
+    "SCHLESWIG_HOLSTEIN": 6,
+    "THUERINGEN": 3,
+    "RHEINLAND_PFALZ": 7,
+    "NIEDERSACHSEN": 22,
     "BRANDENBURG": 3,
-    "SACHSEN_ANHALT": 1
+    "HESSEN": 19,
+    "HAMBURG": 3,
+    "SACHSEN": 7,
+    "SACHSEN_ANHALT": 2,
+    "BERLIN": 2
    }
   },
   {
@@ -2312,19 +2313,19 @@
     "Nürnberg": 2
    },
    "regions": {
-    "NIEDERSACHSEN": 28,
-    "BADEN_WUERTTEMBERG": 39,
-    "THUERINGEN": 3,
+    "BADEN_WUERTTEMBERG": 38,
+    "SCHLESWIG_HOLSTEIN": 9,
     "HESSEN": 15,
-    "BAYERN": 29,
+    "SAARLAND": 5,
+    "NIEDERSACHSEN": 28,
     "NORDRHEIN_WESTFALEN": 54,
+    "RHEINLAND_PFALZ": 7,
+    "THUERINGEN": 3,
+    "BAYERN": 30,
+    "HAMBURG": 2,
+    "SACHSEN": 4,
     "MECKLENBURG_VORPOMMERN": 1,
     "SACHSEN_ANHALT": 3,
-    "SCHLESWIG_HOLSTEIN": 9,
-    "RHEINLAND_PFALZ": 7,
-    "SACHSEN": 4,
-    "SAARLAND": 5,
-    "HAMBURG": 2,
     "BRANDENBURG": 1
    }
   },
@@ -2353,21 +2354,21 @@
     "Nürnberg": 7
    },
    "regions": {
-    "NIEDERSACHSEN": 37,
-    "BRANDENBURG": 9,
-    "BADEN_WUERTTEMBERG": 29,
-    "THUERINGEN": 12,
     "BAYERN": 32,
-    "SACHSEN": 10,
-    "NORDRHEIN_WESTFALEN": 35,
-    "BREMEN": 3,
+    "NORDRHEIN_WESTFALEN": 36,
+    "NIEDERSACHSEN": 37,
+    "BADEN_WUERTTEMBERG": 29,
     "HESSEN": 8,
     "SACHSEN_ANHALT": 8,
-    "SCHLESWIG_HOLSTEIN": 1,
-    "RHEINLAND_PFALZ": 7,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "BERLIN": 1,
     "SAARLAND": 4,
+    "RHEINLAND_PFALZ": 7,
+    "THUERINGEN": 11,
+    "BREMEN": 3,
+    "BRANDENBURG": 9,
+    "SACHSEN": 10,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "BERLIN": 1,
     "HAMBURG": 3
    }
   },
@@ -2397,19 +2398,19 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 43,
-    "BAYERN": 42,
-    "RHEINLAND_PFALZ": 9,
-    "NORDRHEIN_WESTFALEN": 38,
-    "SACHSEN": 15,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "BRANDENBURG": 5,
-    "NIEDERSACHSEN": 13,
-    "HESSEN": 11,
+    "NORDRHEIN_WESTFALEN": 37,
     "THUERINGEN": 11,
-    "SACHSEN_ANHALT": 5,
-    "BERLIN": 2,
     "SAARLAND": 1,
-    "SCHLESWIG_HOLSTEIN": 3
+    "SACHSEN": 15,
+    "RHEINLAND_PFALZ": 9,
+    "SCHLESWIG_HOLSTEIN": 3,
+    "NIEDERSACHSEN": 13,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "BAYERN": 42,
+    "BRANDENBURG": 5,
+    "HESSEN": 12,
+    "SACHSEN_ANHALT": 5,
+    "BERLIN": 2
    }
   },
   {
@@ -2422,8 +2423,8 @@
    "total": 618,
    "cities": {
     "Berlin": 2,
-    "Hamburg": 20,
-    "München": 6,
+    "Hamburg": 21,
+    "München": 4,
     "Köln": 4,
     "Frankfurt am Main": 2,
     "Stuttgart": 14,
@@ -2433,25 +2434,25 @@
     "Essen": 3,
     "Bremen": 8,
     "Dresden": 1,
-    "Hannover": 2,
-    "Nürnberg": 6
+    "Hannover": 3,
+    "Nürnberg": 5
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 47,
-    "NORDRHEIN_WESTFALEN": 33,
-    "HESSEN": 9,
-    "NIEDERSACHSEN": 27,
-    "RHEINLAND_PFALZ": 7,
-    "HAMBURG": 4,
     "SCHLESWIG_HOLSTEIN": 12,
-    "BAYERN": 47,
-    "SACHSEN": 3,
-    "SAARLAND": 3,
+    "NORDRHEIN_WESTFALEN": 33,
+    "RHEINLAND_PFALZ": 7,
+    "BADEN_WUERTTEMBERG": 47,
+    "NIEDERSACHSEN": 27,
+    "HAMBURG": 4,
     "SACHSEN_ANHALT": 2,
-    "BREMEN": 1,
-    "BRANDENBURG": 1,
     "SONSTIGES": 1,
-    "THUERINGEN": 3
+    "BAYERN": 47,
+    "HESSEN": 9,
+    "SAARLAND": 3,
+    "THUERINGEN": 3,
+    "BRANDENBURG": 1,
+    "SACHSEN": 3,
+    "BREMEN": 1
    }
   },
   {
@@ -2479,21 +2480,21 @@
     "Nürnberg": 9
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 56,
     "BAYERN": 27,
-    "RHEINLAND_PFALZ": 13,
-    "MECKLENBURG_VORPOMMERN": 6,
+    "NORDRHEIN_WESTFALEN": 56,
+    "SACHSEN_ANHALT": 6,
+    "THUERINGEN": 6,
     "BADEN_WUERTTEMBERG": 20,
     "NIEDERSACHSEN": 28,
-    "BRANDENBURG": 7,
-    "SACHSEN_ANHALT": 6,
-    "HAMBURG": 2,
-    "THUERINGEN": 6,
-    "HESSEN": 12,
-    "BERLIN": 2,
     "SCHLESWIG_HOLSTEIN": 10,
-    "SAARLAND": 2,
-    "SACHSEN": 3
+    "HESSEN": 12,
+    "HAMBURG": 2,
+    "RHEINLAND_PFALZ": 13,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "SACHSEN": 3,
+    "BRANDENBURG": 7,
+    "BERLIN": 2,
+    "SAARLAND": 2
    }
   },
   {
@@ -2521,23 +2522,23 @@
     "Nürnberg": 8
    },
    "regions": {
+    "BAYERN": 33,
+    "BADEN_WUERTTEMBERG": 30,
     "NORDRHEIN_WESTFALEN": 48,
-    "BADEN_WUERTTEMBERG": 31,
-    "BAYERN": 32,
-    "HESSEN": 15,
-    "SACHSEN_ANHALT": 3,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "NIEDERSACHSEN": 20,
-    "SAARLAND": 8,
-    "SACHSEN": 8,
     "HAMBURG": 9,
-    "BRANDENBURG": 2,
-    "BERLIN": 6,
     "THUERINGEN": 5,
-    "MECKLENBURG_VORPOMMERN": 1,
+    "NIEDERSACHSEN": 20,
     "BREMEN": 3,
-    "SONSTIGES": 1,
-    "RHEINLAND_PFALZ": 4
+    "HESSEN": 15,
+    "BERLIN": 6,
+    "RHEINLAND_PFALZ": 4,
+    "SACHSEN_ANHALT": 3,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "SAARLAND": 7,
+    "SACHSEN": 8,
+    "SCHLESWIG_HOLSTEIN": 4,
+    "BRANDENBURG": 2,
+    "SONSTIGES": 1
    }
   },
   {
@@ -2547,7 +2548,7 @@
    "g": "elec",
    "d": 3.5,
    "t": "dual",
-   "total": 574,
+   "total": 573,
    "cities": {
     "Berlin": 10,
     "Hamburg": 12,
@@ -2565,19 +2566,19 @@
     "Nürnberg": 7
    },
    "regions": {
-    "BAYERN": 37,
     "BADEN_WUERTTEMBERG": 44,
-    "SACHSEN": 9,
+    "BAYERN": 37,
+    "BRANDENBURG": 10,
     "NORDRHEIN_WESTFALEN": 29,
-    "BREMEN": 4,
-    "SACHSEN_ANHALT": 3,
+    "THUERINGEN": 7,
+    "HESSEN": 10,
     "NIEDERSACHSEN": 21,
-    "HESSEN": 11,
-    "SCHLESWIG_HOLSTEIN": 15,
+    "BREMEN": 4,
+    "SCHLESWIG_HOLSTEIN": 16,
+    "SACHSEN": 9,
+    "SACHSEN_ANHALT": 3,
     "BERLIN": 1,
     "HAMBURG": 1,
-    "THUERINGEN": 7,
-    "BRANDENBURG": 10,
     "RHEINLAND_PFALZ": 5,
     "MECKLENBURG_VORPOMMERN": 2,
     "SAARLAND": 1
@@ -2608,21 +2609,21 @@
     "Nürnberg": 10
    },
    "regions": {
-    "BERLIN": 5,
-    "SACHSEN_ANHALT": 12,
-    "BAYERN": 19,
-    "BRANDENBURG": 23,
-    "NORDRHEIN_WESTFALEN": 21,
-    "BREMEN": 3,
-    "NIEDERSACHSEN": 18,
     "BADEN_WUERTTEMBERG": 26,
-    "HESSEN": 15,
+    "BRANDENBURG": 23,
+    "THUERINGEN": 18,
+    "MECKLENBURG_VORPOMMERN": 3,
+    "BAYERN": 19,
+    "SACHSEN_ANHALT": 12,
+    "NIEDERSACHSEN": 17,
     "SACHSEN": 28,
+    "NORDRHEIN_WESTFALEN": 21,
     "HAMBURG": 3,
+    "HESSEN": 15,
     "SAARLAND": 3,
     "RHEINLAND_PFALZ": 3,
-    "THUERINGEN": 17,
-    "MECKLENBURG_VORPOMMERN": 3
+    "BERLIN": 5,
+    "BREMEN": 3
    }
   },
   {
@@ -2650,22 +2651,22 @@
     "Nürnberg": 3
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 47,
-    "BAYERN": 38,
-    "THUERINGEN": 10,
-    "BRANDENBURG": 4,
+    "NORDRHEIN_WESTFALEN": 48,
     "NIEDERSACHSEN": 20,
     "SACHSEN_ANHALT": 5,
-    "BADEN_WUERTTEMBERG": 19,
-    "SAARLAND": 8,
-    "HESSEN": 9,
-    "SCHLESWIG_HOLSTEIN": 6,
     "RHEINLAND_PFALZ": 18,
-    "HAMBURG": 1,
-    "BERLIN": 2,
-    "MECKLENBURG_VORPOMMERN": 4,
+    "BADEN_WUERTTEMBERG": 19,
+    "HESSEN": 10,
+    "BREMEN": 1,
+    "SCHLESWIG_HOLSTEIN": 6,
+    "SAARLAND": 8,
+    "BAYERN": 37,
+    "BERLIN": 1,
     "SACHSEN": 8,
-    "BREMEN": 1
+    "THUERINGEN": 10,
+    "MECKLENBURG_VORPOMMERN": 4,
+    "BRANDENBURG": 4,
+    "HAMBURG": 1
    }
   },
   {
@@ -2693,22 +2694,22 @@
     "Nürnberg": 6
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 16,
-    "NIEDERSACHSEN": 38,
-    "BAYERN": 32,
     "NORDRHEIN_WESTFALEN": 28,
-    "RHEINLAND_PFALZ": 5,
-    "THUERINGEN": 5,
-    "SACHSEN": 9,
-    "BERLIN": 7,
-    "SCHLESWIG_HOLSTEIN": 13,
-    "SACHSEN_ANHALT": 16,
     "HESSEN": 7,
+    "MECKLENBURG_VORPOMMERN": 7,
+    "SACHSEN_ANHALT": 16,
+    "BERLIN": 7,
+    "BRANDENBURG": 9,
+    "NIEDERSACHSEN": 38,
+    "SACHSEN": 10,
+    "THUERINGEN": 5,
     "BREMEN": 3,
-    "BRANDENBURG": 10,
+    "SCHLESWIG_HOLSTEIN": 13,
+    "BAYERN": 32,
+    "RHEINLAND_PFALZ": 5,
+    "BADEN_WUERTTEMBERG": 16,
     "SAARLAND": 1,
-    "HAMBURG": 3,
-    "MECKLENBURG_VORPOMMERN": 7
+    "HAMBURG": 3
    }
   },
   {
@@ -2718,18 +2719,18 @@
    "g": "health",
    "d": 3,
    "t": "school",
-   "total": 544,
+   "total": 542,
    "cities": {
-    "Berlin": 7,
-    "Hamburg": 3,
+    "Berlin": 8,
+    "Hamburg": 5,
     "München": 5,
     "Köln": 12,
-    "Frankfurt am Main": 21,
-    "Stuttgart": 50,
-    "Düsseldorf": 19,
+    "Frankfurt am Main": 23,
+    "Stuttgart": 51,
+    "Düsseldorf": 20,
     "Leipzig": 1,
     "Dortmund": 31,
-    "Essen": 21,
+    "Essen": 19,
     "Bremen": 0,
     "Dresden": 1,
     "Hannover": 1,
@@ -2737,6 +2738,7 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 61,
+    "BRANDENBURG": 3,
     "SAARLAND": 9,
     "RHEINLAND_PFALZ": 22,
     "BERLIN": 3,
@@ -2747,7 +2749,6 @@
     "MECKLENBURG_VORPOMMERN": 4,
     "SCHLESWIG_HOLSTEIN": 15,
     "BAYERN": 21,
-    "BRANDENBURG": 3,
     "SACHSEN_ANHALT": 1,
     "SACHSEN": 2
    }
@@ -2820,22 +2821,22 @@
     "Nürnberg": 8
    },
    "regions": {
-    "BAYERN": 49,
     "SCHLESWIG_HOLSTEIN": 29,
-    "BADEN_WUERTTEMBERG": 22,
-    "NORDRHEIN_WESTFALEN": 23,
-    "NIEDERSACHSEN": 26,
-    "HAMBURG": 5,
-    "BREMEN": 3,
-    "SACHSEN_ANHALT": 7,
-    "BERLIN": 7,
-    "SACHSEN": 5,
-    "THUERINGEN": 7,
+    "BADEN_WUERTTEMBERG": 24,
+    "MECKLENBURG_VORPOMMERN": 2,
     "RHEINLAND_PFALZ": 8,
+    "NORDRHEIN_WESTFALEN": 22,
+    "NIEDERSACHSEN": 26,
+    "BAYERN": 48,
+    "THUERINGEN": 7,
+    "BERLIN": 7,
     "HESSEN": 4,
+    "SACHSEN_ANHALT": 7,
     "BRANDENBURG": 2,
-    "SAARLAND": 1,
-    "MECKLENBURG_VORPOMMERN": 2
+    "HAMBURG": 5,
+    "SACHSEN": 5,
+    "BREMEN": 3,
+    "SAARLAND": 1
    }
   },
   {
@@ -2863,22 +2864,22 @@
     "Nürnberg": 4
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 41,
+    "BADEN_WUERTTEMBERG": 29,
     "THUERINGEN": 3,
-    "BADEN_WUERTTEMBERG": 28,
-    "SAARLAND": 2,
-    "NIEDERSACHSEN": 37,
-    "SCHLESWIG_HOLSTEIN": 13,
-    "RHEINLAND_PFALZ": 2,
-    "BREMEN": 6,
-    "BAYERN": 28,
-    "HESSEN": 10,
-    "BERLIN": 7,
     "MECKLENBURG_VORPOMMERN": 7,
-    "HAMBURG": 5,
+    "NIEDERSACHSEN": 37,
+    "RHEINLAND_PFALZ": 2,
+    "BAYERN": 28,
+    "NORDRHEIN_WESTFALEN": 40,
+    "SCHLESWIG_HOLSTEIN": 13,
     "BRANDENBURG": 7,
+    "HESSEN": 10,
+    "SACHSEN": 2,
+    "HAMBURG": 5,
+    "BERLIN": 7,
     "SACHSEN_ANHALT": 2,
-    "SACHSEN": 2
+    "SAARLAND": 2,
+    "BREMEN": 6
    }
   },
   {
@@ -2906,18 +2907,18 @@
     "Nürnberg": 2
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 59,
-    "BERLIN": 12,
-    "HESSEN": 11,
+    "SACHSEN_ANHALT": 11,
     "SACHSEN": 35,
+    "SAARLAND": 19,
+    "NORDRHEIN_WESTFALEN": 59,
     "THUERINGEN": 9,
+    "BERLIN": 11,
     "NIEDERSACHSEN": 10,
+    "HESSEN": 11,
     "SCHLESWIG_HOLSTEIN": 5,
     "RHEINLAND_PFALZ": 2,
-    "SAARLAND": 19,
     "BAYERN": 18,
     "BADEN_WUERTTEMBERG": 4,
-    "SACHSEN_ANHALT": 10,
     "BREMEN": 3,
     "HAMBURG": 1,
     "BRANDENBURG": 1,
@@ -2931,7 +2932,7 @@
    "g": "health",
    "d": 1,
    "t": "help",
-   "total": 446,
+   "total": 445,
    "cities": {
     "Berlin": 2,
     "Hamburg": 5,
@@ -2949,15 +2950,15 @@
     "Nürnberg": 3
    },
    "regions": {
-    "HESSEN": 16,
-    "RHEINLAND_PFALZ": 39,
-    "SACHSEN_ANHALT": 14,
     "BADEN_WUERTTEMBERG": 51,
-    "NORDRHEIN_WESTFALEN": 13,
+    "RHEINLAND_PFALZ": 40,
     "BAYERN": 32,
-    "MECKLENBURG_VORPOMMERN": 16,
-    "BRANDENBURG": 3,
+    "SACHSEN_ANHALT": 14,
+    "MECKLENBURG_VORPOMMERN": 15,
     "THUERINGEN": 6,
+    "HESSEN": 15,
+    "NORDRHEIN_WESTFALEN": 13,
+    "BRANDENBURG": 3,
     "SCHLESWIG_HOLSTEIN": 7,
     "HAMBURG": 2,
     "SACHSEN": 1
@@ -2988,20 +2989,20 @@
     "Nürnberg": 7
    },
    "regions": {
-    "SCHLESWIG_HOLSTEIN": 10,
     "BADEN_WUERTTEMBERG": 36,
-    "RHEINLAND_PFALZ": 13,
-    "HESSEN": 18,
-    "SACHSEN": 2,
-    "BERLIN": 5,
+    "NIEDERSACHSEN": 11,
     "BAYERN": 25,
-    "BREMEN": 8,
+    "RHEINLAND_PFALZ": 13,
     "NORDRHEIN_WESTFALEN": 57,
-    "NIEDERSACHSEN": 12,
+    "BERLIN": 5,
+    "BREMEN": 9,
     "HAMBURG": 5,
-    "THUERINGEN": 5,
-    "SACHSEN_ANHALT": 1,
     "BRANDENBURG": 2,
+    "THUERINGEN": 5,
+    "HESSEN": 18,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "SACHSEN": 2,
+    "SACHSEN_ANHALT": 1,
     "SAARLAND": 1
    }
   },
@@ -3015,37 +3016,37 @@
    "total": 432,
    "cities": {
     "Berlin": 11,
-    "Hamburg": 42,
+    "Hamburg": 44,
     "München": 5,
-    "Köln": 8,
+    "Köln": 9,
     "Frankfurt am Main": 8,
-    "Stuttgart": 11,
-    "Düsseldorf": 12,
+    "Stuttgart": 13,
+    "Düsseldorf": 14,
     "Leipzig": 0,
     "Dortmund": 11,
-    "Essen": 13,
+    "Essen": 16,
     "Bremen": 24,
     "Dresden": 2,
-    "Hannover": 10,
+    "Hannover": 9,
     "Nürnberg": 12
    },
    "regions": {
-    "BREMEN": 12,
-    "NORDRHEIN_WESTFALEN": 36,
+    "BAYERN": 23,
+    "SCHLESWIG_HOLSTEIN": 9,
     "HAMBURG": 13,
     "NIEDERSACHSEN": 24,
+    "NORDRHEIN_WESTFALEN": 36,
     "BADEN_WUERTTEMBERG": 42,
-    "THUERINGEN": 1,
-    "SCHLESWIG_HOLSTEIN": 9,
-    "SAARLAND": 2,
-    "BAYERN": 23,
-    "SACHSEN": 6,
-    "SACHSEN_ANHALT": 2,
-    "BRANDENBURG": 6,
     "HESSEN": 11,
+    "SACHSEN_ANHALT": 2,
+    "BREMEN": 12,
+    "RHEINLAND_PFALZ": 6,
+    "SACHSEN": 6,
     "BERLIN": 4,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "RHEINLAND_PFALZ": 6
+    "THUERINGEN": 1,
+    "SAARLAND": 2,
+    "BRANDENBURG": 6,
+    "MECKLENBURG_VORPOMMERN": 3
    }
   },
   {
@@ -3073,22 +3074,22 @@
     "Nürnberg": 8
    },
    "regions": {
-    "BRANDENBURG": 6,
     "BADEN_WUERTTEMBERG": 17,
     "NORDRHEIN_WESTFALEN": 49,
-    "BERLIN": 7,
-    "HESSEN": 15,
-    "BAYERN": 22,
     "NIEDERSACHSEN": 29,
-    "THUERINGEN": 9,
+    "BAYERN": 22,
+    "HESSEN": 15,
+    "BRANDENBURG": 6,
     "RHEINLAND_PFALZ": 11,
-    "SCHLESWIG_HOLSTEIN": 6,
-    "SACHSEN": 11,
+    "THUERINGEN": 9,
+    "MECKLENBURG_VORPOMMERN": 5,
     "SAARLAND": 4,
     "HAMBURG": 2,
-    "SACHSEN_ANHALT": 4,
     "BREMEN": 3,
-    "MECKLENBURG_VORPOMMERN": 5
+    "SCHLESWIG_HOLSTEIN": 6,
+    "SACHSEN": 11,
+    "SACHSEN_ANHALT": 4,
+    "BERLIN": 7
    }
   },
   {
@@ -3116,22 +3117,22 @@
     "Nürnberg": 5
    },
    "regions": {
-    "BAYERN": 22,
     "NORDRHEIN_WESTFALEN": 40,
-    "HESSEN": 15,
     "BADEN_WUERTTEMBERG": 29,
+    "MECKLENBURG_VORPOMMERN": 9,
+    "NIEDERSACHSEN": 38,
+    "HESSEN": 15,
+    "THUERINGEN": 4,
+    "SACHSEN": 8,
+    "BAYERN": 22,
     "BERLIN": 2,
-    "NIEDERSACHSEN": 37,
     "SACHSEN_ANHALT": 4,
-    "SCHLESWIG_HOLSTEIN": 6,
+    "SCHLESWIG_HOLSTEIN": 5,
     "BREMEN": 3,
     "HAMBURG": 2,
     "RHEINLAND_PFALZ": 5,
     "SAARLAND": 4,
-    "BRANDENBURG": 10,
-    "MECKLENBURG_VORPOMMERN": 9,
-    "THUERINGEN": 4,
-    "SACHSEN": 8
+    "BRANDENBURG": 10
    }
   },
   {
@@ -3159,22 +3160,22 @@
     "Nürnberg": 4
    },
    "regions": {
-    "SCHLESWIG_HOLSTEIN": 9,
-    "NORDRHEIN_WESTFALEN": 47,
+    "BADEN_WUERTTEMBERG": 25,
     "BAYERN": 36,
-    "RHEINLAND_PFALZ": 7,
-    "HESSEN": 9,
-    "BADEN_WUERTTEMBERG": 26,
-    "NIEDERSACHSEN": 38,
-    "BRANDENBURG": 3,
-    "SAARLAND": 1,
-    "BREMEN": 5,
+    "NORDRHEIN_WESTFALEN": 47,
     "HAMBURG": 2,
-    "THUERINGEN": 2,
+    "NIEDERSACHSEN": 38,
+    "HESSEN": 9,
+    "RHEINLAND_PFALZ": 7,
+    "SCHLESWIG_HOLSTEIN": 9,
     "BERLIN": 2,
     "SACHSEN": 6,
+    "MECKLENBURG_VORPOMMERN": 5,
     "SACHSEN_ANHALT": 2,
-    "MECKLENBURG_VORPOMMERN": 5
+    "THUERINGEN": 2,
+    "BRANDENBURG": 4,
+    "SAARLAND": 1,
+    "BREMEN": 5
    }
   },
   {
@@ -3202,22 +3203,22 @@
     "Nürnberg": 6
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 54,
-    "HAMBURG": 4,
-    "HESSEN": 11,
-    "RHEINLAND_PFALZ": 11,
-    "MECKLENBURG_VORPOMMERN": 7,
-    "BAYERN": 31,
-    "NIEDERSACHSEN": 16,
-    "BERLIN": 9,
     "BADEN_WUERTTEMBERG": 25,
-    "SACHSEN_ANHALT": 5,
-    "BRANDENBURG": 6,
-    "SAARLAND": 3,
-    "SACHSEN": 7,
+    "RHEINLAND_PFALZ": 12,
     "SCHLESWIG_HOLSTEIN": 4,
+    "NIEDERSACHSEN": 16,
+    "MECKLENBURG_VORPOMMERN": 7,
     "THUERINGEN": 6,
-    "BREMEN": 1
+    "BREMEN": 1,
+    "NORDRHEIN_WESTFALEN": 52,
+    "BRANDENBURG": 6,
+    "BAYERN": 32,
+    "BERLIN": 9,
+    "HAMBURG": 4,
+    "SACHSEN_ANHALT": 5,
+    "SAARLAND": 2,
+    "HESSEN": 12,
+    "SACHSEN": 7
    }
   },
   {
@@ -3245,22 +3246,22 @@
     "Nürnberg": 5
    },
    "regions": {
+    "HESSEN": 17,
     "BADEN_WUERTTEMBERG": 22,
-    "SACHSEN_ANHALT": 4,
-    "NORDRHEIN_WESTFALEN": 45,
     "BAYERN": 21,
+    "NIEDERSACHSEN": 17,
+    "BREMEN": 4,
+    "NORDRHEIN_WESTFALEN": 45,
+    "BERLIN": 16,
+    "BRANDENBURG": 11,
+    "THUERINGEN": 4,
     "SCHLESWIG_HOLSTEIN": 12,
     "SACHSEN": 10,
-    "BRANDENBURG": 11,
+    "RHEINLAND_PFALZ": 4,
+    "SACHSEN_ANHALT": 4,
     "HAMBURG": 5,
     "MECKLENBURG_VORPOMMERN": 4,
-    "RHEINLAND_PFALZ": 4,
-    "NIEDERSACHSEN": 17,
-    "HESSEN": 17,
-    "BERLIN": 16,
-    "SAARLAND": 3,
-    "BREMEN": 4,
-    "THUERINGEN": 4
+    "SAARLAND": 3
    }
   },
   {
@@ -3288,22 +3289,22 @@
     "Nürnberg": 13
    },
    "regions": {
+    "MECKLENBURG_VORPOMMERN": 3,
     "BADEN_WUERTTEMBERG": 34,
     "HAMBURG": 13,
-    "BAYERN": 37,
-    "SAARLAND": 7,
     "NORDRHEIN_WESTFALEN": 49,
-    "SACHSEN_ANHALT": 5,
-    "HESSEN": 10,
+    "SAARLAND": 7,
+    "BAYERN": 37,
     "BERLIN": 2,
     "RHEINLAND_PFALZ": 11,
+    "SCHLESWIG_HOLSTEIN": 3,
     "NIEDERSACHSEN": 17,
-    "SACHSEN": 2,
+    "HESSEN": 10,
+    "THUERINGEN": 2,
     "BREMEN": 2,
     "BRANDENBURG": 3,
-    "THUERINGEN": 2,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "SCHLESWIG_HOLSTEIN": 3
+    "SACHSEN_ANHALT": 5,
+    "SACHSEN": 2
    }
   },
   {
@@ -3318,33 +3319,33 @@
     "Berlin": 7,
     "Hamburg": 10,
     "München": 9,
-    "Köln": 9,
+    "Köln": 10,
     "Frankfurt am Main": 3,
     "Stuttgart": 10,
     "Düsseldorf": 13,
     "Leipzig": 0,
     "Dortmund": 6,
-    "Essen": 8,
+    "Essen": 9,
     "Bremen": 4,
     "Dresden": 2,
     "Hannover": 2,
     "Nürnberg": 4
    },
    "regions": {
-    "THUERINGEN": 1,
-    "BAYERN": 61,
-    "RHEINLAND_PFALZ": 14,
-    "NIEDERSACHSEN": 19,
-    "NORDRHEIN_WESTFALEN": 44,
-    "SCHLESWIG_HOLSTEIN": 6,
-    "BADEN_WUERTTEMBERG": 21,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "SAARLAND": 11,
-    "HESSEN": 7,
-    "BERLIN": 5,
+    "NIEDERSACHSEN": 20,
+    "BAYERN": 62,
+    "BADEN_WUERTTEMBERG": 20,
+    "NORDRHEIN_WESTFALEN": 43,
     "BRANDENBURG": 2,
+    "BERLIN": 5,
+    "SAARLAND": 11,
     "HAMBURG": 5,
+    "HESSEN": 7,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "RHEINLAND_PFALZ": 14,
+    "SCHLESWIG_HOLSTEIN": 6,
     "SACHSEN": 1,
+    "THUERINGEN": 1,
     "BREMEN": 1
    }
   },
@@ -3373,22 +3374,22 @@
     "Nürnberg": 11
    },
    "regions": {
-    "HESSEN": 18,
-    "RHEINLAND_PFALZ": 8,
     "NORDRHEIN_WESTFALEN": 62,
     "BADEN_WUERTTEMBERG": 23,
     "BAYERN": 32,
     "NIEDERSACHSEN": 24,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "SACHSEN": 4,
-    "BREMEN": 2,
-    "SACHSEN_ANHALT": 7,
-    "BRANDENBURG": 2,
-    "HAMBURG": 4,
     "SAARLAND": 3,
-    "BERLIN": 2,
-    "THUERINGEN": 2
+    "RHEINLAND_PFALZ": 7,
+    "HESSEN": 18,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "THUERINGEN": 2,
+    "BERLIN": 3,
+    "SACHSEN": 4,
+    "SACHSEN_ANHALT": 7,
+    "HAMBURG": 4,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "BREMEN": 2,
+    "BRANDENBURG": 2
    }
   },
   {
@@ -3416,18 +3417,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN_ANHALT": 26,
-    "THUERINGEN": 22,
-    "NORDRHEIN_WESTFALEN": 11,
+    "BADEN_WUERTTEMBERG": 9,
     "SACHSEN": 27,
-    "BRANDENBURG": 34,
+    "NORDRHEIN_WESTFALEN": 11,
     "SCHLESWIG_HOLSTEIN": 12,
+    "THUERINGEN": 22,
+    "SACHSEN_ANHALT": 26,
     "MECKLENBURG_VORPOMMERN": 21,
-    "SONSTIGES": 2,
+    "HESSEN": 9,
     "BAYERN": 8,
     "NIEDERSACHSEN": 16,
-    "BADEN_WUERTTEMBERG": 9,
-    "HESSEN": 9,
+    "BRANDENBURG": 34,
+    "SONSTIGES": 2,
     "RHEINLAND_PFALZ": 3
    }
   },
@@ -3456,19 +3457,19 @@
     "Nürnberg": 5
    },
    "regions": {
+    "HESSEN": 15,
+    "BADEN_WUERTTEMBERG": 7,
+    "BERLIN": 12,
+    "BRANDENBURG": 13,
     "SACHSEN_ANHALT": 18,
     "NIEDERSACHSEN": 10,
     "BAYERN": 14,
-    "HESSEN": 15,
     "NORDRHEIN_WESTFALEN": 49,
     "THUERINGEN": 18,
-    "BERLIN": 12,
     "SCHLESWIG_HOLSTEIN": 1,
     "SAARLAND": 3,
     "RHEINLAND_PFALZ": 7,
-    "BADEN_WUERTTEMBERG": 7,
     "MECKLENBURG_VORPOMMERN": 6,
-    "BRANDENBURG": 13,
     "SACHSEN": 27
    }
   },
@@ -3497,21 +3498,21 @@
     "Nürnberg": 10
    },
    "regions": {
-    "BAYERN": 93,
-    "BRANDENBURG": 8,
-    "BADEN_WUERTTEMBERG": 52,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "HAMBURG": 4,
-    "SACHSEN": 9,
-    "BERLIN": 9,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "NORDRHEIN_WESTFALEN": 1,
-    "THUERINGEN": 5,
-    "HESSEN": 7,
     "RHEINLAND_PFALZ": 1,
     "SAARLAND": 1,
+    "SACHSEN": 9,
+    "BADEN_WUERTTEMBERG": 52,
+    "BAYERN": 93,
+    "BRANDENBURG": 8,
+    "HESSEN": 7,
+    "BERLIN": 9,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "SCHLESWIG_HOLSTEIN": 5,
     "NIEDERSACHSEN": 2,
-    "SACHSEN_ANHALT": 1
+    "THUERINGEN": 5,
+    "HAMBURG": 4,
+    "SACHSEN_ANHALT": 1,
+    "NORDRHEIN_WESTFALEN": 1
    }
   },
   {
@@ -3521,7 +3522,7 @@
    "g": "build",
    "d": 2,
    "t": "dual",
-   "total": 364,
+   "total": 363,
    "cities": {
     "Berlin": 17,
     "Hamburg": 13,
@@ -3539,22 +3540,22 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BERLIN": 9,
-    "SACHSEN": 15,
-    "BRANDENBURG": 9,
     "SCHLESWIG_HOLSTEIN": 20,
-    "BAYERN": 17,
-    "HAMBURG": 3,
-    "NIEDERSACHSEN": 28,
     "NORDRHEIN_WESTFALEN": 29,
-    "MECKLENBURG_VORPOMMERN": 12,
-    "HESSEN": 7,
     "SACHSEN_ANHALT": 20,
-    "BREMEN": 2,
-    "RHEINLAND_PFALZ": 7,
+    "BRANDENBURG": 9,
+    "BAYERN": 17,
+    "NIEDERSACHSEN": 28,
+    "BERLIN": 9,
+    "HAMBURG": 3,
+    "BADEN_WUERTTEMBERG": 8,
+    "RHEINLAND_PFALZ": 6,
+    "HESSEN": 7,
+    "MECKLENBURG_VORPOMMERN": 12,
     "THUERINGEN": 11,
     "SAARLAND": 4,
-    "BADEN_WUERTTEMBERG": 7
+    "SACHSEN": 15,
+    "BREMEN": 2
    }
   },
   {
@@ -3582,22 +3583,22 @@
     "Nürnberg": 5
    },
    "regions": {
-    "SAARLAND": 7,
-    "NIEDERSACHSEN": 23,
-    "NORDRHEIN_WESTFALEN": 32,
-    "BAYERN": 41,
-    "SCHLESWIG_HOLSTEIN": 6,
-    "BERLIN": 8,
+    "SCHLESWIG_HOLSTEIN": 7,
     "BRANDENBURG": 7,
-    "HAMBURG": 9,
     "SACHSEN_ANHALT": 12,
-    "SACHSEN": 5,
     "BADEN_WUERTTEMBERG": 24,
+    "BAYERN": 41,
+    "HAMBURG": 9,
+    "SAARLAND": 7,
+    "NORDRHEIN_WESTFALEN": 32,
+    "NIEDERSACHSEN": 23,
     "MECKLENBURG_VORPOMMERN": 5,
-    "RHEINLAND_PFALZ": 7,
+    "THUERINGEN": 5,
+    "BERLIN": 8,
+    "SACHSEN": 5,
+    "RHEINLAND_PFALZ": 6,
     "HESSEN": 7,
-    "BREMEN": 2,
-    "THUERINGEN": 5
+    "BREMEN": 2
    }
   },
   {
@@ -3614,9 +3615,9 @@
     "München": 3,
     "Köln": 4,
     "Frankfurt am Main": 2,
-    "Stuttgart": 8,
+    "Stuttgart": 7,
     "Düsseldorf": 7,
-    "Leipzig": 3,
+    "Leipzig": 2,
     "Dortmund": 11,
     "Essen": 5,
     "Bremen": 0,
@@ -3625,20 +3626,20 @@
     "Nürnberg": 2
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 43,
     "RHEINLAND_PFALZ": 7,
-    "BERLIN": 5,
-    "BAYERN": 31,
-    "NIEDERSACHSEN": 25,
-    "SACHSEN_ANHALT": 7,
+    "NORDRHEIN_WESTFALEN": 43,
     "BRANDENBURG": 7,
-    "SACHSEN": 16,
     "BADEN_WUERTTEMBERG": 20,
+    "NIEDERSACHSEN": 25,
+    "BAYERN": 31,
+    "SACHSEN": 16,
+    "SACHSEN_ANHALT": 7,
     "HESSEN": 17,
+    "BERLIN": 5,
     "SCHLESWIG_HOLSTEIN": 9,
-    "SAARLAND": 1,
     "THUERINGEN": 8,
     "MECKLENBURG_VORPOMMERN": 3,
+    "SAARLAND": 1,
     "HAMBURG": 1
    }
   },
@@ -3667,21 +3668,21 @@
     "Nürnberg": 4
    },
    "regions": {
-    "BAYERN": 40,
-    "NORDRHEIN_WESTFALEN": 55,
-    "RHEINLAND_PFALZ": 11,
-    "THUERINGEN": 4,
+    "NORDRHEIN_WESTFALEN": 54,
     "SCHLESWIG_HOLSTEIN": 8,
-    "NIEDERSACHSEN": 18,
     "BADEN_WUERTTEMBERG": 19,
-    "BRANDENBURG": 7,
-    "SACHSEN": 7,
     "HESSEN": 9,
+    "RHEINLAND_PFALZ": 11,
     "SAARLAND": 5,
+    "BAYERN": 41,
+    "THUERINGEN": 4,
     "BERLIN": 6,
-    "HAMBURG": 2,
+    "BRANDENBURG": 7,
+    "NIEDERSACHSEN": 18,
+    "SACHSEN": 7,
+    "SACHSEN_ANHALT": 5,
     "MECKLENBURG_VORPOMMERN": 4,
-    "SACHSEN_ANHALT": 5
+    "HAMBURG": 2
    }
   },
   {
@@ -3709,21 +3710,21 @@
     "Nürnberg": 4
    },
    "regions": {
-    "BAYERN": 47,
     "NORDRHEIN_WESTFALEN": 31,
-    "BADEN_WUERTTEMBERG": 44,
-    "NIEDERSACHSEN": 19,
-    "RHEINLAND_PFALZ": 7,
+    "SAARLAND": 1,
     "THUERINGEN": 10,
-    "HESSEN": 10,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "BERLIN": 2,
+    "BADEN_WUERTTEMBERG": 44,
+    "BAYERN": 47,
+    "NIEDERSACHSEN": 19,
+    "SACHSEN_ANHALT": 3,
+    "BRANDENBURG": 6,
     "MECKLENBURG_VORPOMMERN": 9,
     "SACHSEN": 6,
-    "BRANDENBURG": 6,
-    "SAARLAND": 1,
+    "HESSEN": 10,
+    "RHEINLAND_PFALZ": 7,
+    "SCHLESWIG_HOLSTEIN": 2,
     "BREMEN": 2,
-    "SACHSEN_ANHALT": 3,
+    "BERLIN": 2,
     "SONSTIGES": 1
    }
   },
@@ -3752,20 +3753,20 @@
     "Nürnberg": 2
    },
    "regions": {
+    "SCHLESWIG_HOLSTEIN": 11,
+    "NIEDERSACHSEN": 20,
+    "BADEN_WUERTTEMBERG": 33,
+    "NORDRHEIN_WESTFALEN": 49,
     "BAYERN": 42,
     "SACHSEN": 4,
-    "NORDRHEIN_WESTFALEN": 49,
     "SACHSEN_ANHALT": 2,
     "THUERINGEN": 5,
-    "BADEN_WUERTTEMBERG": 33,
     "HESSEN": 15,
     "RHEINLAND_PFALZ": 5,
     "BERLIN": 5,
-    "NIEDERSACHSEN": 20,
     "BREMEN": 1,
     "BRANDENBURG": 3,
-    "MECKLENBURG_VORPOMMERN": 5,
-    "SCHLESWIG_HOLSTEIN": 11
+    "MECKLENBURG_VORPOMMERN": 5
    }
   },
   {
@@ -3793,22 +3794,22 @@
     "Nürnberg": 3
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 37,
-    "NIEDERSACHSEN": 32,
-    "HAMBURG": 12,
-    "THUERINGEN": 4,
+    "BADEN_WUERTTEMBERG": 25,
+    "NIEDERSACHSEN": 33,
     "SACHSEN_ANHALT": 23,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "BAYERN": 25,
-    "BADEN_WUERTTEMBERG": 26,
-    "HESSEN": 10,
     "RHEINLAND_PFALZ": 13,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "HESSEN": 10,
+    "HAMBURG": 12,
+    "NORDRHEIN_WESTFALEN": 36,
+    "SCHLESWIG_HOLSTEIN": 6,
+    "BERLIN": 1,
+    "BAYERN": 25,
+    "THUERINGEN": 4,
+    "SACHSEN": 4,
     "SAARLAND": 1,
     "BRANDENBURG": 4,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "BREMEN": 1,
-    "BERLIN": 1,
-    "SACHSEN": 4
+    "BREMEN": 1
    }
   },
   {
@@ -3836,22 +3837,22 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN": 11,
-    "SCHLESWIG_HOLSTEIN": 11,
-    "HAMBURG": 12,
-    "BADEN_WUERTTEMBERG": 20,
-    "NORDRHEIN_WESTFALEN": 34,
-    "BERLIN": 8,
+    "RHEINLAND_PFALZ": 5,
     "HESSEN": 23,
+    "NORDRHEIN_WESTFALEN": 33,
+    "BAYERN": 30,
     "NIEDERSACHSEN": 16,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "BAYERN": 28,
-    "THUERINGEN": 5,
-    "BRANDENBURG": 7,
-    "SACHSEN_ANHALT": 6,
     "BREMEN": 5,
-    "SAARLAND": 4,
-    "RHEINLAND_PFALZ": 4
+    "BADEN_WUERTTEMBERG": 20,
+    "BERLIN": 8,
+    "SACHSEN_ANHALT": 6,
+    "SCHLESWIG_HOLSTEIN": 11,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "SAARLAND": 3,
+    "SACHSEN": 11,
+    "HAMBURG": 11,
+    "THUERINGEN": 5,
+    "BRANDENBURG": 7
    }
   },
   {
@@ -3861,7 +3862,7 @@
    "g": "elec",
    "d": 3.5,
    "t": "dual",
-   "total": 307,
+   "total": 306,
    "cities": {
     "Berlin": 20,
     "Hamburg": 17,
@@ -3880,21 +3881,21 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 19,
-    "SACHSEN": 5,
-    "NORDRHEIN_WESTFALEN": 38,
-    "NIEDERSACHSEN": 30,
-    "BRANDENBURG": 5,
-    "THUERINGEN": 10,
-    "SACHSEN_ANHALT": 4,
-    "BERLIN": 13,
-    "RHEINLAND_PFALZ": 12,
-    "HAMBURG": 8,
-    "BAYERN": 25,
-    "HESSEN": 12,
+    "NIEDERSACHSEN": 29,
     "SCHLESWIG_HOLSTEIN": 10,
+    "RHEINLAND_PFALZ": 13,
+    "THUERINGEN": 10,
+    "NORDRHEIN_WESTFALEN": 38,
+    "HESSEN": 12,
     "BREMEN": 5,
     "SAARLAND": 3,
-    "SONSTIGES": 1
+    "BERLIN": 13,
+    "BAYERN": 25,
+    "SACHSEN": 5,
+    "HAMBURG": 8,
+    "BRANDENBURG": 5,
+    "SONSTIGES": 1,
+    "SACHSEN_ANHALT": 4
    }
   },
   {
@@ -3911,33 +3912,33 @@
     "München": 0,
     "Köln": 4,
     "Frankfurt am Main": 0,
-    "Stuttgart": 10,
+    "Stuttgart": 9,
     "Düsseldorf": 0,
     "Leipzig": 0,
     "Dortmund": 7,
     "Essen": 5,
     "Bremen": 0,
-    "Dresden": 4,
+    "Dresden": 5,
     "Hannover": 1,
     "Nürnberg": 2
    },
    "regions": {
+    "NIEDERSACHSEN": 24,
+    "SACHSEN_ANHALT": 4,
+    "BAYERN": 31,
     "SACHSEN": 15,
-    "BADEN_WUERTTEMBERG": 37,
     "HESSEN": 8,
     "SCHLESWIG_HOLSTEIN": 7,
-    "MECKLENBURG_VORPOMMERN": 8,
-    "BAYERN": 31,
-    "SAARLAND": 4,
-    "NORDRHEIN_WESTFALEN": 31,
-    "NIEDERSACHSEN": 24,
-    "BERLIN": 2,
-    "HAMBURG": 1,
-    "SACHSEN_ANHALT": 4,
     "BRANDENBURG": 9,
-    "THUERINGEN": 10,
     "RHEINLAND_PFALZ": 8,
-    "BREMEN": 1
+    "THUERINGEN": 10,
+    "BREMEN": 1,
+    "BADEN_WUERTTEMBERG": 37,
+    "MECKLENBURG_VORPOMMERN": 8,
+    "BERLIN": 2,
+    "NORDRHEIN_WESTFALEN": 31,
+    "SAARLAND": 4,
+    "HAMBURG": 1
    }
   },
   {
@@ -3947,7 +3948,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 282,
+   "total": 280,
    "cities": {
     "Berlin": 14,
     "Hamburg": 6,
@@ -3965,22 +3966,22 @@
     "Nürnberg": 3
    },
    "regions": {
+    "THUERINGEN": 2,
     "BADEN_WUERTTEMBERG": 18,
+    "SACHSEN_ANHALT": 3,
+    "BAYERN": 38,
+    "MECKLENBURG_VORPOMMERN": 7,
+    "HESSEN": 16,
     "NIEDERSACHSEN": 20,
     "NORDRHEIN_WESTFALEN": 40,
-    "BAYERN": 37,
-    "HAMBURG": 2,
     "BRANDENBURG": 17,
-    "SACHSEN": 12,
-    "BERLIN": 6,
-    "SACHSEN_ANHALT": 3,
-    "MECKLENBURG_VORPOMMERN": 7,
-    "SAARLAND": 4,
-    "HESSEN": 16,
+    "SAARLAND": 5,
     "RHEINLAND_PFALZ": 11,
-    "THUERINGEN": 2,
+    "BERLIN": 6,
+    "SACHSEN": 12,
+    "BREMEN": 1,
     "SCHLESWIG_HOLSTEIN": 3,
-    "BREMEN": 2
+    "HAMBURG": 1
    }
   },
   {
@@ -3990,7 +3991,7 @@
    "g": "health",
    "d": 3,
    "t": "school",
-   "total": 293,
+   "total": 292,
    "cities": {
     "Berlin": 0,
     "Hamburg": 1,
@@ -4008,14 +4009,14 @@
     "Nürnberg": 4
    },
    "regions": {
-    "HESSEN": 21,
-    "NORDRHEIN_WESTFALEN": 75,
-    "RHEINLAND_PFALZ": 20,
+    "BADEN_WUERTTEMBERG": 32,
     "SAARLAND": 5,
-    "NIEDERSACHSEN": 8,
-    "BADEN_WUERTTEMBERG": 33,
-    "BREMEN": 1,
+    "NORDRHEIN_WESTFALEN": 75,
     "BAYERN": 26,
+    "NIEDERSACHSEN": 8,
+    "BREMEN": 1,
+    "RHEINLAND_PFALZ": 21,
+    "HESSEN": 21,
     "SACHSEN": 10,
     "MECKLENBURG_VORPOMMERN": 1
    }
@@ -4045,22 +4046,22 @@
     "Nürnberg": 2
    },
    "regions": {
-    "SACHSEN": 13,
-    "NORDRHEIN_WESTFALEN": 39,
-    "NIEDERSACHSEN": 34,
-    "RHEINLAND_PFALZ": 12,
-    "BERLIN": 1,
-    "BAYERN": 26,
-    "HESSEN": 16,
-    "SACHSEN_ANHALT": 7,
-    "BADEN_WUERTTEMBERG": 19,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "THUERINGEN": 6,
-    "SCHLESWIG_HOLSTEIN": 10,
     "SAARLAND": 2,
-    "HAMBURG": 1,
     "BRANDENBURG": 8,
-    "BREMEN": 1
+    "NORDRHEIN_WESTFALEN": 39,
+    "HESSEN": 15,
+    "BAYERN": 25,
+    "THUERINGEN": 6,
+    "NIEDERSACHSEN": 36,
+    "SACHSEN": 13,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "BADEN_WUERTTEMBERG": 19,
+    "RHEINLAND_PFALZ": 12,
+    "SACHSEN_ANHALT": 7,
+    "MECKLENBURG_VORPOMMERN": 4,
+    "BREMEN": 1,
+    "BERLIN": 1,
+    "HAMBURG": 1
    }
   },
   {
@@ -4088,18 +4089,18 @@
     "Nürnberg": 9
    },
    "regions": {
-    "HESSEN": 32,
-    "THUERINGEN": 28,
-    "NIEDERSACHSEN": 8,
-    "BAYERN": 56,
-    "NORDRHEIN_WESTFALEN": 39,
     "SACHSEN": 20,
+    "BAYERN": 56,
+    "HESSEN": 32,
+    "NIEDERSACHSEN": 8,
+    "THUERINGEN": 28,
     "BRANDENBURG": 9,
+    "NORDRHEIN_WESTFALEN": 39,
+    "RHEINLAND_PFALZ": 1,
     "SACHSEN_ANHALT": 1,
     "BADEN_WUERTTEMBERG": 1,
     "BERLIN": 3,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "RHEINLAND_PFALZ": 1
+    "SCHLESWIG_HOLSTEIN": 2
    }
   },
   {
@@ -4109,7 +4110,7 @@
    "g": "health",
    "d": 3,
    "t": "care",
-   "total": 275,
+   "total": 274,
    "cities": {
     "Berlin": 9,
     "Hamburg": 4,
@@ -4127,21 +4128,21 @@
     "Nürnberg": 2
    },
    "regions": {
-    "HESSEN": 13,
-    "BADEN_WUERTTEMBERG": 19,
-    "RHEINLAND_PFALZ": 13,
-    "BAYERN": 32,
-    "NORDRHEIN_WESTFALEN": 32,
-    "BREMEN": 1,
-    "SACHSEN": 16,
+    "BAYERN": 33,
     "NIEDERSACHSEN": 19,
-    "THUERINGEN": 13,
+    "HESSEN": 13,
     "BRANDENBURG": 14,
-    "BERLIN": 4,
-    "MECKLENBURG_VORPOMMERN": 8,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "SACHSEN_ANHALT": 10,
+    "BADEN_WUERTTEMBERG": 19,
+    "NORDRHEIN_WESTFALEN": 32,
+    "THUERINGEN": 13,
+    "MECKLENBURG_VORPOMMERN": 7,
     "SAARLAND": 2,
+    "SACHSEN": 16,
+    "SACHSEN_ANHALT": 10,
+    "RHEINLAND_PFALZ": 13,
+    "BERLIN": 4,
+    "BREMEN": 1,
+    "SCHLESWIG_HOLSTEIN": 1,
     "HAMBURG": 2
    }
   },
@@ -4152,7 +4153,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 260,
+   "total": 259,
    "cities": {
     "Berlin": 16,
     "Hamburg": 5,
@@ -4170,21 +4171,21 @@
     "Nürnberg": 3
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 25,
-    "RHEINLAND_PFALZ": 7,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "NORDRHEIN_WESTFALEN": 35,
+    "NORDRHEIN_WESTFALEN": 34,
     "SACHSEN": 14,
-    "BRANDENBURG": 16,
-    "MECKLENBURG_VORPOMMERN": 8,
-    "BERLIN": 14,
-    "BAYERN": 13,
-    "NIEDERSACHSEN": 23,
-    "SAARLAND": 8,
+    "SAARLAND": 9,
     "SACHSEN_ANHALT": 9,
+    "BAYERN": 13,
+    "RHEINLAND_PFALZ": 7,
+    "BADEN_WUERTTEMBERG": 25,
+    "NIEDERSACHSEN": 23,
     "HESSEN": 10,
+    "MECKLENBURG_VORPOMMERN": 8,
     "HAMBURG": 2,
+    "BERLIN": 14,
+    "BRANDENBURG": 16,
     "THUERINGEN": 9,
+    "SCHLESWIG_HOLSTEIN": 4,
     "BREMEN": 3
    }
   },
@@ -4197,36 +4198,36 @@
    "t": "dual",
    "total": 210,
    "cities": {
-    "Berlin": 12,
+    "Berlin": 13,
     "Hamburg": 3,
     "München": 4,
     "Köln": 4,
-    "Frankfurt am Main": 7,
+    "Frankfurt am Main": 6,
     "Stuttgart": 2,
     "Düsseldorf": 3,
-    "Leipzig": 6,
+    "Leipzig": 5,
     "Dortmund": 10,
     "Essen": 11,
     "Bremen": 2,
-    "Dresden": 8,
+    "Dresden": 7,
     "Hannover": 4,
     "Nürnberg": 5
    },
    "regions": {
+    "SACHSEN": 24,
+    "BRANDENBURG": 10,
+    "NIEDERSACHSEN": 12,
+    "NORDRHEIN_WESTFALEN": 35,
+    "BADEN_WUERTTEMBERG": 17,
     "BAYERN": 33,
     "SACHSEN_ANHALT": 12,
-    "SACHSEN": 24,
-    "MECKLENBURG_VORPOMMERN": 9,
-    "BRANDENBURG": 10,
     "THUERINGEN": 11,
-    "NORDRHEIN_WESTFALEN": 35,
-    "BERLIN": 9,
-    "NIEDERSACHSEN": 12,
-    "BADEN_WUERTTEMBERG": 17,
+    "HAMBURG": 3,
     "HESSEN": 16,
+    "MECKLENBURG_VORPOMMERN": 9,
+    "BERLIN": 9,
     "RHEINLAND_PFALZ": 5,
     "SCHLESWIG_HOLSTEIN": 3,
-    "HAMBURG": 3,
     "SAARLAND": 1
    }
   },
@@ -4237,7 +4238,7 @@
    "g": "metal",
    "d": 2,
    "t": "dual",
-   "total": 251,
+   "total": 250,
    "cities": {
     "Berlin": 2,
     "Hamburg": 2,
@@ -4255,22 +4256,22 @@
     "Nürnberg": 2
    },
    "regions": {
-    "SACHSEN": 31,
+    "NIEDERSACHSEN": 17,
+    "SCHLESWIG_HOLSTEIN": 5,
     "BAYERN": 22,
+    "NORDRHEIN_WESTFALEN": 35,
+    "THUERINGEN": 19,
+    "BERLIN": 1,
     "BADEN_WUERTTEMBERG": 13,
+    "RHEINLAND_PFALZ": 11,
+    "MECKLENBURG_VORPOMMERN": 6,
     "BRANDENBURG": 10,
     "SACHSEN_ANHALT": 14,
-    "NORDRHEIN_WESTFALEN": 35,
-    "NIEDERSACHSEN": 17,
-    "RHEINLAND_PFALZ": 11,
-    "SAARLAND": 5,
-    "THUERINGEN": 19,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "HESSEN": 7,
-    "SCHLESWIG_HOLSTEIN": 5,
     "HAMBURG": 2,
-    "BREMEN": 2,
-    "BERLIN": 1
+    "HESSEN": 7,
+    "SACHSEN": 31,
+    "SAARLAND": 5,
+    "BREMEN": 2
    }
   },
   {
@@ -4298,20 +4299,20 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BAYERN": 55,
-    "BRANDENBURG": 5,
-    "RHEINLAND_PFALZ": 7,
     "NORDRHEIN_WESTFALEN": 35,
     "NIEDERSACHSEN": 23,
-    "BADEN_WUERTTEMBERG": 35,
-    "SACHSEN_ANHALT": 6,
-    "SAARLAND": 3,
+    "BAYERN": 55,
+    "RHEINLAND_PFALZ": 7,
     "BERLIN": 3,
-    "MECKLENBURG_VORPOMMERN": 1,
+    "SACHSEN_ANHALT": 6,
     "HESSEN": 15,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "BRANDENBURG": 5,
+    "BADEN_WUERTTEMBERG": 35,
     "SACHSEN": 4,
-    "HAMBURG": 3,
-    "SCHLESWIG_HOLSTEIN": 5
+    "SAARLAND": 3,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "HAMBURG": 3
    }
   },
   {
@@ -4339,21 +4340,21 @@
     "Nürnberg": 5
    },
    "regions": {
-    "BAYERN": 40,
-    "NORDRHEIN_WESTFALEN": 38,
     "SCHLESWIG_HOLSTEIN": 4,
-    "THUERINGEN": 9,
+    "BADEN_WUERTTEMBERG": 25,
+    "NORDRHEIN_WESTFALEN": 38,
     "RHEINLAND_PFALZ": 12,
-    "SACHSEN_ANHALT": 4,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "SACHSEN": 12,
+    "THUERINGEN": 9,
     "HESSEN": 15,
-    "NIEDERSACHSEN": 21,
-    "BADEN_WUERTTEMBERG": 26,
+    "BRANDENBURG": 4,
     "BERLIN": 4,
-    "SAARLAND": 6,
+    "NIEDERSACHSEN": 21,
     "HAMBURG": 1,
-    "BRANDENBURG": 4
+    "SAARLAND": 6,
+    "SACHSEN_ANHALT": 4,
+    "BAYERN": 41,
+    "MECKLENBURG_VORPOMMERN": 4,
+    "SACHSEN": 12
    }
   },
   {
@@ -4381,22 +4382,22 @@
     "Nürnberg": 0
    },
    "regions": {
-    "RHEINLAND_PFALZ": 10,
-    "NORDRHEIN_WESTFALEN": 38,
     "NIEDERSACHSEN": 17,
-    "HESSEN": 19,
-    "BADEN_WUERTTEMBERG": 18,
-    "SCHLESWIG_HOLSTEIN": 3,
-    "BAYERN": 55,
-    "HAMBURG": 1,
-    "BERLIN": 5,
     "MECKLENBURG_VORPOMMERN": 6,
-    "BRANDENBURG": 7,
+    "BAYERN": 55,
+    "RHEINLAND_PFALZ": 10,
     "SACHSEN_ANHALT": 6,
-    "BREMEN": 2,
+    "HESSEN": 19,
     "SAARLAND": 2,
+    "NORDRHEIN_WESTFALEN": 38,
+    "BADEN_WUERTTEMBERG": 18,
+    "THUERINGEN": 4,
     "SACHSEN": 7,
-    "THUERINGEN": 4
+    "SCHLESWIG_HOLSTEIN": 3,
+    "BRANDENBURG": 7,
+    "BERLIN": 5,
+    "BREMEN": 2,
+    "HAMBURG": 1
    }
   },
   {
@@ -4424,14 +4425,14 @@
     "Nürnberg": 2
    },
    "regions": {
-    "HESSEN": 4,
-    "SACHSEN": 10,
-    "BADEN_WUERTTEMBERG": 121,
     "BAYERN": 21,
-    "RHEINLAND_PFALZ": 13,
-    "NORDRHEIN_WESTFALEN": 17,
-    "SAARLAND": 10,
+    "BADEN_WUERTTEMBERG": 121,
     "BERLIN": 2,
+    "SACHSEN": 10,
+    "SAARLAND": 10,
+    "NORDRHEIN_WESTFALEN": 17,
+    "RHEINLAND_PFALZ": 13,
+    "HESSEN": 4,
     "SACHSEN_ANHALT": 1,
     "BRANDENBURG": 1
    }
@@ -4461,19 +4462,19 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NIEDERSACHSEN": 28,
     "BAYERN": 45,
-    "RHEINLAND_PFALZ": 5,
-    "BADEN_WUERTTEMBERG": 36,
-    "NORDRHEIN_WESTFALEN": 48,
     "HESSEN": 20,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "HAMBURG": 2,
-    "SACHSEN": 3,
+    "RHEINLAND_PFALZ": 5,
+    "NORDRHEIN_WESTFALEN": 48,
     "THUERINGEN": 4,
+    "BADEN_WUERTTEMBERG": 36,
+    "NIEDERSACHSEN": 28,
     "BREMEN": 2,
     "SACHSEN_ANHALT": 2,
-    "BRANDENBURG": 2
+    "HAMBURG": 2,
+    "BRANDENBURG": 2,
+    "MECKLENBURG_VORPOMMERN": 3,
+    "SACHSEN": 3
    }
   },
   {
@@ -4498,16 +4499,16 @@
     "Bremen": 7,
     "Dresden": 0,
     "Hannover": 20,
-    "Nürnberg": 0
+    "Nürnberg": 1
    },
    "regions": {
-    "BAYERN": 4,
+    "NORDRHEIN_WESTFALEN": 66,
     "SCHLESWIG_HOLSTEIN": 25,
     "NIEDERSACHSEN": 72,
-    "NORDRHEIN_WESTFALEN": 66,
-    "BERLIN": 2,
+    "HESSEN": 24,
     "BREMEN": 7,
-    "HESSEN": 24
+    "BAYERN": 4,
+    "BERLIN": 2
    }
   },
   {
@@ -4535,23 +4536,23 @@
     "Nürnberg": 3
    },
    "regions": {
-    "BRANDENBURG": 21,
-    "SAARLAND": 4,
-    "BERLIN": 3,
-    "RHEINLAND_PFALZ": 14,
     "NORDRHEIN_WESTFALEN": 17,
-    "BAYERN": 18,
-    "NIEDERSACHSEN": 19,
     "BADEN_WUERTTEMBERG": 26,
+    "SCHLESWIG_HOLSTEIN": 12,
+    "SACHSEN_ANHALT": 5,
+    "HAMBURG": 3,
     "HESSEN": 17,
-    "BREMEN": 2,
-    "SCHLESWIG_HOLSTEIN": 14,
-    "SACHSEN": 23,
-    "HAMBURG": 2,
-    "SONSTIGES": 1,
     "THUERINGEN": 8,
+    "SAARLAND": 4,
+    "RHEINLAND_PFALZ": 15,
+    "NIEDERSACHSEN": 19,
+    "BRANDENBURG": 21,
     "MECKLENBURG_VORPOMMERN": 6,
-    "SACHSEN_ANHALT": 5
+    "BAYERN": 17,
+    "SACHSEN": 24,
+    "BERLIN": 3,
+    "BREMEN": 2,
+    "SONSTIGES": 1
    }
   },
   {
@@ -4579,22 +4580,22 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 52,
-    "NIEDERSACHSEN": 24,
-    "BADEN_WUERTTEMBERG": 33,
     "THUERINGEN": 16,
-    "BAYERN": 24,
+    "BADEN_WUERTTEMBERG": 33,
+    "NORDRHEIN_WESTFALEN": 52,
     "MECKLENBURG_VORPOMMERN": 7,
-    "BRANDENBURG": 9,
+    "NIEDERSACHSEN": 24,
+    "SONSTIGES": 1,
     "SACHSEN": 14,
+    "BRANDENBURG": 9,
+    "BAYERN": 24,
     "HAMBURG": 3,
-    "SACHSEN_ANHALT": 2,
-    "BREMEN": 4,
-    "RHEINLAND_PFALZ": 4,
     "BERLIN": 2,
     "HESSEN": 4,
-    "SONSTIGES": 1,
-    "SCHLESWIG_HOLSTEIN": 1
+    "SCHLESWIG_HOLSTEIN": 1,
+    "RHEINLAND_PFALZ": 4,
+    "BREMEN": 4,
+    "SACHSEN_ANHALT": 2
    }
   },
   {
@@ -4622,22 +4623,22 @@
     "Nürnberg": 1
    },
    "regions": {
-    "SACHSEN": 14,
-    "RHEINLAND_PFALZ": 7,
     "NIEDERSACHSEN": 31,
-    "HESSEN": 16,
     "BADEN_WUERTTEMBERG": 41,
     "THUERINGEN": 6,
-    "NORDRHEIN_WESTFALEN": 14,
     "BAYERN": 30,
+    "SACHSEN_ANHALT": 6,
+    "MECKLENBURG_VORPOMMERN": 19,
+    "NORDRHEIN_WESTFALEN": 14,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "BERLIN": 3,
+    "SACHSEN": 14,
+    "HESSEN": 16,
     "HAMBURG": 2,
     "BRANDENBURG": 4,
-    "MECKLENBURG_VORPOMMERN": 19,
-    "BERLIN": 3,
-    "BREMEN": 1,
-    "SACHSEN_ANHALT": 6,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "SONSTIGES": 1
+    "RHEINLAND_PFALZ": 7,
+    "SONSTIGES": 1,
+    "BREMEN": 1
    }
   },
   {
@@ -4708,22 +4709,22 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 13,
-    "NIEDERSACHSEN": 18,
-    "BERLIN": 20,
-    "NORDRHEIN_WESTFALEN": 61,
     "BRANDENBURG": 8,
-    "SACHSEN": 5,
-    "SACHSEN_ANHALT": 10,
-    "BREMEN": 4,
-    "HESSEN": 12,
-    "BADEN_WUERTTEMBERG": 14,
-    "SAARLAND": 2,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "NORDRHEIN_WESTFALEN": 61,
     "RHEINLAND_PFALZ": 10,
     "SCHLESWIG_HOLSTEIN": 6,
+    "BADEN_WUERTTEMBERG": 14,
+    "BERLIN": 20,
+    "NIEDERSACHSEN": 18,
+    "THUERINGEN": 6,
     "HAMBURG": 5,
-    "THUERINGEN": 7,
-    "MECKLENBURG_VORPOMMERN": 5
+    "BAYERN": 13,
+    "SACHSEN_ANHALT": 10,
+    "BREMEN": 4,
+    "SAARLAND": 2,
+    "SACHSEN": 6,
+    "HESSEN": 12
    }
   },
   {
@@ -4751,23 +4752,23 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BERLIN": 8,
-    "BAYERN": 67,
     "NORDRHEIN_WESTFALEN": 35,
-    "BADEN_WUERTTEMBERG": 29,
-    "HESSEN": 11,
-    "SAARLAND": 1,
-    "MECKLENBURG_VORPOMMERN": 1,
     "NIEDERSACHSEN": 16,
-    "SACHSEN_ANHALT": 3,
+    "BAYERN": 67,
+    "HAMBURG": 3,
+    "BADEN_WUERTTEMBERG": 29,
+    "BERLIN": 8,
+    "RHEINLAND_PFALZ": 4,
+    "HESSEN": 11,
+    "SONSTIGES": 1,
+    "SAARLAND": 1,
     "SACHSEN": 7,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "THUERINGEN": 2,
     "BRANDENBURG": 7,
     "BREMEN": 3,
-    "HAMBURG": 3,
-    "RHEINLAND_PFALZ": 4,
-    "SONSTIGES": 1
+    "SCHLESWIG_HOLSTEIN": 2,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "SACHSEN_ANHALT": 3,
+    "THUERINGEN": 2
    }
   },
   {
@@ -4780,11 +4781,11 @@
    "total": 203,
    "cities": {
     "Berlin": 2,
-    "Hamburg": 14,
-    "München": 4,
+    "Hamburg": 15,
+    "München": 3,
     "Köln": 3,
-    "Frankfurt am Main": 3,
-    "Stuttgart": 7,
+    "Frankfurt am Main": 2,
+    "Stuttgart": 3,
     "Düsseldorf": 13,
     "Leipzig": 2,
     "Dortmund": 3,
@@ -4795,22 +4796,22 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 63,
-    "BADEN_WUERTTEMBERG": 33,
-    "SCHLESWIG_HOLSTEIN": 10,
-    "HESSEN": 9,
-    "SAARLAND": 1,
-    "NIEDERSACHSEN": 19,
-    "BAYERN": 25,
-    "BRANDENBURG": 5,
-    "BERLIN": 1,
-    "SACHSEN_ANHALT": 3,
-    "RHEINLAND_PFALZ": 2,
-    "HAMBURG": 11,
-    "BREMEN": 1,
+    "SCHLESWIG_HOLSTEIN": 9,
+    "NORDRHEIN_WESTFALEN": 62,
+    "SACHSEN": 4,
+    "NIEDERSACHSEN": 23,
     "MECKLENBURG_VORPOMMERN": 6,
-    "THUERINGEN": 1,
-    "SACHSEN": 4
+    "BADEN_WUERTTEMBERG": 33,
+    "HESSEN": 9,
+    "RHEINLAND_PFALZ": 2,
+    "BAYERN": 25,
+    "SACHSEN_ANHALT": 3,
+    "HAMBURG": 10,
+    "SAARLAND": 1,
+    "BRANDENBURG": 4,
+    "BERLIN": 1,
+    "BREMEN": 1,
+    "THUERINGEN": 1
    }
   },
   {
@@ -4838,20 +4839,20 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BAYERN": 35,
-    "NORDRHEIN_WESTFALEN": 44,
-    "SCHLESWIG_HOLSTEIN": 16,
     "NIEDERSACHSEN": 34,
-    "BADEN_WUERTTEMBERG": 30,
-    "MECKLENBURG_VORPOMMERN": 5,
+    "RHEINLAND_PFALZ": 9,
+    "NORDRHEIN_WESTFALEN": 44,
     "SACHSEN": 4,
-    "HESSEN": 9,
-    "BERLIN": 3,
     "BRANDENBURG": 4,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "BADEN_WUERTTEMBERG": 30,
     "SAARLAND": 4,
+    "BAYERN": 35,
+    "BERLIN": 3,
+    "HESSEN": 9,
+    "SCHLESWIG_HOLSTEIN": 16,
     "SACHSEN_ANHALT": 2,
-    "THUERINGEN": 1,
-    "RHEINLAND_PFALZ": 9
+    "THUERINGEN": 1
    }
   },
   {
@@ -4861,7 +4862,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 225,
+   "total": 226,
    "cities": {
     "Berlin": 8,
     "Hamburg": 5,
@@ -4879,21 +4880,21 @@
     "Nürnberg": 5
    },
    "regions": {
-    "BERLIN": 6,
-    "NIEDERSACHSEN": 44,
-    "BAYERN": 29,
-    "RHEINLAND_PFALZ": 3,
-    "THUERINGEN": 12,
-    "NORDRHEIN_WESTFALEN": 17,
+    "NIEDERSACHSEN": 45,
     "BADEN_WUERTTEMBERG": 19,
-    "HESSEN": 4,
-    "SACHSEN": 18,
-    "SACHSEN_ANHALT": 14,
-    "BRANDENBURG": 6,
+    "SACHSEN_ANHALT": 15,
     "MECKLENBURG_VORPOMMERN": 9,
-    "HAMBURG": 2,
+    "BAYERN": 29,
+    "BERLIN": 7,
+    "NORDRHEIN_WESTFALEN": 16,
+    "SCHLESWIG_HOLSTEIN": 12,
+    "THUERINGEN": 12,
+    "SACHSEN": 18,
     "BREMEN": 5,
-    "SCHLESWIG_HOLSTEIN": 12
+    "HAMBURG": 2,
+    "RHEINLAND_PFALZ": 3,
+    "BRANDENBURG": 4,
+    "HESSEN": 4
    }
   },
   {
@@ -4922,21 +4923,21 @@
    },
    "regions": {
     "NIEDERSACHSEN": 21,
-    "THUERINGEN": 2,
-    "BADEN_WUERTTEMBERG": 21,
-    "NORDRHEIN_WESTFALEN": 49,
-    "SACHSEN": 9,
-    "BERLIN": 7,
-    "HESSEN": 19,
-    "SCHLESWIG_HOLSTEIN": 7,
-    "HAMBURG": 2,
-    "BRANDENBURG": 12,
-    "RHEINLAND_PFALZ": 8,
-    "BAYERN": 29,
-    "MECKLENBURG_VORPOMMERN": 4,
     "SACHSEN_ANHALT": 5,
     "BREMEN": 3,
-    "SAARLAND": 1
+    "HESSEN": 19,
+    "NORDRHEIN_WESTFALEN": 49,
+    "MECKLENBURG_VORPOMMERN": 4,
+    "BAYERN": 29,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "BRANDENBURG": 12,
+    "SAARLAND": 1,
+    "BERLIN": 7,
+    "RHEINLAND_PFALZ": 8,
+    "BADEN_WUERTTEMBERG": 21,
+    "THUERINGEN": 2,
+    "SACHSEN": 9,
+    "HAMBURG": 2
    }
   },
   {
@@ -4946,7 +4947,7 @@
    "g": "metal",
    "d": 2,
    "t": "dual",
-   "total": 209,
+   "total": 210,
    "cities": {
     "Berlin": 4,
     "Hamburg": 2,
@@ -4964,21 +4965,21 @@
     "Nürnberg": 3
    },
    "regions": {
-    "NIEDERSACHSEN": 16,
-    "THUERINGEN": 11,
-    "BADEN_WUERTTEMBERG": 38,
-    "RHEINLAND_PFALZ": 10,
-    "NORDRHEIN_WESTFALEN": 48,
-    "SACHSEN": 18,
-    "BRANDENBURG": 7,
-    "HAMBURG": 1,
-    "BERLIN": 3,
-    "BAYERN": 21,
-    "SCHLESWIG_HOLSTEIN": 6,
-    "SACHSEN_ANHALT": 3,
     "HESSEN": 12,
+    "NORDRHEIN_WESTFALEN": 48,
+    "SCHLESWIG_HOLSTEIN": 6,
+    "THUERINGEN": 11,
+    "NIEDERSACHSEN": 16,
+    "SACHSEN_ANHALT": 3,
+    "BRANDENBURG": 8,
+    "BADEN_WUERTTEMBERG": 38,
+    "SACHSEN": 18,
+    "BAYERN": 21,
+    "RHEINLAND_PFALZ": 9,
     "MECKLENBURG_VORPOMMERN": 2,
-    "SAARLAND": 3
+    "SAARLAND": 3,
+    "BERLIN": 3,
+    "HAMBURG": 1
    }
   },
   {
@@ -5006,21 +5007,21 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 36,
-    "BAYERN": 27,
+    "SACHSEN": 8,
+    "HAMBURG": 6,
+    "HESSEN": 22,
+    "BRANDENBURG": 5,
+    "BADEN_WUERTTEMBERG": 37,
     "NORDRHEIN_WESTFALEN": 47,
     "BERLIN": 10,
-    "HESSEN": 22,
-    "THUERINGEN": 7,
-    "NIEDERSACHSEN": 15,
-    "BRANDENBURG": 5,
-    "SACHSEN": 8,
+    "BAYERN": 26,
     "RHEINLAND_PFALZ": 8,
-    "HAMBURG": 6,
     "SACHSEN_ANHALT": 3,
-    "SCHLESWIG_HOLSTEIN": 4,
+    "THUERINGEN": 7,
+    "SAARLAND": 1,
+    "NIEDERSACHSEN": 15,
     "BREMEN": 1,
-    "SAARLAND": 1
+    "SCHLESWIG_HOLSTEIN": 4
    }
   },
   {
@@ -5048,18 +5049,18 @@
     "Nürnberg": 1
    },
    "regions": {
-    "THUERINGEN": 12,
     "NORDRHEIN_WESTFALEN": 41,
+    "SACHSEN_ANHALT": 2,
+    "RHEINLAND_PFALZ": 10,
     "NIEDERSACHSEN": 23,
     "SACHSEN": 14,
     "BAYERN": 47,
-    "RHEINLAND_PFALZ": 10,
     "BADEN_WUERTTEMBERG": 21,
-    "SCHLESWIG_HOLSTEIN": 6,
-    "HESSEN": 16,
+    "THUERINGEN": 12,
     "BRANDENBURG": 5,
+    "SCHLESWIG_HOLSTEIN": 6,
     "MECKLENBURG_VORPOMMERN": 3,
-    "SACHSEN_ANHALT": 2
+    "HESSEN": 16
    }
   },
   {
@@ -5073,35 +5074,35 @@
    "cities": {
     "Berlin": 9,
     "Hamburg": 3,
-    "München": 4,
+    "München": 5,
     "Köln": 0,
     "Frankfurt am Main": 0,
     "Stuttgart": 5,
-    "Düsseldorf": 0,
+    "Düsseldorf": 1,
     "Leipzig": 3,
     "Dortmund": 7,
-    "Essen": 8,
+    "Essen": 9,
     "Bremen": 0,
     "Dresden": 2,
     "Hannover": 0,
-    "Nürnberg": 2
+    "Nürnberg": 1
    },
    "regions": {
-    "HESSEN": 8,
-    "BADEN_WUERTTEMBERG": 26,
-    "RHEINLAND_PFALZ": 11,
-    "BAYERN": 36,
-    "NORDRHEIN_WESTFALEN": 27,
-    "BERLIN": 8,
-    "SACHSEN_ANHALT": 8,
-    "SACHSEN": 15,
-    "BRANDENBURG": 14,
-    "THUERINGEN": 6,
-    "HAMBURG": 3,
     "NIEDERSACHSEN": 16,
-    "MECKLENBURG_VORPOMMERN": 6,
+    "BAYERN": 36,
+    "HESSEN": 8,
+    "BRANDENBURG": 14,
+    "BADEN_WUERTTEMBERG": 26,
+    "NORDRHEIN_WESTFALEN": 27,
     "SCHLESWIG_HOLSTEIN": 4,
-    "SAARLAND": 2
+    "MECKLENBURG_VORPOMMERN": 6,
+    "SACHSEN_ANHALT": 8,
+    "THUERINGEN": 6,
+    "RHEINLAND_PFALZ": 11,
+    "SACHSEN": 15,
+    "SAARLAND": 2,
+    "BERLIN": 8,
+    "HAMBURG": 3
    }
   },
   {
@@ -5129,23 +5130,23 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BAYERN": 37,
-    "RHEINLAND_PFALZ": 2,
-    "BADEN_WUERTTEMBERG": 34,
-    "SACHSEN": 13,
-    "SAARLAND": 1,
-    "SCHLESWIG_HOLSTEIN": 10,
-    "THUERINGEN": 3,
-    "NIEDERSACHSEN": 20,
-    "MECKLENBURG_VORPOMMERN": 5,
-    "SACHSEN_ANHALT": 4,
-    "BRANDENBURG": 6,
-    "NORDRHEIN_WESTFALEN": 24,
     "BERLIN": 6,
-    "BREMEN": 6,
+    "NORDRHEIN_WESTFALEN": 24,
+    "BADEN_WUERTTEMBERG": 34,
+    "BAYERN": 37,
+    "NIEDERSACHSEN": 20,
+    "SCHLESWIG_HOLSTEIN": 10,
     "HAMBURG": 7,
     "HESSEN": 11,
-    "SONSTIGES": 1
+    "MECKLENBURG_VORPOMMERN": 5,
+    "SAARLAND": 1,
+    "SACHSEN": 13,
+    "RHEINLAND_PFALZ": 2,
+    "BREMEN": 6,
+    "SONSTIGES": 1,
+    "BRANDENBURG": 6,
+    "SACHSEN_ANHALT": 4,
+    "THUERINGEN": 3
    }
   },
   {
@@ -5173,22 +5174,22 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 25,
-    "BREMEN": 2,
-    "SCHLESWIG_HOLSTEIN": 16,
-    "THUERINGEN": 13,
-    "NIEDERSACHSEN": 29,
-    "SAARLAND": 2,
-    "BAYERN": 30,
-    "RHEINLAND_PFALZ": 11,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "HAMBURG": 4,
     "BERLIN": 2,
     "SACHSEN_ANHALT": 11,
-    "HESSEN": 8,
     "BADEN_WUERTTEMBERG": 11,
+    "NORDRHEIN_WESTFALEN": 25,
     "SACHSEN": 8,
+    "SCHLESWIG_HOLSTEIN": 16,
+    "BAYERN": 30,
+    "NIEDERSACHSEN": 29,
     "BRANDENBURG": 6,
-    "HAMBURG": 4,
-    "MECKLENBURG_VORPOMMERN": 6
+    "HESSEN": 8,
+    "BREMEN": 2,
+    "RHEINLAND_PFALZ": 11,
+    "THUERINGEN": 13,
+    "SAARLAND": 2
    }
   },
   {
@@ -5216,21 +5217,21 @@
     "Nürnberg": 2
    },
    "regions": {
-    "THUERINGEN": 4,
+    "NORDRHEIN_WESTFALEN": 45,
+    "BAYERN": 18,
     "SACHSEN_ANHALT": 5,
+    "HESSEN": 12,
+    "NIEDERSACHSEN": 26,
+    "BRANDENBURG": 5,
+    "HAMBURG": 5,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "SACHSEN": 6,
+    "THUERINGEN": 4,
     "BADEN_WUERTTEMBERG": 33,
     "BERLIN": 8,
     "RHEINLAND_PFALZ": 5,
-    "NORDRHEIN_WESTFALEN": 45,
-    "BAYERN": 18,
-    "NIEDERSACHSEN": 26,
-    "BRANDENBURG": 5,
-    "SACHSEN": 6,
-    "HESSEN": 12,
     "BREMEN": 3,
     "SCHLESWIG_HOLSTEIN": 19,
-    "MECKLENBURG_VORPOMMERN": 5,
-    "HAMBURG": 5,
     "SAARLAND": 1
    }
   },
@@ -5259,19 +5260,19 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BAYERN": 32,
     "NORDRHEIN_WESTFALEN": 58,
     "NIEDERSACHSEN": 23,
-    "HAMBURG": 8,
-    "BADEN_WUERTTEMBERG": 28,
-    "BREMEN": 5,
-    "HESSEN": 11,
-    "RHEINLAND_PFALZ": 11,
-    "BERLIN": 5,
     "SCHLESWIG_HOLSTEIN": 3,
-    "SACHSEN": 5,
-    "SAARLAND": 2,
+    "RHEINLAND_PFALZ": 11,
+    "BADEN_WUERTTEMBERG": 28,
     "MECKLENBURG_VORPOMMERN": 3,
+    "BERLIN": 5,
+    "HESSEN": 11,
+    "SAARLAND": 2,
+    "HAMBURG": 8,
+    "BAYERN": 32,
+    "BREMEN": 5,
+    "SACHSEN": 5,
     "BRANDENBURG": 1
    }
   },
@@ -5300,22 +5301,22 @@
     "Nürnberg": 10
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 41,
-    "BRANDENBURG": 2,
-    "HESSEN": 11,
-    "SACHSEN": 10,
-    "BREMEN": 2,
-    "THUERINGEN": 6,
-    "NIEDERSACHSEN": 10,
-    "SACHSEN_ANHALT": 13,
-    "SAARLAND": 11,
     "BAYERN": 42,
+    "NORDRHEIN_WESTFALEN": 41,
     "BADEN_WUERTTEMBERG": 16,
-    "BERLIN": 5,
-    "RHEINLAND_PFALZ": 16,
+    "THUERINGEN": 6,
+    "SACHSEN_ANHALT": 13,
     "MECKLENBURG_VORPOMMERN": 3,
+    "NIEDERSACHSEN": 11,
+    "SAARLAND": 11,
+    "RHEINLAND_PFALZ": 16,
+    "SACHSEN": 9,
+    "BERLIN": 5,
+    "HESSEN": 11,
     "HAMBURG": 2,
-    "SCHLESWIG_HOLSTEIN": 3
+    "SCHLESWIG_HOLSTEIN": 3,
+    "BRANDENBURG": 2,
+    "BREMEN": 2
    }
   },
   {
@@ -5343,17 +5344,17 @@
     "Nürnberg": 4
    },
    "regions": {
+    "THUERINGEN": 24,
+    "MECKLENBURG_VORPOMMERN": 4,
     "BADEN_WUERTTEMBERG": 36,
     "NORDRHEIN_WESTFALEN": 28,
-    "NIEDERSACHSEN": 8,
-    "BAYERN": 27,
-    "THUERINGEN": 24,
     "HESSEN": 12,
-    "SCHLESWIG_HOLSTEIN": 4,
+    "BAYERN": 27,
+    "SACHSEN_ANHALT": 4,
+    "NIEDERSACHSEN": 8,
     "SACHSEN": 22,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "RHEINLAND_PFALZ": 11,
-    "SACHSEN_ANHALT": 4
+    "SCHLESWIG_HOLSTEIN": 4,
+    "RHEINLAND_PFALZ": 11
    }
   },
   {
@@ -5370,31 +5371,31 @@
     "München": 0,
     "Köln": 2,
     "Frankfurt am Main": 3,
-    "Stuttgart": 12,
+    "Stuttgart": 11,
     "Düsseldorf": 1,
     "Leipzig": 1,
     "Dortmund": 5,
     "Essen": 7,
-    "Bremen": 2,
+    "Bremen": 1,
     "Dresden": 2,
     "Hannover": 1,
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN_ANHALT": 3,
     "BADEN_WUERTTEMBERG": 32,
-    "HAMBURG": 1,
-    "HESSEN": 11,
-    "NIEDERSACHSEN": 29,
     "NORDRHEIN_WESTFALEN": 34,
-    "SCHLESWIG_HOLSTEIN": 5,
     "MECKLENBURG_VORPOMMERN": 4,
+    "NIEDERSACHSEN": 29,
     "BAYERN": 36,
-    "SONSTIGES": 1,
-    "RHEINLAND_PFALZ": 8,
+    "SACHSEN_ANHALT": 3,
+    "SACHSEN": 9,
+    "SCHLESWIG_HOLSTEIN": 5,
     "BERLIN": 1,
     "BRANDENBURG": 4,
-    "SACHSEN": 9,
+    "RHEINLAND_PFALZ": 8,
+    "HAMBURG": 1,
+    "HESSEN": 11,
+    "SONSTIGES": 1,
     "THUERINGEN": 3
    }
   },
@@ -5423,21 +5424,21 @@
     "Nürnberg": 1
    },
    "regions": {
+    "NORDRHEIN_WESTFALEN": 36,
+    "HESSEN": 12,
+    "SACHSEN": 10,
     "BAYERN": 46,
     "SACHSEN_ANHALT": 7,
-    "BADEN_WUERTTEMBERG": 23,
-    "HESSEN": 12,
     "NIEDERSACHSEN": 22,
-    "NORDRHEIN_WESTFALEN": 36,
-    "RHEINLAND_PFALZ": 10,
-    "SACHSEN": 10,
-    "SAARLAND": 2,
-    "THUERINGEN": 5,
-    "BREMEN": 1,
+    "BADEN_WUERTTEMBERG": 23,
     "SCHLESWIG_HOLSTEIN": 3,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "THUERINGEN": 5,
+    "RHEINLAND_PFALZ": 10,
+    "SAARLAND": 2,
+    "BREMEN": 1,
     "BERLIN": 1,
-    "BRANDENBURG": 2,
-    "MECKLENBURG_VORPOMMERN": 1
+    "BRANDENBURG": 2
    }
   },
   {
@@ -5465,20 +5466,20 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 48,
+    "SCHLESWIG_HOLSTEIN": 2,
+    "SACHSEN_ANHALT": 3,
     "NORDRHEIN_WESTFALEN": 20,
     "BADEN_WUERTTEMBERG": 41,
-    "HESSEN": 15,
-    "SACHSEN": 3,
-    "THUERINGEN": 10,
-    "NIEDERSACHSEN": 11,
-    "SACHSEN_ANHALT": 3,
-    "SCHLESWIG_HOLSTEIN": 2,
     "RHEINLAND_PFALZ": 5,
+    "HESSEN": 15,
+    "NIEDERSACHSEN": 11,
+    "THUERINGEN": 10,
+    "BAYERN": 48,
+    "BREMEN": 2,
+    "MECKLENBURG_VORPOMMERN": 2,
     "SONSTIGES": 1,
     "BRANDENBURG": 4,
-    "BREMEN": 2,
-    "MECKLENBURG_VORPOMMERN": 2
+    "SACHSEN": 3
    }
   },
   {
@@ -5506,19 +5507,19 @@
     "Nürnberg": 1
    },
    "regions": {
+    "SACHSEN_ANHALT": 17,
+    "MECKLENBURG_VORPOMMERN": 12,
     "BADEN_WUERTTEMBERG": 26,
+    "BAYERN": 35,
+    "RHEINLAND_PFALZ": 23,
+    "BRANDENBURG": 2,
+    "HAMBURG": 2,
+    "NORDRHEIN_WESTFALEN": 16,
+    "SACHSEN": 17,
     "HESSEN": 9,
     "SCHLESWIG_HOLSTEIN": 5,
-    "SACHSEN": 17,
-    "SACHSEN_ANHALT": 17,
     "NIEDERSACHSEN": 1,
-    "NORDRHEIN_WESTFALEN": 16,
-    "RHEINLAND_PFALZ": 23,
-    "BAYERN": 35,
-    "MECKLENBURG_VORPOMMERN": 12,
-    "BRANDENBURG": 2,
-    "THUERINGEN": 1,
-    "HAMBURG": 2
+    "THUERINGEN": 1
    }
   },
   {
@@ -5549,16 +5550,16 @@
     "THUERINGEN": 10,
     "NORDRHEIN_WESTFALEN": 31,
     "BADEN_WUERTTEMBERG": 37,
-    "NIEDERSACHSEN": 6,
-    "HESSEN": 6,
-    "BAYERN": 39,
-    "BREMEN": 2,
-    "RHEINLAND_PFALZ": 9,
     "SCHLESWIG_HOLSTEIN": 4,
+    "HESSEN": 6,
+    "NIEDERSACHSEN": 6,
     "SACHSEN": 15,
     "BERLIN": 4,
+    "BAYERN": 39,
+    "RHEINLAND_PFALZ": 9,
     "BRANDENBURG": 2,
-    "HAMBURG": 1
+    "HAMBURG": 1,
+    "BREMEN": 2
    }
   },
   {
@@ -5587,16 +5588,16 @@
    },
    "regions": {
     "BAYERN": 43,
-    "SCHLESWIG_HOLSTEIN": 8,
+    "THUERINGEN": 9,
     "BADEN_WUERTTEMBERG": 37,
     "NIEDERSACHSEN": 26,
-    "SACHSEN": 3,
-    "THUERINGEN": 9,
-    "NORDRHEIN_WESTFALEN": 16,
-    "BRANDENBURG": 5,
     "HESSEN": 7,
     "MECKLENBURG_VORPOMMERN": 5,
+    "NORDRHEIN_WESTFALEN": 16,
     "SACHSEN_ANHALT": 3,
+    "SCHLESWIG_HOLSTEIN": 8,
+    "SACHSEN": 3,
+    "BRANDENBURG": 5,
     "BERLIN": 1
    }
   },
@@ -5626,21 +5627,21 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 54,
-    "SONSTIGES": 1,
-    "NORDRHEIN_WESTFALEN": 28,
     "BAYERN": 30,
-    "SACHSEN": 5,
-    "HESSEN": 9,
-    "HAMBURG": 3,
-    "SACHSEN_ANHALT": 2,
-    "SCHLESWIG_HOLSTEIN": 7,
-    "NIEDERSACHSEN": 18,
+    "NORDRHEIN_WESTFALEN": 28,
     "RHEINLAND_PFALZ": 9,
-    "BERLIN": 1,
+    "HAMBURG": 3,
+    "SCHLESWIG_HOLSTEIN": 7,
     "SAARLAND": 2,
-    "BRANDENBURG": 1,
-    "THUERINGEN": 1,
+    "SACHSEN": 5,
+    "SONSTIGES": 1,
+    "NIEDERSACHSEN": 18,
+    "HESSEN": 9,
     "BREMEN": 1,
+    "THUERINGEN": 1,
+    "SACHSEN_ANHALT": 2,
+    "BERLIN": 1,
+    "BRANDENBURG": 1,
     "MECKLENBURG_VORPOMMERN": 1
    }
   },
@@ -5654,35 +5655,35 @@
    "total": 146,
    "cities": {
     "Berlin": 10,
-    "Hamburg": 0,
-    "München": 7,
+    "Hamburg": 1,
+    "München": 6,
     "Köln": 10,
-    "Frankfurt am Main": 5,
-    "Stuttgart": 6,
+    "Frankfurt am Main": 6,
+    "Stuttgart": 5,
     "Düsseldorf": 7,
-    "Leipzig": 2,
-    "Dortmund": 2,
-    "Essen": 6,
+    "Leipzig": 1,
+    "Dortmund": 3,
+    "Essen": 7,
     "Bremen": 1,
-    "Dresden": 1,
+    "Dresden": 2,
     "Hannover": 2,
     "Nürnberg": 4
    },
    "regions": {
+    "BERLIN": 9,
+    "SACHSEN_ANHALT": 12,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "NORDRHEIN_WESTFALEN": 22,
+    "SAARLAND": 5,
+    "BADEN_WUERTTEMBERG": 27,
+    "NIEDERSACHSEN": 6,
+    "SACHSEN": 5,
+    "BAYERN": 27,
+    "RHEINLAND_PFALZ": 8,
     "HESSEN": 12,
     "BRANDENBURG": 9,
-    "SAARLAND": 5,
-    "RHEINLAND_PFALZ": 8,
-    "NORDRHEIN_WESTFALEN": 22,
-    "BADEN_WUERTTEMBERG": 27,
-    "BAYERN": 27,
     "HAMBURG": 1,
-    "SACHSEN": 5,
-    "SACHSEN_ANHALT": 12,
-    "NIEDERSACHSEN": 6,
-    "BERLIN": 9,
     "MECKLENBURG_VORPOMMERN": 1,
-    "SCHLESWIG_HOLSTEIN": 1,
     "BREMEN": 1
    }
   },
@@ -5711,19 +5712,19 @@
     "Nürnberg": 3
    },
    "regions": {
-    "BAYERN": 29,
-    "NIEDERSACHSEN": 27,
-    "RHEINLAND_PFALZ": 7,
     "BADEN_WUERTTEMBERG": 22,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "NIEDERSACHSEN": 27,
     "THUERINGEN": 3,
     "BERLIN": 5,
-    "HESSEN": 9,
-    "SCHLESWIG_HOLSTEIN": 10,
+    "BAYERN": 29,
     "NORDRHEIN_WESTFALEN": 39,
-    "SACHSEN": 2,
     "SAARLAND": 4,
-    "HAMBURG": 2,
+    "HESSEN": 9,
+    "RHEINLAND_PFALZ": 7,
     "BREMEN": 1,
+    "SACHSEN": 2,
+    "HAMBURG": 2,
     "SACHSEN_ANHALT": 1
    }
   },
@@ -5752,20 +5753,20 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 14,
     "MECKLENBURG_VORPOMMERN": 10,
-    "SACHSEN": 6,
-    "SACHSEN_ANHALT": 5,
-    "RHEINLAND_PFALZ": 10,
-    "NIEDERSACHSEN": 17,
     "NORDRHEIN_WESTFALEN": 30,
-    "BADEN_WUERTTEMBERG": 23,
-    "HAMBURG": 1,
-    "BERLIN": 2,
+    "BAYERN": 14,
+    "SACHSEN": 6,
     "THUERINGEN": 4,
-    "HESSEN": 12,
+    "BADEN_WUERTTEMBERG": 23,
+    "BERLIN": 2,
     "SCHLESWIG_HOLSTEIN": 9,
     "BRANDENBURG": 3,
+    "NIEDERSACHSEN": 17,
+    "HESSEN": 12,
+    "SACHSEN_ANHALT": 5,
+    "RHEINLAND_PFALZ": 10,
+    "HAMBURG": 1,
     "BREMEN": 1
    }
   },
@@ -5795,18 +5796,18 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 56,
-    "BADEN_WUERTTEMBERG": 21,
-    "SACHSEN": 3,
-    "BAYERN": 26,
-    "HESSEN": 15,
-    "BERLIN": 3,
     "NIEDERSACHSEN": 28,
+    "BADEN_WUERTTEMBERG": 21,
+    "SCHLESWIG_HOLSTEIN": 4,
+    "HESSEN": 15,
+    "BAYERN": 26,
     "RHEINLAND_PFALZ": 10,
     "SAARLAND": 3,
-    "SCHLESWIG_HOLSTEIN": 4,
+    "BERLIN": 3,
     "BRANDENBURG": 3,
     "SACHSEN_ANHALT": 1,
-    "BREMEN": 1
+    "BREMEN": 1,
+    "SACHSEN": 3
    }
   },
   {
@@ -5834,18 +5835,18 @@
     "Nürnberg": 1
    },
    "regions": {
-    "HESSEN": 6,
-    "NORDRHEIN_WESTFALEN": 45,
+    "BADEN_WUERTTEMBERG": 17,
     "BAYERN": 39,
-    "SACHSEN_ANHALT": 6,
-    "SACHSEN": 7,
+    "NORDRHEIN_WESTFALEN": 45,
     "THUERINGEN": 7,
+    "SACHSEN": 7,
     "NIEDERSACHSEN": 17,
+    "HESSEN": 6,
+    "SCHLESWIG_HOLSTEIN": 3,
+    "SACHSEN_ANHALT": 6,
     "RHEINLAND_PFALZ": 9,
     "BRANDENBURG": 3,
-    "BADEN_WUERTTEMBERG": 17,
-    "BERLIN": 1,
-    "SCHLESWIG_HOLSTEIN": 3
+    "BERLIN": 1
    }
   },
   {
@@ -5855,7 +5856,7 @@
    "g": "service",
    "d": 3,
    "t": "dual",
-   "total": 148,
+   "total": 147,
    "cities": {
     "Berlin": 2,
     "Hamburg": 0,
@@ -5873,20 +5874,20 @@
     "Nürnberg": 1
    },
    "regions": {
-    "RHEINLAND_PFALZ": 13,
-    "NORDRHEIN_WESTFALEN": 17,
-    "NIEDERSACHSEN": 14,
     "BADEN_WUERTTEMBERG": 39,
-    "BAYERN": 25,
-    "SCHLESWIG_HOLSTEIN": 12,
-    "SACHSEN": 7,
-    "BREMEN": 3,
     "HESSEN": 10,
-    "SAARLAND": 2,
-    "THUERINGEN": 2,
-    "BRANDENBURG": 2,
+    "RHEINLAND_PFALZ": 13,
+    "SCHLESWIG_HOLSTEIN": 12,
+    "NIEDERSACHSEN": 14,
     "MECKLENBURG_VORPOMMERN": 1,
-    "BERLIN": 1
+    "SACHSEN": 7,
+    "BAYERN": 24,
+    "BERLIN": 1,
+    "NORDRHEIN_WESTFALEN": 17,
+    "BREMEN": 3,
+    "BRANDENBURG": 2,
+    "THUERINGEN": 2,
+    "SAARLAND": 2
    }
   },
   {
@@ -5914,20 +5915,20 @@
     "Nürnberg": 4
    },
    "regions": {
-    "RHEINLAND_PFALZ": 6,
-    "NORDRHEIN_WESTFALEN": 33,
-    "BERLIN": 1,
-    "SCHLESWIG_HOLSTEIN": 12,
-    "HESSEN": 13,
-    "BAYERN": 37,
-    "NIEDERSACHSEN": 12,
-    "BADEN_WUERTTEMBERG": 23,
-    "THUERINGEN": 6,
     "SACHSEN": 6,
+    "NIEDERSACHSEN": 12,
+    "RHEINLAND_PFALZ": 6,
+    "BADEN_WUERTTEMBERG": 23,
+    "SCHLESWIG_HOLSTEIN": 12,
+    "NORDRHEIN_WESTFALEN": 33,
+    "BAYERN": 37,
+    "THUERINGEN": 6,
+    "HESSEN": 13,
+    "BRANDENBURG": 1,
     "MECKLENBURG_VORPOMMERN": 2,
     "SAARLAND": 1,
-    "SACHSEN_ANHALT": 1,
-    "BRANDENBURG": 1
+    "BERLIN": 1,
+    "SACHSEN_ANHALT": 1
    }
   },
   {
@@ -5940,8 +5941,8 @@
    "total": 155,
    "cities": {
     "Berlin": 3,
-    "Hamburg": 2,
-    "München": 3,
+    "Hamburg": 3,
+    "München": 2,
     "Köln": 4,
     "Frankfurt am Main": 3,
     "Stuttgart": 3,
@@ -5952,20 +5953,20 @@
     "Bremen": 0,
     "Dresden": 1,
     "Hannover": 0,
-    "Nürnberg": 15
+    "Nürnberg": 16
    },
    "regions": {
-    "BAYERN": 74,
     "NORDRHEIN_WESTFALEN": 28,
-    "BADEN_WUERTTEMBERG": 16,
-    "BRANDENBURG": 3,
-    "RHEINLAND_PFALZ": 16,
+    "MECKLENBURG_VORPOMMERN": 4,
     "SAARLAND": 3,
+    "RHEINLAND_PFALZ": 16,
+    "BADEN_WUERTTEMBERG": 16,
+    "BAYERN": 74,
     "HAMBURG": 3,
     "BERLIN": 3,
-    "SACHSEN": 2,
     "HESSEN": 3,
-    "MECKLENBURG_VORPOMMERN": 4
+    "SACHSEN": 2,
+    "BRANDENBURG": 3
    }
   },
   {
@@ -5993,17 +5994,17 @@
     "Nürnberg": 5
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 42,
-    "HESSEN": 17,
     "BADEN_WUERTTEMBERG": 30,
+    "NORDRHEIN_WESTFALEN": 42,
     "BAYERN": 23,
-    "BERLIN": 8,
     "RHEINLAND_PFALZ": 8,
+    "BERLIN": 8,
+    "HAMBURG": 2,
     "NIEDERSACHSEN": 17,
     "THUERINGEN": 1,
-    "SCHLESWIG_HOLSTEIN": 3,
-    "HAMBURG": 2,
-    "BREMEN": 2
+    "HESSEN": 17,
+    "BREMEN": 2,
+    "SCHLESWIG_HOLSTEIN": 3
    }
   },
   {
@@ -6031,20 +6032,20 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NIEDERSACHSEN": 11,
     "BAYERN": 56,
-    "BADEN_WUERTTEMBERG": 19,
+    "NIEDERSACHSEN": 11,
     "NORDRHEIN_WESTFALEN": 17,
-    "HESSEN": 14,
-    "BRANDENBURG": 4,
-    "BERLIN": 1,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "SAARLAND": 3,
     "SACHSEN": 5,
     "RHEINLAND_PFALZ": 3,
+    "BRANDENBURG": 4,
+    "BADEN_WUERTTEMBERG": 19,
+    "HESSEN": 14,
     "THUERINGEN": 4,
+    "HAMBURG": 1,
+    "SAARLAND": 3,
     "SACHSEN_ANHALT": 5,
-    "HAMBURG": 1
+    "MECKLENBURG_VORPOMMERN": 3,
+    "BERLIN": 1
    }
   },
   {
@@ -6072,22 +6073,22 @@
     "Nürnberg": 5
    },
    "regions": {
-    "SCHLESWIG_HOLSTEIN": 6,
     "BAYERN": 32,
-    "NORDRHEIN_WESTFALEN": 40,
+    "BRANDENBURG": 2,
     "NIEDERSACHSEN": 30,
-    "HESSEN": 5,
+    "NORDRHEIN_WESTFALEN": 40,
     "BREMEN": 3,
     "BADEN_WUERTTEMBERG": 23,
-    "SACHSEN": 3,
+    "HESSEN": 5,
+    "SCHLESWIG_HOLSTEIN": 6,
     "HAMBURG": 1,
-    "BERLIN": 1,
+    "MECKLENBURG_VORPOMMERN": 1,
     "SAARLAND": 1,
-    "SACHSEN_ANHALT": 1,
-    "THUERINGEN": 1,
-    "BRANDENBURG": 2,
+    "SACHSEN": 3,
     "RHEINLAND_PFALZ": 2,
-    "MECKLENBURG_VORPOMMERN": 1
+    "THUERINGEN": 1,
+    "BERLIN": 1,
+    "SACHSEN_ANHALT": 1
    }
   },
   {
@@ -6116,20 +6117,20 @@
    },
    "regions": {
     "BAYERN": 23,
-    "SACHSEN_ANHALT": 1,
-    "HAMBURG": 2,
     "BADEN_WUERTTEMBERG": 31,
-    "NORDRHEIN_WESTFALEN": 39,
-    "MECKLENBURG_VORPOMMERN": 3,
     "HESSEN": 8,
-    "SACHSEN": 8,
-    "SAARLAND": 1,
+    "NORDRHEIN_WESTFALEN": 39,
     "THUERINGEN": 9,
-    "NIEDERSACHSEN": 8,
-    "SCHLESWIG_HOLSTEIN": 1,
     "BRANDENBURG": 2,
+    "SACHSEN_ANHALT": 1,
+    "NIEDERSACHSEN": 7,
+    "HAMBURG": 2,
     "RHEINLAND_PFALZ": 4,
-    "BERLIN": 1
+    "SACHSEN": 8,
+    "BERLIN": 1,
+    "SCHLESWIG_HOLSTEIN": 2,
+    "SAARLAND": 1,
+    "MECKLENBURG_VORPOMMERN": 3
    }
   },
   {
@@ -6157,20 +6158,20 @@
     "Nürnberg": 1
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 14,
-    "NIEDERSACHSEN": 10,
     "NORDRHEIN_WESTFALEN": 30,
-    "SACHSEN": 16,
-    "THUERINGEN": 11,
+    "NIEDERSACHSEN": 10,
     "SACHSEN_ANHALT": 11,
-    "BAYERN": 19,
-    "RHEINLAND_PFALZ": 6,
-    "BRANDENBURG": 12,
-    "HAMBURG": 1,
-    "BERLIN": 2,
     "HESSEN": 5,
+    "BRANDENBURG": 12,
+    "THUERINGEN": 11,
     "MECKLENBURG_VORPOMMERN": 11,
-    "SAARLAND": 1
+    "RHEINLAND_PFALZ": 6,
+    "SACHSEN": 16,
+    "BAYERN": 19,
+    "BADEN_WUERTTEMBERG": 14,
+    "SAARLAND": 1,
+    "HAMBURG": 1,
+    "BERLIN": 2
    }
   },
   {
@@ -6198,19 +6199,19 @@
     "Nürnberg": 1
    },
    "regions": {
+    "THUERINGEN": 5,
+    "HESSEN": 9,
     "NORDRHEIN_WESTFALEN": 42,
+    "RHEINLAND_PFALZ": 6,
+    "SACHSEN_ANHALT": 6,
     "HAMBURG": 1,
     "BAYERN": 20,
     "BADEN_WUERTTEMBERG": 23,
+    "SCHLESWIG_HOLSTEIN": 3,
     "SACHSEN": 14,
-    "SACHSEN_ANHALT": 6,
-    "HESSEN": 9,
     "MECKLENBURG_VORPOMMERN": 1,
     "NIEDERSACHSEN": 8,
-    "BRANDENBURG": 3,
-    "THUERINGEN": 5,
-    "RHEINLAND_PFALZ": 6,
-    "SCHLESWIG_HOLSTEIN": 3
+    "BRANDENBURG": 3
    }
   },
   {
@@ -6229,31 +6230,31 @@
     "Frankfurt am Main": 0,
     "Stuttgart": 1,
     "Düsseldorf": 0,
-    "Leipzig": 0,
+    "Leipzig": 1,
     "Dortmund": 2,
     "Essen": 5,
     "Bremen": 1,
     "Dresden": 4,
-    "Hannover": 4,
+    "Hannover": 3,
     "Nürnberg": 2
    },
    "regions": {
-    "NIEDERSACHSEN": 13,
-    "BADEN_WUERTTEMBERG": 16,
-    "BAYERN": 38,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "HESSEN": 12,
-    "NORDRHEIN_WESTFALEN": 21,
-    "SACHSEN": 11,
-    "SACHSEN_ANHALT": 2,
-    "BERLIN": 1,
-    "HAMBURG": 1,
-    "MECKLENBURG_VORPOMMERN": 2,
     "RHEINLAND_PFALZ": 8,
-    "THUERINGEN": 8,
-    "BREMEN": 1,
+    "SACHSEN": 11,
+    "BAYERN": 38,
+    "NORDRHEIN_WESTFALEN": 21,
+    "BADEN_WUERTTEMBERG": 16,
     "SAARLAND": 2,
-    "BRANDENBURG": 3
+    "HESSEN": 12,
+    "NIEDERSACHSEN": 13,
+    "BRANDENBURG": 3,
+    "THUERINGEN": 8,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "SACHSEN_ANHALT": 2,
+    "SCHLESWIG_HOLSTEIN": 4,
+    "HAMBURG": 1,
+    "BERLIN": 1,
+    "BREMEN": 1
    }
   },
   {
@@ -6281,20 +6282,20 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN_ANHALT": 5,
     "SACHSEN": 15,
-    "BERLIN": 4,
     "BADEN_WUERTTEMBERG": 32,
-    "BAYERN": 25,
-    "NIEDERSACHSEN": 16,
     "RHEINLAND_PFALZ": 6,
-    "THUERINGEN": 5,
     "NORDRHEIN_WESTFALEN": 18,
+    "BERLIN": 4,
     "MECKLENBURG_VORPOMMERN": 2,
+    "NIEDERSACHSEN": 16,
+    "BAYERN": 25,
     "BRANDENBURG": 3,
+    "THUERINGEN": 5,
     "HESSEN": 5,
-    "HAMBURG": 2,
-    "BREMEN": 1
+    "BREMEN": 1,
+    "SACHSEN_ANHALT": 5,
+    "HAMBURG": 2
    }
   },
   {
@@ -6322,21 +6323,21 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 9,
-    "BAYERN": 38,
-    "SACHSEN": 10,
-    "SACHSEN_ANHALT": 6,
-    "MECKLENBURG_VORPOMMERN": 8,
+    "RHEINLAND_PFALZ": 2,
     "NORDRHEIN_WESTFALEN": 10,
-    "BERLIN": 5,
+    "BRANDENBURG": 7,
     "THUERINGEN": 2,
     "NIEDERSACHSEN": 23,
-    "BRANDENBURG": 7,
-    "HAMBURG": 1,
-    "RHEINLAND_PFALZ": 2,
-    "HESSEN": 3,
+    "BAYERN": 38,
+    "MECKLENBURG_VORPOMMERN": 8,
+    "SACHSEN": 10,
+    "SACHSEN_ANHALT": 6,
+    "BADEN_WUERTTEMBERG": 9,
     "SCHLESWIG_HOLSTEIN": 3,
-    "BREMEN": 2
+    "BERLIN": 5,
+    "HESSEN": 3,
+    "BREMEN": 2,
+    "HAMBURG": 1
    }
   },
   {
@@ -6364,18 +6365,18 @@
     "Nürnberg": 1
    },
    "regions": {
-    "RHEINLAND_PFALZ": 8,
-    "BADEN_WUERTTEMBERG": 73,
     "BAYERN": 30,
-    "NIEDERSACHSEN": 7,
-    "THUERINGEN": 2,
     "BRANDENBURG": 1,
-    "NORDRHEIN_WESTFALEN": 5,
+    "BADEN_WUERTTEMBERG": 73,
+    "THUERINGEN": 2,
     "SCHLESWIG_HOLSTEIN": 4,
-    "MECKLENBURG_VORPOMMERN": 1,
+    "NORDRHEIN_WESTFALEN": 5,
+    "RHEINLAND_PFALZ": 8,
     "HESSEN": 3,
+    "NIEDERSACHSEN": 7,
     "HAMBURG": 1,
-    "SACHSEN": 1
+    "SACHSEN": 1,
+    "MECKLENBURG_VORPOMMERN": 1
    }
   },
   {
@@ -6403,18 +6404,18 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 31,
-    "HAMBURG": 2,
-    "THUERINGEN": 7,
+    "RHEINLAND_PFALZ": 4,
+    "NIEDERSACHSEN": 18,
     "BAYERN": 43,
-    "HESSEN": 7,
+    "NORDRHEIN_WESTFALEN": 31,
     "BADEN_WUERTTEMBERG": 18,
     "SACHSEN": 7,
-    "NIEDERSACHSEN": 18,
-    "SACHSEN_ANHALT": 4,
+    "THUERINGEN": 7,
+    "HESSEN": 7,
     "SCHLESWIG_HOLSTEIN": 4,
+    "HAMBURG": 2,
     "SAARLAND": 2,
-    "RHEINLAND_PFALZ": 4
+    "SACHSEN_ANHALT": 4
    }
   },
   {
@@ -6424,7 +6425,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 134,
+   "total": 133,
    "cities": {
     "Berlin": 4,
     "Hamburg": 2,
@@ -6442,19 +6443,19 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BAYERN": 33,
-    "NIEDERSACHSEN": 13,
-    "BADEN_WUERTTEMBERG": 27,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "NORDRHEIN_WESTFALEN": 31,
-    "SACHSEN_ANHALT": 6,
-    "BERLIN": 1,
     "SAARLAND": 2,
     "RHEINLAND_PFALZ": 4,
+    "NORDRHEIN_WESTFALEN": 31,
+    "BAYERN": 33,
+    "BADEN_WUERTTEMBERG": 27,
     "BRANDENBURG": 5,
+    "NIEDERSACHSEN": 12,
     "THUERINGEN": 3,
-    "HAMBURG": 1,
+    "SACHSEN_ANHALT": 6,
     "SACHSEN": 3,
+    "SCHLESWIG_HOLSTEIN": 4,
+    "BERLIN": 1,
+    "HAMBURG": 1,
     "HESSEN": 1
    }
   },
@@ -6483,22 +6484,22 @@
     "Nürnberg": 0
    },
    "regions": {
+    "SAARLAND": 3,
     "NIEDERSACHSEN": 15,
-    "THUERINGEN": 4,
-    "BAYERN": 32,
-    "HAMBURG": 2,
-    "NORDRHEIN_WESTFALEN": 18,
     "RHEINLAND_PFALZ": 14,
+    "BAYERN": 32,
+    "NORDRHEIN_WESTFALEN": 18,
     "BADEN_WUERTTEMBERG": 13,
     "HESSEN": 6,
+    "THUERINGEN": 4,
+    "MECKLENBURG_VORPOMMERN": 2,
     "BERLIN": 2,
-    "SAARLAND": 3,
-    "BRANDENBURG": 3,
+    "HAMBURG": 2,
     "BREMEN": 2,
     "SACHSEN_ANHALT": 1,
-    "MECKLENBURG_VORPOMMERN": 2,
     "SACHSEN": 3,
-    "SCHLESWIG_HOLSTEIN": 2
+    "SCHLESWIG_HOLSTEIN": 2,
+    "BRANDENBURG": 3
    }
   },
   {
@@ -6526,19 +6527,19 @@
     "Nürnberg": 1
    },
    "regions": {
-    "BERLIN": 1,
-    "BADEN_WUERTTEMBERG": 47,
-    "BAYERN": 29,
-    "NORDRHEIN_WESTFALEN": 24,
-    "SAARLAND": 5,
-    "NIEDERSACHSEN": 6,
-    "RHEINLAND_PFALZ": 6,
-    "SCHLESWIG_HOLSTEIN": 5,
     "BREMEN": 1,
-    "BRANDENBURG": 1,
-    "HESSEN": 2,
+    "NORDRHEIN_WESTFALEN": 24,
+    "BAYERN": 29,
+    "NIEDERSACHSEN": 6,
+    "BADEN_WUERTTEMBERG": 47,
     "SACHSEN_ANHALT": 1,
-    "HAMBURG": 2
+    "SAARLAND": 5,
+    "RHEINLAND_PFALZ": 6,
+    "BERLIN": 1,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "HESSEN": 2,
+    "HAMBURG": 2,
+    "BRANDENBURG": 1
    }
   },
   {
@@ -6567,17 +6568,17 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 22,
-    "SCHLESWIG_HOLSTEIN": 7,
-    "BAYERN": 30,
-    "SACHSEN": 10,
-    "BERLIN": 4,
-    "BADEN_WUERTTEMBERG": 7,
-    "NIEDERSACHSEN": 13,
-    "THUERINGEN": 3,
-    "MECKLENBURG_VORPOMMERN": 7,
-    "SACHSEN_ANHALT": 2,
     "BRANDENBURG": 4,
+    "THUERINGEN": 3,
+    "SACHSEN_ANHALT": 2,
+    "NIEDERSACHSEN": 13,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "MECKLENBURG_VORPOMMERN": 7,
+    "SACHSEN": 10,
     "RHEINLAND_PFALZ": 2,
+    "BADEN_WUERTTEMBERG": 7,
+    "BAYERN": 30,
+    "BERLIN": 4,
     "HESSEN": 2,
     "BREMEN": 1
    }
@@ -6608,17 +6609,17 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 1,
-    "BREMEN": 2,
-    "NORDRHEIN_WESTFALEN": 8,
     "HESSEN": 15,
-    "BAYERN": 20,
     "SACHSEN_ANHALT": 10,
-    "SACHSEN": 20,
-    "BERLIN": 2,
-    "RHEINLAND_PFALZ": 5,
+    "NORDRHEIN_WESTFALEN": 8,
     "THUERINGEN": 18,
+    "BAYERN": 20,
+    "RHEINLAND_PFALZ": 5,
     "NIEDERSACHSEN": 4,
+    "SACHSEN": 20,
     "BRANDENBURG": 5,
+    "BERLIN": 2,
+    "BREMEN": 2,
     "MECKLENBURG_VORPOMMERN": 1
    }
   },
@@ -6647,20 +6648,20 @@
     "Nürnberg": 3
    },
    "regions": {
-    "MECKLENBURG_VORPOMMERN": 2,
-    "RHEINLAND_PFALZ": 2,
     "BAYERN": 28,
-    "BADEN_WUERTTEMBERG": 3,
-    "NORDRHEIN_WESTFALEN": 27,
-    "NIEDERSACHSEN": 9,
-    "BRANDENBURG": 2,
-    "SCHLESWIG_HOLSTEIN": 7,
     "BERLIN": 4,
-    "SAARLAND": 4,
+    "NORDRHEIN_WESTFALEN": 27,
+    "BREMEN": 6,
+    "NIEDERSACHSEN": 9,
     "HAMBURG": 2,
+    "SAARLAND": 4,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "BADEN_WUERTTEMBERG": 3,
     "HESSEN": 6,
-    "SACHSEN": 2,
-    "BREMEN": 6
+    "MECKLENBURG_VORPOMMERN": 2,
+    "BRANDENBURG": 2,
+    "RHEINLAND_PFALZ": 2,
+    "SACHSEN": 2
    }
   },
   {
@@ -6670,7 +6671,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 109,
+   "total": 108,
    "cities": {
     "Berlin": 0,
     "Hamburg": 2,
@@ -6688,18 +6689,18 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 24,
-    "BADEN_WUERTTEMBERG": 16,
-    "HAMBURG": 3,
     "SCHLESWIG_HOLSTEIN": 4,
-    "BAYERN": 28,
-    "BRANDENBURG": 2,
     "NIEDERSACHSEN": 18,
-    "THUERINGEN": 2,
+    "NORDRHEIN_WESTFALEN": 24,
     "HESSEN": 7,
-    "RHEINLAND_PFALZ": 2,
+    "BADEN_WUERTTEMBERG": 16,
+    "BAYERN": 27,
     "MECKLENBURG_VORPOMMERN": 1,
-    "SACHSEN_ANHALT": 2
+    "SACHSEN_ANHALT": 2,
+    "HAMBURG": 3,
+    "RHEINLAND_PFALZ": 2,
+    "THUERINGEN": 2,
+    "BRANDENBURG": 2
    }
   },
   {
@@ -6727,21 +6728,21 @@
     "Nürnberg": 0
    },
    "regions": {
+    "THUERINGEN": 4,
     "SACHSEN": 29,
-    "BAYERN": 21,
     "SACHSEN_ANHALT": 5,
-    "NIEDERSACHSEN": 4,
-    "RHEINLAND_PFALZ": 4,
-    "SAARLAND": 1,
     "BRANDENBURG": 10,
     "HESSEN": 6,
-    "NORDRHEIN_WESTFALEN": 5,
-    "THUERINGEN": 4,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "BADEN_WUERTTEMBERG": 4,
     "BREMEN": 3,
-    "BERLIN": 1,
-    "MECKLENBURG_VORPOMMERN": 1
+    "SCHLESWIG_HOLSTEIN": 5,
+    "RHEINLAND_PFALZ": 4,
+    "BAYERN": 21,
+    "NORDRHEIN_WESTFALEN": 5,
+    "BADEN_WUERTTEMBERG": 4,
+    "NIEDERSACHSEN": 4,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "SAARLAND": 1,
+    "BERLIN": 1
    }
   },
   {
@@ -6751,7 +6752,7 @@
    "g": "build",
    "d": 3,
    "t": "dual",
-   "total": 85,
+   "total": 84,
    "cities": {
     "Berlin": 0,
     "Hamburg": 0,
@@ -6769,15 +6770,15 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 36,
     "NORDRHEIN_WESTFALEN": 12,
-    "BADEN_WUERTTEMBERG": 12,
-    "HESSEN": 3,
-    "SACHSEN_ANHALT": 3,
     "NIEDERSACHSEN": 6,
     "RHEINLAND_PFALZ": 7,
-    "SCHLESWIG_HOLSTEIN": 3,
+    "BAYERN": 36,
+    "SACHSEN_ANHALT": 3,
+    "BADEN_WUERTTEMBERG": 11,
+    "HESSEN": 3,
     "SACHSEN": 2,
+    "SCHLESWIG_HOLSTEIN": 3,
     "MECKLENBURG_VORPOMMERN": 1
    }
   },
@@ -6797,7 +6798,7 @@
     "Frankfurt am Main": 0,
     "Stuttgart": 1,
     "Düsseldorf": 0,
-    "Leipzig": 3,
+    "Leipzig": 2,
     "Dortmund": 0,
     "Essen": 0,
     "Bremen": 0,
@@ -6806,18 +6807,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SCHLESWIG_HOLSTEIN": 1,
+    "BADEN_WUERTTEMBERG": 11,
+    "HESSEN": 4,
+    "BRANDENBURG": 6,
+    "RHEINLAND_PFALZ": 3,
     "BAYERN": 27,
     "SACHSEN": 9,
-    "THUERINGEN": 3,
-    "BADEN_WUERTTEMBERG": 11,
-    "NIEDERSACHSEN": 7,
     "SACHSEN_ANHALT": 7,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "BRANDENBURG": 6,
+    "SCHLESWIG_HOLSTEIN": 1,
     "NORDRHEIN_WESTFALEN": 6,
-    "HESSEN": 4,
-    "RHEINLAND_PFALZ": 3
+    "NIEDERSACHSEN": 7,
+    "THUERINGEN": 3,
+    "MECKLENBURG_VORPOMMERN": 1
    }
   },
   {
@@ -6846,19 +6847,19 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 14,
-    "NORDRHEIN_WESTFALEN": 15,
-    "BAYERN": 17,
-    "BRANDENBURG": 5,
     "BERLIN": 2,
+    "HAMBURG": 1,
+    "BAYERN": 17,
+    "RHEINLAND_PFALZ": 2,
     "NIEDERSACHSEN": 7,
+    "NORDRHEIN_WESTFALEN": 15,
     "SACHSEN_ANHALT": 3,
     "SACHSEN": 2,
+    "BRANDENBURG": 5,
     "HESSEN": 1,
+    "SCHLESWIG_HOLSTEIN": 2,
     "MECKLENBURG_VORPOMMERN": 1,
-    "THUERINGEN": 2,
-    "RHEINLAND_PFALZ": 2,
-    "HAMBURG": 1,
-    "SCHLESWIG_HOLSTEIN": 2
+    "THUERINGEN": 2
    }
   },
   {
@@ -6886,17 +6887,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN_ANHALT": 3,
-    "BREMEN": 1,
-    "NIEDERSACHSEN": 5,
-    "NORDRHEIN_WESTFALEN": 9,
-    "BAYERN": 20,
     "BADEN_WUERTTEMBERG": 22,
+    "BAYERN": 20,
+    "NORDRHEIN_WESTFALEN": 9,
+    "SACHSEN_ANHALT": 3,
+    "HESSEN": 6,
     "BERLIN": 2,
     "SAARLAND": 2,
-    "HESSEN": 6,
+    "NIEDERSACHSEN": 5,
     "RHEINLAND_PFALZ": 2,
-    "BRANDENBURG": 2
+    "BRANDENBURG": 2,
+    "BREMEN": 1
    }
   },
   {
@@ -6924,18 +6925,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NIEDERSACHSEN": 7,
-    "SACHSEN": 4,
-    "RHEINLAND_PFALZ": 3,
-    "NORDRHEIN_WESTFALEN": 13,
-    "HAMBURG": 1,
     "BAYERN": 6,
     "HESSEN": 2,
+    "NIEDERSACHSEN": 8,
+    "BRANDENBURG": 6,
+    "SACHSEN": 4,
+    "RHEINLAND_PFALZ": 3,
+    "NORDRHEIN_WESTFALEN": 12,
+    "SACHSEN_ANHALT": 1,
     "BERLIN": 2,
     "BADEN_WUERTTEMBERG": 5,
-    "BRANDENBURG": 6,
-    "SACHSEN_ANHALT": 1,
     "MECKLENBURG_VORPOMMERN": 3,
+    "HAMBURG": 1,
     "THUERINGEN": 1,
     "SCHLESWIG_HOLSTEIN": 1
    }
@@ -6965,14 +6966,14 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 11,
     "BADEN_WUERTTEMBERG": 10,
-    "RHEINLAND_PFALZ": 6,
+    "BAYERN": 11,
     "NORDRHEIN_WESTFALEN": 10,
+    "RHEINLAND_PFALZ": 6,
     "THUERINGEN": 2,
-    "HESSEN": 1,
     "NIEDERSACHSEN": 3,
-    "SACHSEN_ANHALT": 1
+    "SACHSEN_ANHALT": 1,
+    "HESSEN": 1
    }
   },
   {
@@ -7000,19 +7001,19 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 4,
-    "BADEN_WUERTTEMBERG": 5,
-    "RHEINLAND_PFALZ": 3,
-    "BRANDENBURG": 5,
     "NORDRHEIN_WESTFALEN": 7,
-    "BREMEN": 1,
     "SACHSEN_ANHALT": 5,
-    "THUERINGEN": 1,
-    "BERLIN": 1,
-    "MECKLENBURG_VORPOMMERN": 1,
+    "RHEINLAND_PFALZ": 3,
     "NIEDERSACHSEN": 1,
-    "SACHSEN": 1,
-    "HESSEN": 1
+    "BADEN_WUERTTEMBERG": 5,
+    "BREMEN": 1,
+    "THUERINGEN": 1,
+    "BAYERN": 4,
+    "BRANDENBURG": 5,
+    "HESSEN": 1,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "BERLIN": 1,
+    "SACHSEN": 1
    }
   },
   {
@@ -7040,16 +7041,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "MECKLENBURG_VORPOMMERN": 1,
-    "SACHSEN_ANHALT": 1,
-    "NORDRHEIN_WESTFALEN": 3,
-    "RHEINLAND_PFALZ": 2,
     "BADEN_WUERTTEMBERG": 12,
+    "NORDRHEIN_WESTFALEN": 3,
     "BAYERN": 11,
-    "NIEDERSACHSEN": 1,
-    "THUERINGEN": 1,
+    "MECKLENBURG_VORPOMMERN": 1,
     "BRANDENBURG": 1,
-    "HESSEN": 1
+    "HESSEN": 1,
+    "RHEINLAND_PFALZ": 2,
+    "SACHSEN_ANHALT": 1,
+    "NIEDERSACHSEN": 1,
+    "THUERINGEN": 1
    }
   },
   {
@@ -7064,33 +7065,33 @@
     "Berlin": 2,
     "Hamburg": 0,
     "München": 3,
-    "Köln": 5,
+    "Köln": 6,
     "Frankfurt am Main": 2,
     "Stuttgart": 0,
-    "Düsseldorf": 12,
+    "Düsseldorf": 13,
     "Leipzig": 1,
-    "Dortmund": 8,
-    "Essen": 15,
+    "Dortmund": 9,
+    "Essen": 16,
     "Bremen": 3,
     "Dresden": 1,
     "Hannover": 0,
     "Nürnberg": 1
    },
    "regions": {
+    "BAYERN": 25,
+    "RHEINLAND_PFALZ": 5,
     "NORDRHEIN_WESTFALEN": 54,
     "HESSEN": 9,
-    "BADEN_WUERTTEMBERG": 11,
-    "BREMEN": 2,
-    "BAYERN": 25,
-    "SACHSEN_ANHALT": 1,
-    "RHEINLAND_PFALZ": 5,
-    "SCHLESWIG_HOLSTEIN": 3,
     "BERLIN": 2,
-    "NIEDERSACHSEN": 4,
-    "BRANDENBURG": 5,
     "SACHSEN": 3,
-    "SONSTIGES": 1,
-    "MECKLENBURG_VORPOMMERN": 1
+    "BADEN_WUERTTEMBERG": 11,
+    "BRANDENBURG": 5,
+    "SCHLESWIG_HOLSTEIN": 3,
+    "SACHSEN_ANHALT": 1,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "NIEDERSACHSEN": 4,
+    "BREMEN": 2,
+    "SONSTIGES": 1
    }
   },
   {
@@ -7118,17 +7119,17 @@
     "Nürnberg": 0
    },
    "regions": {
+    "SCHLESWIG_HOLSTEIN": 4,
     "BAYERN": 10,
-    "NIEDERSACHSEN": 7,
-    "SACHSEN": 7,
-    "SACHSEN_ANHALT": 3,
+    "RHEINLAND_PFALZ": 3,
     "NORDRHEIN_WESTFALEN": 11,
     "HESSEN": 6,
-    "THUERINGEN": 5,
     "BADEN_WUERTTEMBERG": 12,
-    "RHEINLAND_PFALZ": 3,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "MECKLENBURG_VORPOMMERN": 4
+    "MECKLENBURG_VORPOMMERN": 4,
+    "SACHSEN": 7,
+    "SACHSEN_ANHALT": 3,
+    "NIEDERSACHSEN": 7,
+    "THUERINGEN": 5
    }
   },
   {
@@ -7156,19 +7157,19 @@
     "Nürnberg": 2
    },
    "regions": {
+    "BADEN_WUERTTEMBERG": 23,
+    "RHEINLAND_PFALZ": 4,
+    "HESSEN": 3,
     "BAYERN": 20,
     "NORDRHEIN_WESTFALEN": 36,
-    "BREMEN": 3,
-    "RHEINLAND_PFALZ": 4,
-    "THUERINGEN": 5,
-    "BADEN_WUERTTEMBERG": 23,
-    "SACHSEN_ANHALT": 2,
-    "NIEDERSACHSEN": 9,
     "SACHSEN": 5,
-    "BRANDENBURG": 3,
-    "HESSEN": 3,
     "MECKLENBURG_VORPOMMERN": 2,
-    "SCHLESWIG_HOLSTEIN": 1
+    "NIEDERSACHSEN": 9,
+    "BRANDENBURG": 3,
+    "THUERINGEN": 5,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "BREMEN": 3,
+    "SACHSEN_ANHALT": 2
    }
   },
   {
@@ -7196,20 +7197,20 @@
     "Nürnberg": 2
    },
    "regions": {
+    "MECKLENBURG_VORPOMMERN": 1,
     "BADEN_WUERTTEMBERG": 14,
     "BAYERN": 20,
-    "SACHSEN_ANHALT": 2,
+    "THUERINGEN": 4,
     "NORDRHEIN_WESTFALEN": 29,
     "SACHSEN": 18,
-    "THUERINGEN": 4,
-    "BERLIN": 2,
     "NIEDERSACHSEN": 8,
-    "BRANDENBURG": 3,
+    "SACHSEN_ANHALT": 2,
     "RHEINLAND_PFALZ": 3,
-    "SAARLAND": 2,
+    "BERLIN": 2,
     "HESSEN": 5,
-    "SCHLESWIG_HOLSTEIN": 1,
-    "MECKLENBURG_VORPOMMERN": 1
+    "BRANDENBURG": 3,
+    "SAARLAND": 2,
+    "SCHLESWIG_HOLSTEIN": 1
    }
   },
   {
@@ -7237,19 +7238,19 @@
     "Nürnberg": 3
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 30,
-    "HAMBURG": 2,
+    "MECKLENBURG_VORPOMMERN": 2,
     "BADEN_WUERTTEMBERG": 22,
     "BAYERN": 27,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "NIEDERSACHSEN": 10,
     "HESSEN": 11,
-    "BRANDENBURG": 1,
+    "NORDRHEIN_WESTFALEN": 30,
     "RHEINLAND_PFALZ": 4,
-    "SACHSEN_ANHALT": 6,
-    "SCHLESWIG_HOLSTEIN": 3,
     "THUERINGEN": 1,
-    "SACHSEN": 4
+    "SCHLESWIG_HOLSTEIN": 3,
+    "NIEDERSACHSEN": 10,
+    "SACHSEN": 4,
+    "SACHSEN_ANHALT": 6,
+    "HAMBURG": 2,
+    "BRANDENBURG": 1
    }
   },
   {
@@ -7278,19 +7279,19 @@
    },
    "regions": {
     "THUERINGEN": 14,
+    "RHEINLAND_PFALZ": 4,
     "MECKLENBURG_VORPOMMERN": 7,
     "BADEN_WUERTTEMBERG": 15,
+    "NORDRHEIN_WESTFALEN": 16,
     "NIEDERSACHSEN": 10,
     "BAYERN": 23,
-    "NORDRHEIN_WESTFALEN": 16,
-    "RHEINLAND_PFALZ": 4,
     "SCHLESWIG_HOLSTEIN": 2,
-    "SACHSEN": 3,
-    "BERLIN": 1,
-    "BREMEN": 1,
     "SACHSEN_ANHALT": 2,
     "HESSEN": 3,
-    "HAMBURG": 1
+    "HAMBURG": 1,
+    "SACHSEN": 3,
+    "BERLIN": 1,
+    "BREMEN": 1
    }
   },
   {
@@ -7319,20 +7320,20 @@
    },
    "regions": {
     "RHEINLAND_PFALZ": 5,
-    "BERLIN": 3,
-    "SACHSEN_ANHALT": 9,
-    "BAYERN": 22,
-    "HESSEN": 7,
-    "BADEN_WUERTTEMBERG": 8,
     "NORDRHEIN_WESTFALEN": 16,
     "NIEDERSACHSEN": 7,
-    "SAARLAND": 3,
-    "SACHSEN": 5,
-    "MECKLENBURG_VORPOMMERN": 3,
-    "HAMBURG": 1,
-    "THUERINGEN": 3,
+    "BAYERN": 22,
+    "SACHSEN_ANHALT": 9,
+    "HESSEN": 7,
+    "BADEN_WUERTTEMBERG": 8,
     "BRANDENBURG": 2,
-    "SCHLESWIG_HOLSTEIN": 1
+    "BERLIN": 3,
+    "SACHSEN": 5,
+    "THUERINGEN": 3,
+    "MECKLENBURG_VORPOMMERN": 3,
+    "SAARLAND": 3,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "HAMBURG": 1
    }
   },
   {
@@ -7347,33 +7348,33 @@
     "Berlin": 1,
     "Hamburg": 1,
     "München": 1,
-    "Köln": 0,
+    "Köln": 1,
     "Frankfurt am Main": 4,
     "Stuttgart": 6,
     "Düsseldorf": 3,
     "Leipzig": 0,
     "Dortmund": 4,
     "Essen": 4,
-    "Bremen": 3,
+    "Bremen": 2,
     "Dresden": 1,
     "Hannover": 3,
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 19,
-    "NORDRHEIN_WESTFALEN": 24,
     "HESSEN": 10,
+    "NORDRHEIN_WESTFALEN": 24,
+    "BADEN_WUERTTEMBERG": 19,
     "BAYERN": 7,
     "NIEDERSACHSEN": 17,
-    "BERLIN": 1,
-    "RHEINLAND_PFALZ": 1,
-    "BREMEN": 1,
-    "SACHSEN_ANHALT": 2,
-    "BRANDENBURG": 1,
-    "SAARLAND": 1,
     "SACHSEN": 1,
+    "SACHSEN_ANHALT": 2,
     "HAMBURG": 1,
-    "SCHLESWIG_HOLSTEIN": 1
+    "SAARLAND": 1,
+    "RHEINLAND_PFALZ": 1,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "BERLIN": 1,
+    "BREMEN": 1,
+    "BRANDENBURG": 1
    }
   },
   {
@@ -7401,16 +7402,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN": 12,
-    "BAYERN": 18,
-    "BADEN_WUERTTEMBERG": 7,
-    "NORDRHEIN_WESTFALEN": 12,
     "NIEDERSACHSEN": 13,
+    "BERLIN": 1,
+    "SACHSEN": 12,
+    "RHEINLAND_PFALZ": 3,
+    "BAYERN": 18,
+    "NORDRHEIN_WESTFALEN": 12,
+    "BRANDENBURG": 5,
     "SACHSEN_ANHALT": 4,
     "HESSEN": 3,
-    "RHEINLAND_PFALZ": 3,
-    "BRANDENBURG": 5,
-    "BERLIN": 1
+    "BADEN_WUERTTEMBERG": 7
    }
   },
   {
@@ -7438,17 +7439,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 14,
-    "SACHSEN": 8,
     "NIEDERSACHSEN": 12,
-    "SACHSEN_ANHALT": 2,
+    "SACHSEN": 8,
     "THUERINGEN": 7,
-    "NORDRHEIN_WESTFALEN": 10,
+    "BAYERN": 14,
     "BADEN_WUERTTEMBERG": 8,
+    "NORDRHEIN_WESTFALEN": 10,
     "HESSEN": 5,
+    "BRANDENBURG": 2,
+    "SACHSEN_ANHALT": 2,
     "RHEINLAND_PFALZ": 6,
-    "SCHLESWIG_HOLSTEIN": 1,
-    "BRANDENBURG": 2
+    "SCHLESWIG_HOLSTEIN": 1
    }
   },
   {
@@ -7476,15 +7477,15 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 15,
     "SACHSEN": 19,
-    "HESSEN": 1,
-    "BADEN_WUERTTEMBERG": 4,
     "NORDRHEIN_WESTFALEN": 27,
-    "RHEINLAND_PFALZ": 2,
-    "SCHLESWIG_HOLSTEIN": 1,
+    "BAYERN": 15,
+    "BADEN_WUERTTEMBERG": 4,
     "THUERINGEN": 4,
-    "NIEDERSACHSEN": 2
+    "RHEINLAND_PFALZ": 2,
+    "NIEDERSACHSEN": 2,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "HESSEN": 1
    }
   },
   {
@@ -7513,13 +7514,13 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 12,
-    "SACHSEN": 15,
     "BAYERN": 20,
-    "THUERINGEN": 2,
     "NORDRHEIN_WESTFALEN": 15,
+    "SACHSEN": 15,
     "NIEDERSACHSEN": 3,
-    "HESSEN": 2,
-    "RHEINLAND_PFALZ": 1
+    "THUERINGEN": 2,
+    "RHEINLAND_PFALZ": 1,
+    "HESSEN": 2
    }
   },
   {
@@ -7548,17 +7549,17 @@
    },
    "regions": {
     "NIEDERSACHSEN": 8,
-    "BERLIN": 6,
-    "HESSEN": 7,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "NORDRHEIN_WESTFALEN": 8,
-    "SACHSEN_ANHALT": 10,
-    "BADEN_WUERTTEMBERG": 9,
-    "SAARLAND": 2,
     "BAYERN": 8,
-    "RHEINLAND_PFALZ": 1,
-    "MECKLENBURG_VORPOMMERN": 1,
+    "SACHSEN_ANHALT": 10,
     "THUERINGEN": 1,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "BADEN_WUERTTEMBERG": 9,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "RHEINLAND_PFALZ": 1,
+    "BERLIN": 6,
+    "NORDRHEIN_WESTFALEN": 8,
+    "HESSEN": 7,
+    "SAARLAND": 2,
     "SACHSEN": 1
    }
   },
@@ -7587,13 +7588,13 @@
     "Nürnberg": 0
    },
    "regions": {
-    "THUERINGEN": 9,
-    "NIEDERSACHSEN": 3,
-    "SACHSEN": 15,
-    "NORDRHEIN_WESTFALEN": 12,
-    "BAYERN": 14,
-    "HESSEN": 1,
     "BADEN_WUERTTEMBERG": 11,
+    "THUERINGEN": 9,
+    "SACHSEN": 15,
+    "BAYERN": 14,
+    "NORDRHEIN_WESTFALEN": 12,
+    "NIEDERSACHSEN": 3,
+    "HESSEN": 1,
     "RHEINLAND_PFALZ": 1
    }
   },
@@ -7622,19 +7623,19 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BERLIN": 1,
-    "BAYERN": 15,
-    "NIEDERSACHSEN": 3,
     "SACHSEN_ANHALT": 2,
-    "NORDRHEIN_WESTFALEN": 17,
-    "MECKLENBURG_VORPOMMERN": 2,
+    "NIEDERSACHSEN": 3,
+    "BAYERN": 15,
     "BADEN_WUERTTEMBERG": 12,
-    "HESSEN": 1,
-    "THUERINGEN": 4,
+    "MECKLENBURG_VORPOMMERN": 2,
     "SACHSEN": 5,
+    "NORDRHEIN_WESTFALEN": 17,
     "BRANDENBURG": 4,
+    "RHEINLAND_PFALZ": 1,
     "BREMEN": 1,
-    "RHEINLAND_PFALZ": 1
+    "THUERINGEN": 4,
+    "HESSEN": 1,
+    "BERLIN": 1
    }
   },
   {
@@ -7662,13 +7663,13 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 44,
     "BADEN_WUERTTEMBERG": 5,
+    "NORDRHEIN_WESTFALEN": 44,
     "SACHSEN": 6,
-    "HESSEN": 3,
-    "NIEDERSACHSEN": 1,
     "SAARLAND": 1,
-    "BRANDENBURG": 1
+    "HESSEN": 3,
+    "BRANDENBURG": 1,
+    "NIEDERSACHSEN": 1
    }
   },
   {
@@ -7696,17 +7697,17 @@
     "Nürnberg": 1
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 18,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "NIEDERSACHSEN": 7,
-    "SACHSEN": 12,
-    "BAYERN": 3,
+    "SAARLAND": 1,
     "BADEN_WUERTTEMBERG": 6,
-    "HAMBURG": 1,
+    "NORDRHEIN_WESTFALEN": 18,
+    "NIEDERSACHSEN": 7,
+    "BAYERN": 3,
+    "SACHSEN": 12,
+    "BRANDENBURG": 2,
     "BREMEN": 2,
     "THUERINGEN": 3,
-    "SAARLAND": 1,
-    "BRANDENBURG": 2,
+    "SCHLESWIG_HOLSTEIN": 2,
+    "HAMBURG": 1,
     "MECKLENBURG_VORPOMMERN": 1
    }
   },
@@ -7735,17 +7736,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN": 4,
-    "BADEN_WUERTTEMBERG": 10,
-    "BAYERN": 15,
-    "BERLIN": 1,
-    "BREMEN": 1,
     "NIEDERSACHSEN": 5,
+    "BADEN_WUERTTEMBERG": 10,
     "BRANDENBURG": 2,
     "NORDRHEIN_WESTFALEN": 14,
+    "BAYERN": 15,
     "THUERINGEN": 2,
+    "BERLIN": 1,
+    "SACHSEN": 4,
     "RHEINLAND_PFALZ": 1,
-    "HESSEN": 1
+    "HESSEN": 1,
+    "BREMEN": 1
    }
   },
   {
@@ -7773,14 +7774,14 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 3,
     "NORDRHEIN_WESTFALEN": 14,
-    "BRANDENBURG": 4,
-    "NIEDERSACHSEN": 12,
     "SACHSEN": 5,
+    "NIEDERSACHSEN": 12,
+    "BRANDENBURG": 4,
     "THUERINGEN": 2,
+    "MECKLENBURG_VORPOMMERN": 1,
     "BAYERN": 10,
-    "MECKLENBURG_VORPOMMERN": 1
+    "BADEN_WUERTTEMBERG": 3
    }
   },
   {
@@ -7808,16 +7809,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 12,
-    "NORDRHEIN_WESTFALEN": 9,
-    "BADEN_WUERTTEMBERG": 12,
-    "SACHSEN": 8,
-    "THUERINGEN": 1,
-    "NIEDERSACHSEN": 2,
     "SACHSEN_ANHALT": 1,
+    "BAYERN": 12,
+    "BADEN_WUERTTEMBERG": 12,
+    "NORDRHEIN_WESTFALEN": 9,
+    "NIEDERSACHSEN": 2,
     "SCHLESWIG_HOLSTEIN": 1,
+    "SACHSEN": 8,
     "BRANDENBURG": 1,
-    "RHEINLAND_PFALZ": 1
+    "RHEINLAND_PFALZ": 1,
+    "THUERINGEN": 1
    }
   },
   {
@@ -7845,12 +7846,12 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 22,
     "NORDRHEIN_WESTFALEN": 27,
-    "SACHSEN": 1,
-    "BAYERN": 2,
     "SACHSEN_ANHALT": 1,
-    "RHEINLAND_PFALZ": 1
+    "BADEN_WUERTTEMBERG": 22,
+    "BAYERN": 2,
+    "RHEINLAND_PFALZ": 1,
+    "SACHSEN": 1
    }
   },
   {
@@ -7878,18 +7879,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "SACHSEN_ANHALT": 5,
-    "NIEDERSACHSEN": 10,
-    "BAYERN": 9,
-    "THUERINGEN": 5,
-    "BREMEN": 1,
-    "BADEN_WUERTTEMBERG": 4,
-    "SACHSEN": 3,
-    "BRANDENBURG": 4,
-    "RHEINLAND_PFALZ": 1,
     "NORDRHEIN_WESTFALEN": 6,
-    "MECKLENBURG_VORPOMMERN": 2,
+    "BAYERN": 9,
+    "BADEN_WUERTTEMBERG": 4,
+    "RHEINLAND_PFALZ": 1,
     "SCHLESWIG_HOLSTEIN": 1,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "THUERINGEN": 5,
+    "NIEDERSACHSEN": 10,
+    "BREMEN": 1,
+    "SACHSEN_ANHALT": 5,
+    "BRANDENBURG": 4,
+    "SACHSEN": 3,
     "HESSEN": 1
    }
   },
@@ -7918,16 +7919,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 13,
-    "SACHSEN": 4,
     "NORDRHEIN_WESTFALEN": 6,
+    "SACHSEN": 4,
+    "BADEN_WUERTTEMBERG": 13,
+    "HAMBURG": 2,
+    "NIEDERSACHSEN": 1,
+    "SCHLESWIG_HOLSTEIN": 4,
+    "BAYERN": 6,
     "BERLIN": 1,
     "HESSEN": 2,
-    "BAYERN": 6,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "HAMBURG": 2,
-    "SACHSEN_ANHALT": 2,
-    "NIEDERSACHSEN": 1
+    "SACHSEN_ANHALT": 2
    }
   },
   {
@@ -7937,7 +7938,7 @@
    "g": "metal",
    "d": 3.5,
    "t": "dual",
-   "total": 60,
+   "total": 59,
    "cities": {
     "Berlin": 3,
     "Hamburg": 1,
@@ -7955,18 +7956,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 6,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "SACHSEN_ANHALT": 5,
-    "HESSEN": 7,
-    "BAYERN": 12,
-    "SAARLAND": 4,
-    "BERLIN": 3,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "NORDRHEIN_WESTFALEN": 8,
-    "NIEDERSACHSEN": 5,
     "SACHSEN": 3,
-    "BRANDENBURG": 1
+    "BADEN_WUERTTEMBERG": 6,
+    "NIEDERSACHSEN": 5,
+    "SACHSEN_ANHALT": 5,
+    "BRANDENBURG": 1,
+    "BAYERN": 11,
+    "NORDRHEIN_WESTFALEN": 8,
+    "MECKLENBURG_VORPOMMERN": 4,
+    "SCHLESWIG_HOLSTEIN": 2,
+    "HESSEN": 7,
+    "SAARLAND": 4,
+    "BERLIN": 3
    }
   },
   {
@@ -7997,8 +7998,8 @@
     "BADEN_WUERTTEMBERG": 9,
     "NORDRHEIN_WESTFALEN": 7,
     "BAYERN": 6,
-    "NIEDERSACHSEN": 3,
     "SACHSEN": 1,
+    "NIEDERSACHSEN": 3,
     "THUERINGEN": 1,
     "SCHLESWIG_HOLSTEIN": 1
    }
@@ -8029,18 +8030,18 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 16,
-    "NIEDERSACHSEN": 7,
-    "BRANDENBURG": 4,
-    "BAYERN": 43,
-    "HESSEN": 6,
+    "SCHLESWIG_HOLSTEIN": 4,
     "THUERINGEN": 4,
+    "BAYERN": 43,
+    "NIEDERSACHSEN": 7,
+    "HESSEN": 6,
+    "BREMEN": 1,
     "RHEINLAND_PFALZ": 4,
-    "HAMBURG": 2,
+    "BRANDENBURG": 4,
+    "MECKLENBURG_VORPOMMERN": 1,
     "BADEN_WUERTTEMBERG": 8,
     "SACHSEN_ANHALT": 2,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "BREMEN": 1
+    "HAMBURG": 2
    }
   },
   {
@@ -8068,17 +8069,17 @@
     "Nürnberg": 1
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 21,
-    "NORDRHEIN_WESTFALEN": 15,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "BAYERN": 21,
-    "HESSEN": 3,
-    "SACHSEN": 7,
     "SCHLESWIG_HOLSTEIN": 4,
     "SAARLAND": 3,
+    "BADEN_WUERTTEMBERG": 21,
+    "BAYERN": 21,
+    "NORDRHEIN_WESTFALEN": 15,
     "SACHSEN_ANHALT": 4,
+    "SACHSEN": 7,
     "NIEDERSACHSEN": 21,
-    "RHEINLAND_PFALZ": 3
+    "RHEINLAND_PFALZ": 3,
+    "HESSEN": 3,
+    "MECKLENBURG_VORPOMMERN": 1
    }
   },
   {
@@ -8108,19 +8109,19 @@
    "regions": {
     "SCHLESWIG_HOLSTEIN": 3,
     "BAYERN": 14,
-    "NIEDERSACHSEN": 16,
     "NORDRHEIN_WESTFALEN": 17,
-    "BERLIN": 3,
     "BADEN_WUERTTEMBERG": 14,
-    "SAARLAND": 3,
+    "BREMEN": 3,
     "RHEINLAND_PFALZ": 7,
     "SACHSEN": 8,
-    "BRANDENBURG": 1,
-    "BREMEN": 3,
-    "MECKLENBURG_VORPOMMERN": 2,
-    "SACHSEN_ANHALT": 2,
+    "SAARLAND": 3,
+    "NIEDERSACHSEN": 16,
+    "BERLIN": 3,
     "HESSEN": 2,
-    "HAMBURG": 1
+    "MECKLENBURG_VORPOMMERN": 2,
+    "HAMBURG": 1,
+    "BRANDENBURG": 1,
+    "SACHSEN_ANHALT": 2
    }
   },
   {
@@ -8133,7 +8134,7 @@
    "total": 88,
    "cities": {
     "Berlin": 1,
-    "Hamburg": 3,
+    "Hamburg": 2,
     "München": 3,
     "Köln": 0,
     "Frankfurt am Main": 0,
@@ -8148,21 +8149,21 @@
     "Nürnberg": 1
    },
    "regions": {
-    "RHEINLAND_PFALZ": 4,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "BADEN_WUERTTEMBERG": 15,
-    "THUERINGEN": 10,
-    "NIEDERSACHSEN": 3,
-    "HESSEN": 4,
-    "SACHSEN": 10,
-    "NORDRHEIN_WESTFALEN": 10,
-    "BAYERN": 16,
-    "BERLIN": 1,
-    "SACHSEN_ANHALT": 3,
-    "BREMEN": 2,
     "MECKLENBURG_VORPOMMERN": 1,
+    "THUERINGEN": 10,
+    "BAYERN": 16,
+    "NORDRHEIN_WESTFALEN": 10,
+    "SACHSEN": 10,
+    "BREMEN": 2,
+    "BRANDENBURG": 2,
+    "SACHSEN_ANHALT": 3,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "HESSEN": 4,
+    "BADEN_WUERTTEMBERG": 15,
+    "NIEDERSACHSEN": 3,
     "HAMBURG": 1,
-    "BRANDENBURG": 2
+    "RHEINLAND_PFALZ": 4,
+    "BERLIN": 1
    }
   },
   {
@@ -8191,19 +8192,19 @@
    },
    "regions": {
     "BAYERN": 14,
-    "NORDRHEIN_WESTFALEN": 17,
-    "RHEINLAND_PFALZ": 3,
-    "NIEDERSACHSEN": 5,
     "BADEN_WUERTTEMBERG": 14,
-    "HESSEN": 9,
-    "THUERINGEN": 1,
     "HAMBURG": 3,
-    "SCHLESWIG_HOLSTEIN": 3,
-    "SACHSEN": 2,
-    "SAARLAND": 1,
+    "NORDRHEIN_WESTFALEN": 17,
     "SACHSEN_ANHALT": 1,
+    "SCHLESWIG_HOLSTEIN": 3,
+    "RHEINLAND_PFALZ": 3,
+    "HESSEN": 9,
+    "SAARLAND": 1,
+    "SACHSEN": 2,
+    "NIEDERSACHSEN": 5,
+    "BERLIN": 1,
     "BRANDENBURG": 1,
-    "BERLIN": 1
+    "THUERINGEN": 1
    }
   },
   {
@@ -8231,19 +8232,19 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 11,
     "NIEDERSACHSEN": 15,
-    "SCHLESWIG_HOLSTEIN": 10,
-    "BAYERN": 8,
-    "SACHSEN_ANHALT": 4,
-    "BADEN_WUERTTEMBERG": 13,
-    "RHEINLAND_PFALZ": 1,
     "SACHSEN": 3,
-    "SAARLAND": 2,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "THUERINGEN": 2,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "NORDRHEIN_WESTFALEN": 11,
+    "BADEN_WUERTTEMBERG": 13,
     "BRANDENBURG": 1,
-    "HESSEN": 2
+    "SACHSEN_ANHALT": 4,
+    "BAYERN": 8,
+    "SAARLAND": 2,
+    "THUERINGEN": 2,
+    "HESSEN": 2,
+    "RHEINLAND_PFALZ": 1,
+    "MECKLENBURG_VORPOMMERN": 1
    }
   },
   {
@@ -8271,15 +8272,15 @@
     "Nürnberg": 3
    },
    "regions": {
-    "HESSEN": 6,
     "BAYERN": 23,
-    "THUERINGEN": 14,
     "MECKLENBURG_VORPOMMERN": 5,
-    "BERLIN": 4,
+    "THUERINGEN": 14,
     "NORDRHEIN_WESTFALEN": 4,
-    "SACHSEN": 2,
+    "BRANDENBURG": 1,
     "SACHSEN_ANHALT": 1,
-    "BRANDENBURG": 1
+    "HESSEN": 6,
+    "BERLIN": 4,
+    "SACHSEN": 2
    }
   },
   {
@@ -8307,18 +8308,18 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 14,
-    "THUERINGEN": 3,
-    "BAYERN": 9,
+    "SACHSEN_ANHALT": 4,
     "HESSEN": 10,
-    "BERLIN": 4,
-    "BREMEN": 3,
     "NORDRHEIN_WESTFALEN": 12,
+    "BREMEN": 3,
+    "BAYERN": 9,
+    "THUERINGEN": 3,
+    "BERLIN": 4,
+    "SACHSEN": 3,
+    "BADEN_WUERTTEMBERG": 14,
     "RHEINLAND_PFALZ": 5,
     "NIEDERSACHSEN": 1,
-    "SACHSEN": 3,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "SACHSEN_ANHALT": 4
+    "MECKLENBURG_VORPOMMERN": 1
    }
   },
   {
@@ -8346,19 +8347,19 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 11,
-    "SCHLESWIG_HOLSTEIN": 3,
-    "BADEN_WUERTTEMBERG": 3,
+    "HAMBURG": 2,
     "NIEDERSACHSEN": 6,
+    "BADEN_WUERTTEMBERG": 3,
+    "BAYERN": 11,
+    "HESSEN": 4,
+    "SCHLESWIG_HOLSTEIN": 3,
+    "SACHSEN_ANHALT": 2,
     "NORDRHEIN_WESTFALEN": 4,
     "BERLIN": 1,
+    "THUERINGEN": 2,
     "SACHSEN": 3,
     "BRANDENBURG": 1,
-    "THUERINGEN": 2,
-    "RHEINLAND_PFALZ": 1,
-    "HAMBURG": 2,
-    "HESSEN": 4,
-    "SACHSEN_ANHALT": 2
+    "RHEINLAND_PFALZ": 1
    }
   },
   {
@@ -8386,17 +8387,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 13,
-    "BREMEN": 1,
-    "HAMBURG": 1,
+    "BRANDENBURG": 3,
     "NIEDERSACHSEN": 3,
     "NORDRHEIN_WESTFALEN": 11,
-    "RHEINLAND_PFALZ": 1,
+    "SCHLESWIG_HOLSTEIN": 1,
     "HESSEN": 2,
-    "BERLIN": 1,
-    "BRANDENBURG": 3,
+    "BAYERN": 13,
     "BADEN_WUERTTEMBERG": 2,
-    "SCHLESWIG_HOLSTEIN": 1
+    "BREMEN": 1,
+    "HAMBURG": 1,
+    "RHEINLAND_PFALZ": 1,
+    "BERLIN": 1
    }
   },
   {
@@ -8420,20 +8421,20 @@
     "Essen": 2,
     "Bremen": 1,
     "Dresden": 0,
-    "Hannover": 0,
-    "Nürnberg": 2
+    "Hannover": 2,
+    "Nürnberg": 3
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 13,
-    "NIEDERSACHSEN": 11,
     "BADEN_WUERTTEMBERG": 9,
+    "HAMBURG": 2,
+    "NORDRHEIN_WESTFALEN": 13,
     "BAYERN": 13,
+    "SCHLESWIG_HOLSTEIN": 2,
+    "NIEDERSACHSEN": 11,
+    "RHEINLAND_PFALZ": 1,
     "BREMEN": 1,
     "HESSEN": 2,
-    "HAMBURG": 2,
-    "SCHLESWIG_HOLSTEIN": 2,
-    "SACHSEN_ANHALT": 1,
-    "RHEINLAND_PFALZ": 1
+    "SACHSEN_ANHALT": 1
    }
   },
   {
@@ -8461,11 +8462,11 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 12,
-    "BADEN_WUERTTEMBERG": 12,
     "NIEDERSACHSEN": 2,
+    "NORDRHEIN_WESTFALEN": 12,
     "HESSEN": 1,
-    "BRANDENBURG": 1
+    "BRANDENBURG": 1,
+    "BADEN_WUERTTEMBERG": 12
    }
   },
   {
@@ -8475,7 +8476,7 @@
    "g": "it",
    "d": 3,
    "t": "dual",
-   "total": 101,
+   "total": 100,
    "cities": {
     "Berlin": 1,
     "Hamburg": 2,
@@ -8493,20 +8494,20 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 27,
-    "HAMBURG": 3,
-    "SACHSEN_ANHALT": 5,
-    "BRANDENBURG": 4,
-    "BADEN_WUERTTEMBERG": 13,
     "HESSEN": 7,
-    "SAARLAND": 2,
-    "BAYERN": 20,
     "NIEDERSACHSEN": 9,
-    "SACHSEN": 3,
-    "SCHLESWIG_HOLSTEIN": 1,
+    "BRANDENBURG": 4,
+    "BAYERN": 19,
+    "BADEN_WUERTTEMBERG": 13,
+    "HAMBURG": 3,
+    "NORDRHEIN_WESTFALEN": 27,
     "RHEINLAND_PFALZ": 3,
-    "MECKLENBURG_VORPOMMERN": 1,
+    "SACHSEN_ANHALT": 5,
+    "SACHSEN": 3,
     "THUERINGEN": 1,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "SAARLAND": 2,
+    "SCHLESWIG_HOLSTEIN": 1,
     "BREMEN": 2
    }
   },
@@ -8535,16 +8536,16 @@
     "Nürnberg": 1
    },
    "regions": {
-    "HESSEN": 9,
     "BADEN_WUERTTEMBERG": 12,
     "NORDRHEIN_WESTFALEN": 11,
-    "BERLIN": 3,
-    "BAYERN": 15,
-    "RHEINLAND_PFALZ": 3,
-    "SACHSEN": 2,
     "NIEDERSACHSEN": 9,
-    "BREMEN": 1,
-    "SCHLESWIG_HOLSTEIN": 1
+    "RHEINLAND_PFALZ": 3,
+    "HESSEN": 9,
+    "BAYERN": 15,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "SACHSEN": 2,
+    "BERLIN": 3,
+    "BREMEN": 1
    }
   },
   {
@@ -8572,19 +8573,19 @@
     "Nürnberg": 1
    },
    "regions": {
+    "BRANDENBURG": 1,
     "NORDRHEIN_WESTFALEN": 12,
-    "BERLIN": 2,
-    "RHEINLAND_PFALZ": 3,
+    "NIEDERSACHSEN": 8,
+    "SAARLAND": 3,
+    "HESSEN": 7,
     "MECKLENBURG_VORPOMMERN": 1,
+    "SACHSEN": 1,
+    "RHEINLAND_PFALZ": 3,
     "BAYERN": 4,
     "BADEN_WUERTTEMBERG": 3,
-    "SAARLAND": 3,
-    "BRANDENBURG": 1,
-    "NIEDERSACHSEN": 8,
-    "HESSEN": 7,
+    "BERLIN": 2,
     "BREMEN": 1,
-    "SCHLESWIG_HOLSTEIN": 1,
-    "SACHSEN": 1
+    "SCHLESWIG_HOLSTEIN": 1
    }
   },
   {
@@ -8612,22 +8613,22 @@
     "Nürnberg": 5
    },
    "regions": {
-    "RHEINLAND_PFALZ": 2,
-    "NORDRHEIN_WESTFALEN": 22,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "SAARLAND": 2,
-    "HAMBURG": 4,
-    "BRANDENBURG": 3,
-    "BERLIN": 2,
-    "SACHSEN_ANHALT": 6,
-    "BADEN_WUERTTEMBERG": 24,
-    "NIEDERSACHSEN": 22,
-    "BAYERN": 23,
-    "THUERINGEN": 4,
     "SACHSEN": 5,
+    "NORDRHEIN_WESTFALEN": 22,
+    "BAYERN": 23,
+    "BADEN_WUERTTEMBERG": 24,
+    "SACHSEN_ANHALT": 6,
+    "SCHLESWIG_HOLSTEIN": 5,
+    "NIEDERSACHSEN": 22,
+    "BERLIN": 2,
+    "THUERINGEN": 4,
+    "SAARLAND": 2,
     "HESSEN": 8,
-    "BREMEN": 1,
-    "MECKLENBURG_VORPOMMERN": 2
+    "BRANDENBURG": 3,
+    "HAMBURG": 4,
+    "RHEINLAND_PFALZ": 2,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "BREMEN": 1
    }
   },
   {
@@ -8655,21 +8656,21 @@
     "Nürnberg": 0
    },
    "regions": {
+    "SAARLAND": 1,
+    "RHEINLAND_PFALZ": 3,
     "BADEN_WUERTTEMBERG": 22,
-    "BAYERN": 14,
+    "THUERINGEN": 3,
     "HESSEN": 14,
     "BRANDENBURG": 10,
     "SACHSEN_ANHALT": 7,
+    "BAYERN": 14,
     "NIEDERSACHSEN": 8,
-    "NORDRHEIN_WESTFALEN": 14,
-    "BERLIN": 4,
-    "SCHLESWIG_HOLSTEIN": 7,
     "MECKLENBURG_VORPOMMERN": 12,
     "SACHSEN": 6,
-    "SAARLAND": 1,
-    "BREMEN": 1,
-    "THUERINGEN": 3,
-    "RHEINLAND_PFALZ": 3
+    "NORDRHEIN_WESTFALEN": 14,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "BERLIN": 4,
+    "BREMEN": 1
    }
   },
   {
@@ -8681,13 +8682,13 @@
    "t": "school",
    "total": 114,
    "cities": {
-    "Berlin": 6,
+    "Berlin": 5,
     "Hamburg": 0,
     "München": 2,
     "Köln": 0,
     "Frankfurt am Main": 0,
     "Stuttgart": 0,
-    "Düsseldorf": 8,
+    "Düsseldorf": 10,
     "Leipzig": 1,
     "Dortmund": 4,
     "Essen": 9,
@@ -8698,19 +8699,19 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 29,
-    "BAYERN": 15,
-    "BRANDENBURG": 18,
     "NIEDERSACHSEN": 6,
-    "RHEINLAND_PFALZ": 9,
-    "BERLIN": 3,
-    "BADEN_WUERTTEMBERG": 5,
-    "HESSEN": 5,
-    "SCHLESWIG_HOLSTEIN": 4,
-    "THUERINGEN": 2,
-    "SACHSEN": 8,
     "MECKLENBURG_VORPOMMERN": 8,
+    "RHEINLAND_PFALZ": 9,
+    "BRANDENBURG": 18,
+    "BAYERN": 15,
+    "SCHLESWIG_HOLSTEIN": 4,
+    "HESSEN": 5,
+    "SACHSEN": 8,
+    "BADEN_WUERTTEMBERG": 5,
     "SAARLAND": 1,
-    "SACHSEN_ANHALT": 1
+    "SACHSEN_ANHALT": 1,
+    "BERLIN": 3,
+    "THUERINGEN": 2
    }
   },
   {
@@ -8738,20 +8739,20 @@
     "Nürnberg": 2
    },
    "regions": {
-    "SACHSEN": 10,
-    "NIEDERSACHSEN": 5,
-    "THUERINGEN": 6,
-    "BAYERN": 14,
-    "SACHSEN_ANHALT": 2,
-    "NORDRHEIN_WESTFALEN": 8,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "BRANDENBURG": 8,
-    "HAMBURG": 1,
+    "SCHLESWIG_HOLSTEIN": 2,
     "BADEN_WUERTTEMBERG": 8,
     "HESSEN": 5,
-    "SCHLESWIG_HOLSTEIN": 2,
+    "THUERINGEN": 6,
+    "BRANDENBURG": 8,
+    "MECKLENBURG_VORPOMMERN": 4,
+    "BERLIN": 1,
+    "NIEDERSACHSEN": 5,
+    "SACHSEN": 10,
+    "BAYERN": 14,
     "SAARLAND": 1,
-    "BERLIN": 1
+    "SACHSEN_ANHALT": 2,
+    "NORDRHEIN_WESTFALEN": 8,
+    "HAMBURG": 1
    }
   },
   {
@@ -8779,15 +8780,15 @@
     "Nürnberg": 0
    },
    "regions": {
+    "BAYERN": 6,
     "NORDRHEIN_WESTFALEN": 10,
     "RHEINLAND_PFALZ": 7,
+    "BADEN_WUERTTEMBERG": 1,
     "BRANDENBURG": 9,
-    "BAYERN": 6,
+    "MECKLENBURG_VORPOMMERN": 3,
     "SACHSEN": 4,
     "BERLIN": 1,
-    "SAARLAND": 1,
-    "BADEN_WUERTTEMBERG": 1,
-    "MECKLENBURG_VORPOMMERN": 3
+    "SAARLAND": 1
    }
   },
   {
@@ -8816,13 +8817,13 @@
    },
    "regions": {
     "BAYERN": 11,
-    "NIEDERSACHSEN": 2,
-    "SCHLESWIG_HOLSTEIN": 1,
-    "BADEN_WUERTTEMBERG": 10,
-    "HESSEN": 1,
-    "RHEINLAND_PFALZ": 4,
-    "NORDRHEIN_WESTFALEN": 1,
     "BREMEN": 1,
+    "BADEN_WUERTTEMBERG": 10,
+    "RHEINLAND_PFALZ": 4,
+    "HESSEN": 1,
+    "NIEDERSACHSEN": 2,
+    "NORDRHEIN_WESTFALEN": 1,
+    "SCHLESWIG_HOLSTEIN": 1,
     "BRANDENBURG": 2
    }
   },
@@ -8851,14 +8852,14 @@
     "Nürnberg": 1
    },
    "regions": {
-    "BAYERN": 9,
     "NIEDERSACHSEN": 16,
     "BADEN_WUERTTEMBERG": 9,
+    "SACHSEN_ANHALT": 1,
     "NORDRHEIN_WESTFALEN": 12,
-    "BERLIN": 1,
+    "BAYERN": 9,
     "HESSEN": 3,
-    "SACHSEN": 2,
-    "SACHSEN_ANHALT": 1
+    "BERLIN": 1,
+    "SACHSEN": 2
    }
   },
   {
@@ -8886,20 +8887,20 @@
     "Nürnberg": 2
    },
    "regions": {
-    "RHEINLAND_PFALZ": 5,
+    "BADEN_WUERTTEMBERG": 20,
     "NORDRHEIN_WESTFALEN": 28,
     "BAYERN": 35,
-    "SCHLESWIG_HOLSTEIN": 7,
     "NIEDERSACHSEN": 5,
-    "BADEN_WUERTTEMBERG": 20,
-    "HESSEN": 12,
+    "BREMEN": 1,
+    "RHEINLAND_PFALZ": 5,
     "SAARLAND": 1,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "SACHSEN": 5,
-    "BRANDENBURG": 2,
     "SACHSEN_ANHALT": 3,
-    "THUERINGEN": 1,
-    "BREMEN": 1
+    "HESSEN": 12,
+    "BRANDENBURG": 2,
+    "MECKLENBURG_VORPOMMERN": 1,
+    "SCHLESWIG_HOLSTEIN": 7,
+    "SACHSEN": 5,
+    "THUERINGEN": 1
    }
   },
   {
@@ -8927,21 +8928,21 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 37,
-    "NIEDERSACHSEN": 18,
     "BAYERN": 33,
-    "SACHSEN": 9,
-    "BADEN_WUERTTEMBERG": 23,
+    "NIEDERSACHSEN": 18,
+    "SAARLAND": 1,
+    "HESSEN": 14,
     "SACHSEN_ANHALT": 6,
     "SCHLESWIG_HOLSTEIN": 6,
-    "HESSEN": 14,
+    "SACHSEN": 9,
+    "BADEN_WUERTTEMBERG": 23,
+    "BRANDENBURG": 2,
     "BREMEN": 2,
-    "HAMBURG": 1,
-    "RHEINLAND_PFALZ": 3,
-    "BERLIN": 2,
-    "SAARLAND": 1,
+    "NORDRHEIN_WESTFALEN": 37,
     "THUERINGEN": 1,
-    "BRANDENBURG": 2
+    "BERLIN": 2,
+    "RHEINLAND_PFALZ": 3,
+    "HAMBURG": 1
    }
   },
   {
@@ -8969,15 +8970,15 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 13,
-    "NORDRHEIN_WESTFALEN": 7,
     "BAYERN": 19,
-    "HESSEN": 4,
-    "RHEINLAND_PFALZ": 3,
-    "NIEDERSACHSEN": 2,
-    "BREMEN": 1,
+    "BADEN_WUERTTEMBERG": 13,
+    "SACHSEN": 1,
     "SCHLESWIG_HOLSTEIN": 4,
-    "SACHSEN": 1
+    "NORDRHEIN_WESTFALEN": 7,
+    "RHEINLAND_PFALZ": 3,
+    "HESSEN": 4,
+    "BREMEN": 1,
+    "NIEDERSACHSEN": 2
    }
   },
   {
@@ -8987,7 +8988,7 @@
    "g": "food",
    "d": 3,
    "t": "dual",
-   "total": 111,
+   "total": 112,
    "cities": {
     "Berlin": 0,
     "Hamburg": 0,
@@ -9005,18 +9006,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 8,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "NIEDERSACHSEN": 24,
-    "BAYERN": 35,
-    "RHEINLAND_PFALZ": 1,
-    "SCHLESWIG_HOLSTEIN": 10,
     "SACHSEN_ANHALT": 4,
-    "HESSEN": 6,
-    "BRANDENBURG": 2,
-    "SACHSEN": 4,
+    "MECKLENBURG_VORPOMMERN": 4,
     "BADEN_WUERTTEMBERG": 10,
-    "THUERINGEN": 3
+    "NIEDERSACHSEN": 24,
+    "BAYERN": 36,
+    "SACHSEN": 4,
+    "HESSEN": 6,
+    "SCHLESWIG_HOLSTEIN": 10,
+    "RHEINLAND_PFALZ": 1,
+    "NORDRHEIN_WESTFALEN": 8,
+    "THUERINGEN": 3,
+    "BRANDENBURG": 2
    }
   },
   {
@@ -9044,21 +9045,21 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 16,
-    "NIEDERSACHSEN": 21,
-    "BAYERN": 14,
-    "NORDRHEIN_WESTFALEN": 11,
-    "RHEINLAND_PFALZ": 3,
-    "SCHLESWIG_HOLSTEIN": 8,
-    "SACHSEN": 2,
-    "SONSTIGES": 1,
-    "BRANDENBURG": 4,
-    "SACHSEN_ANHALT": 5,
-    "BREMEN": 1,
     "HAMBURG": 2,
-    "HESSEN": 1,
+    "SCHLESWIG_HOLSTEIN": 8,
+    "NIEDERSACHSEN": 20,
     "THUERINGEN": 1,
-    "SAARLAND": 1
+    "SACHSEN_ANHALT": 5,
+    "BRANDENBURG": 4,
+    "BADEN_WUERTTEMBERG": 16,
+    "SAARLAND": 1,
+    "BREMEN": 1,
+    "SONSTIGES": 1,
+    "BAYERN": 14,
+    "NORDRHEIN_WESTFALEN": 12,
+    "RHEINLAND_PFALZ": 3,
+    "SACHSEN": 2,
+    "HESSEN": 1
    }
   },
   {
@@ -9087,19 +9088,19 @@
    },
    "regions": {
     "THUERINGEN": 4,
+    "BAYERN": 6,
     "BERLIN": 2,
     "NORDRHEIN_WESTFALEN": 18,
-    "BAYERN": 6,
-    "NIEDERSACHSEN": 5,
-    "SACHSEN_ANHALT": 2,
     "HAMBURG": 2,
-    "RHEINLAND_PFALZ": 1,
     "BADEN_WUERTTEMBERG": 5,
+    "SACHSEN_ANHALT": 2,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "NIEDERSACHSEN": 5,
     "HESSEN": 1,
     "SACHSEN": 2,
+    "RHEINLAND_PFALZ": 1,
     "SAARLAND": 1,
-    "MECKLENBURG_VORPOMMERN": 1,
-    "SCHLESWIG_HOLSTEIN": 1
+    "MECKLENBURG_VORPOMMERN": 1
    }
   },
   {
@@ -9128,15 +9129,15 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 24,
-    "NORDRHEIN_WESTFALEN": 13,
-    "HESSEN": 7,
-    "SCHLESWIG_HOLSTEIN": 1,
     "NIEDERSACHSEN": 10,
-    "RHEINLAND_PFALZ": 2,
-    "BRANDENBURG": 6,
-    "BAYERN": 35,
-    "SACHSEN": 1,
     "MECKLENBURG_VORPOMMERN": 3,
+    "BAYERN": 35,
+    "SCHLESWIG_HOLSTEIN": 1,
+    "BRANDENBURG": 6,
+    "HESSEN": 7,
+    "RHEINLAND_PFALZ": 2,
+    "NORDRHEIN_WESTFALEN": 13,
+    "SACHSEN": 1,
     "SACHSEN_ANHALT": 2
    }
   },
@@ -9165,15 +9166,15 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 2,
-    "HESSEN": 3,
-    "NIEDERSACHSEN": 4,
-    "BAYERN": 6,
     "MECKLENBURG_VORPOMMERN": 4,
+    "BAYERN": 6,
+    "NIEDERSACHSEN": 4,
+    "RHEINLAND_PFALZ": 2,
     "SAARLAND": 1,
+    "HESSEN": 3,
+    "NORDRHEIN_WESTFALEN": 2,
     "BADEN_WUERTTEMBERG": 3,
     "SCHLESWIG_HOLSTEIN": 1,
-    "RHEINLAND_PFALZ": 2,
     "BRANDENBURG": 1,
     "THUERINGEN": 1
    }
@@ -9203,21 +9204,21 @@
     "Nürnberg": 2
    },
    "regions": {
-    "THUERINGEN": 10,
-    "BAYERN": 24,
-    "SACHSEN_ANHALT": 5,
-    "NORDRHEIN_WESTFALEN": 39,
-    "NIEDERSACHSEN": 14,
-    "MECKLENBURG_VORPOMMERN": 5,
     "BADEN_WUERTTEMBERG": 12,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "BAYERN": 24,
+    "THUERINGEN": 10,
+    "NORDRHEIN_WESTFALEN": 39,
+    "RHEINLAND_PFALZ": 3,
     "BERLIN": 1,
-    "BRANDENBURG": 3,
-    "BREMEN": 1,
-    "SACHSEN": 3,
-    "HAMBURG": 2,
+    "NIEDERSACHSEN": 14,
     "SCHLESWIG_HOLSTEIN": 9,
+    "BRANDENBURG": 3,
+    "SACHSEN": 3,
     "HESSEN": 3,
-    "RHEINLAND_PFALZ": 3
+    "HAMBURG": 2,
+    "SACHSEN_ANHALT": 5,
+    "BREMEN": 1
    }
   },
   {
@@ -9230,7 +9231,7 @@
    "total": 63,
    "cities": {
     "Berlin": 3,
-    "Hamburg": 2,
+    "Hamburg": 1,
     "München": 2,
     "Köln": 0,
     "Frankfurt am Main": 3,
@@ -9238,13 +9239,16 @@
     "Düsseldorf": 1,
     "Leipzig": 0,
     "Dortmund": 0,
-    "Essen": 1,
+    "Essen": 2,
     "Bremen": 1,
     "Dresden": 1,
-    "Hannover": 4,
+    "Hannover": 3,
     "Nürnberg": 2
    },
    "regions": {
+    "SACHSEN": 2,
+    "BERLIN": 3,
+    "BREMEN": 1,
     "MECKLENBURG_VORPOMMERN": 4,
     "HESSEN": 6,
     "BADEN_WUERTTEMBERG": 8,
@@ -9253,14 +9257,11 @@
     "BRANDENBURG": 2,
     "SACHSEN_ANHALT": 2,
     "BAYERN": 8,
-    "BERLIN": 3,
-    "SACHSEN": 2,
     "NIEDERSACHSEN": 6,
     "SAARLAND": 2,
     "SCHLESWIG_HOLSTEIN": 3,
     "THUERINGEN": 2,
-    "HAMBURG": 1,
-    "BREMEN": 1
+    "HAMBURG": 1
    }
   },
   {
@@ -9288,13 +9289,13 @@
     "Nürnberg": 0
    },
    "regions": {
+    "SACHSEN": 34,
+    "MECKLENBURG_VORPOMMERN": 12,
+    "THUERINGEN": 27,
     "SACHSEN_ANHALT": 21,
     "BRANDENBURG": 36,
-    "THUERINGEN": 27,
-    "MECKLENBURG_VORPOMMERN": 12,
-    "SACHSEN": 34,
-    "SONSTIGES": 1,
-    "SCHLESWIG_HOLSTEIN": 1
+    "SCHLESWIG_HOLSTEIN": 1,
+    "SONSTIGES": 1
    }
   },
   {
@@ -9322,16 +9323,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 25,
-    "NORDRHEIN_WESTFALEN": 33,
-    "BERLIN": 2,
     "BAYERN": 29,
-    "RHEINLAND_PFALZ": 5,
+    "NORDRHEIN_WESTFALEN": 33,
     "NIEDERSACHSEN": 7,
-    "SACHSEN": 4,
+    "BADEN_WUERTTEMBERG": 25,
+    "RHEINLAND_PFALZ": 5,
+    "BRANDENBURG": 3,
     "SCHLESWIG_HOLSTEIN": 5,
-    "HESSEN": 3,
-    "BRANDENBURG": 3
+    "BERLIN": 2,
+    "SACHSEN": 4,
+    "HESSEN": 3
    }
   },
   {
@@ -9359,16 +9360,16 @@
     "Nürnberg": 1
    },
    "regions": {
-    "BADEN_WUERTTEMBERG": 12,
     "SCHLESWIG_HOLSTEIN": 11,
-    "NORDRHEIN_WESTFALEN": 25,
-    "SAARLAND": 3,
     "NIEDERSACHSEN": 28,
+    "NORDRHEIN_WESTFALEN": 25,
+    "BADEN_WUERTTEMBERG": 12,
     "BAYERN": 13,
-    "BRANDENBURG": 1,
-    "HESSEN": 2,
     "SACHSEN": 6,
-    "HAMBURG": 1
+    "HAMBURG": 1,
+    "SAARLAND": 3,
+    "BRANDENBURG": 1,
+    "HESSEN": 2
    }
   },
   {
@@ -9396,16 +9397,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "THUERINGEN": 6,
-    "BRANDENBURG": 17,
-    "NORDRHEIN_WESTFALEN": 9,
+    "BADEN_WUERTTEMBERG": 2,
+    "SACHSEN_ANHALT": 6,
     "NIEDERSACHSEN": 8,
     "SCHLESWIG_HOLSTEIN": 6,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "SACHSEN_ANHALT": 6,
+    "NORDRHEIN_WESTFALEN": 9,
+    "BRANDENBURG": 17,
+    "THUERINGEN": 6,
     "RHEINLAND_PFALZ": 1,
-    "BADEN_WUERTTEMBERG": 2,
     "SACHSEN": 3,
+    "MECKLENBURG_VORPOMMERN": 6,
     "HESSEN": 2,
     "BAYERN": 1
    }
@@ -9435,17 +9436,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 7,
-    "NORDRHEIN_WESTFALEN": 7,
-    "BADEN_WUERTTEMBERG": 9,
-    "SAARLAND": 1,
     "SCHLESWIG_HOLSTEIN": 3,
-    "SACHSEN": 2,
-    "SACHSEN_ANHALT": 4,
-    "BERLIN": 1,
     "BRANDENBURG": 2,
-    "THUERINGEN": 5,
-    "MECKLENBURG_VORPOMMERN": 2
+    "SAARLAND": 1,
+    "BERLIN": 1,
+    "SACHSEN_ANHALT": 4,
+    "BADEN_WUERTTEMBERG": 9,
+    "SACHSEN": 2,
+    "NORDRHEIN_WESTFALEN": 7,
+    "BAYERN": 7,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "THUERINGEN": 5
    }
   },
   {
@@ -9474,17 +9475,17 @@
    },
    "regions": {
     "HESSEN": 4,
+    "BADEN_WUERTTEMBERG": 9,
+    "NORDRHEIN_WESTFALEN": 9,
+    "BAYERN": 3,
     "BERLIN": 3,
     "MECKLENBURG_VORPOMMERN": 5,
-    "NORDRHEIN_WESTFALEN": 9,
     "NIEDERSACHSEN": 7,
     "RHEINLAND_PFALZ": 4,
-    "BADEN_WUERTTEMBERG": 9,
     "SCHLESWIG_HOLSTEIN": 3,
-    "BAYERN": 3,
+    "BREMEN": 1,
     "SACHSEN": 1,
-    "BRANDENBURG": 2,
-    "BREMEN": 1
+    "BRANDENBURG": 2
    }
   },
   {
@@ -9512,18 +9513,18 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NIEDERSACHSEN": 8,
-    "BADEN_WUERTTEMBERG": 7,
     "NORDRHEIN_WESTFALEN": 6,
-    "MECKLENBURG_VORPOMMERN": 2,
     "BRANDENBURG": 5,
-    "BAYERN": 5,
+    "BADEN_WUERTTEMBERG": 7,
     "RHEINLAND_PFALZ": 6,
-    "HESSEN": 3,
-    "SCHLESWIG_HOLSTEIN": 3,
-    "THUERINGEN": 1,
+    "NIEDERSACHSEN": 8,
     "SAARLAND": 1,
-    "SACHSEN_ANHALT": 1
+    "SCHLESWIG_HOLSTEIN": 3,
+    "MECKLENBURG_VORPOMMERN": 2,
+    "SACHSEN_ANHALT": 1,
+    "BAYERN": 5,
+    "THUERINGEN": 1,
+    "HESSEN": 3
    }
   },
   {
@@ -9551,17 +9552,17 @@
     "Nürnberg": 3
    },
    "regions": {
-    "NIEDERSACHSEN": 2,
-    "BAYERN": 9,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "BRANDENBURG": 2,
-    "RHEINLAND_PFALZ": 1,
-    "HESSEN": 2,
-    "NORDRHEIN_WESTFALEN": 5,
-    "SACHSEN": 2,
     "THUERINGEN": 1,
+    "BAYERN": 9,
+    "NORDRHEIN_WESTFALEN": 5,
+    "NIEDERSACHSEN": 2,
+    "MECKLENBURG_VORPOMMERN": 4,
     "SCHLESWIG_HOLSTEIN": 2,
-    "BADEN_WUERTTEMBERG": 1
+    "SACHSEN": 2,
+    "BADEN_WUERTTEMBERG": 1,
+    "BRANDENBURG": 2,
+    "HESSEN": 2,
+    "RHEINLAND_PFALZ": 1
    }
   },
   {
@@ -9571,7 +9572,7 @@
    "g": "service",
    "d": 3,
    "t": "dual",
-   "total": 26,
+   "total": 25,
    "cities": {
     "Berlin": 2,
     "Hamburg": 0,
@@ -9590,14 +9591,14 @@
    },
    "regions": {
     "NIEDERSACHSEN": 2,
-    "BAYERN": 8,
-    "SACHSEN": 2,
+    "HESSEN": 1,
+    "BAYERN": 7,
     "NORDRHEIN_WESTFALEN": 5,
     "BERLIN": 2,
     "BADEN_WUERTTEMBERG": 3,
-    "THUERINGEN": 2,
-    "HESSEN": 1,
-    "RHEINLAND_PFALZ": 1
+    "RHEINLAND_PFALZ": 1,
+    "SACHSEN": 2,
+    "THUERINGEN": 2
    }
   },
   {
@@ -9626,20 +9627,20 @@
    },
    "regions": {
     "BADEN_WUERTTEMBERG": 17,
-    "NIEDERSACHSEN": 18,
-    "HAMBURG": 7,
-    "RHEINLAND_PFALZ": 4,
-    "NORDRHEIN_WESTFALEN": 31,
     "BAYERN": 25,
-    "SACHSEN_ANHALT": 4,
-    "SCHLESWIG_HOLSTEIN": 5,
-    "SACHSEN": 9,
+    "NORDRHEIN_WESTFALEN": 31,
+    "HAMBURG": 8,
+    "NIEDERSACHSEN": 18,
     "THUERINGEN": 4,
-    "MECKLENBURG_VORPOMMERN": 4,
-    "BERLIN": 2,
-    "BREMEN": 1,
     "BRANDENBURG": 3,
-    "HESSEN": 6
+    "RHEINLAND_PFALZ": 4,
+    "HESSEN": 6,
+    "SCHLESWIG_HOLSTEIN": 3,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "SACHSEN": 9,
+    "SACHSEN_ANHALT": 4,
+    "BREMEN": 1,
+    "BERLIN": 2
    }
   },
   {
@@ -9667,19 +9668,19 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BERLIN": 11,
-    "NIEDERSACHSEN": 18,
-    "NORDRHEIN_WESTFALEN": 26,
+    "MECKLENBURG_VORPOMMERN": 6,
     "SCHLESWIG_HOLSTEIN": 6,
-    "HAMBURG": 5,
-    "BAYERN": 19,
     "HESSEN": 3,
+    "BERLIN": 10,
+    "HAMBURG": 5,
+    "BADEN_WUERTTEMBERG": 3,
+    "NORDRHEIN_WESTFALEN": 25,
+    "BAYERN": 19,
     "THUERINGEN": 7,
+    "NIEDERSACHSEN": 19,
     "SACHSEN": 7,
     "SACHSEN_ANHALT": 5,
-    "BRANDENBURG": 2,
-    "BADEN_WUERTTEMBERG": 3,
-    "MECKLENBURG_VORPOMMERN": 6,
+    "BRANDENBURG": 3,
     "BREMEN": 2
    }
   },
@@ -9708,19 +9709,19 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BERLIN": 6,
-    "BRANDENBURG": 9,
-    "NORDRHEIN_WESTFALEN": 15,
-    "SACHSEN_ANHALT": 3,
-    "SCHLESWIG_HOLSTEIN": 8,
-    "THUERINGEN": 6,
-    "MECKLENBURG_VORPOMMERN": 6,
-    "BREMEN": 4,
-    "NIEDERSACHSEN": 19,
-    "BADEN_WUERTTEMBERG": 2,
-    "SACHSEN": 1,
     "BAYERN": 9,
+    "BRANDENBURG": 10,
+    "SCHLESWIG_HOLSTEIN": 8,
+    "MECKLENBURG_VORPOMMERN": 6,
+    "NIEDERSACHSEN": 19,
+    "NORDRHEIN_WESTFALEN": 15,
+    "BREMEN": 4,
+    "THUERINGEN": 6,
+    "SACHSEN_ANHALT": 3,
+    "BADEN_WUERTTEMBERG": 2,
     "HAMBURG": 1,
+    "BERLIN": 5,
+    "SACHSEN": 1,
     "HESSEN": 1
    }
   },
@@ -9749,16 +9750,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "HESSEN": 6,
-    "NORDRHEIN_WESTFALEN": 8,
-    "MECKLENBURG_VORPOMMERN": 5,
-    "BAYERN": 18,
-    "NIEDERSACHSEN": 13,
-    "BRANDENBURG": 2,
-    "SACHSEN_ANHALT": 2,
-    "SCHLESWIG_HOLSTEIN": 9,
     "BADEN_WUERTTEMBERG": 3,
-    "SACHSEN": 2
+    "BAYERN": 18,
+    "SACHSEN": 2,
+    "HESSEN": 6,
+    "MECKLENBURG_VORPOMMERN": 5,
+    "BRANDENBURG": 2,
+    "NORDRHEIN_WESTFALEN": 8,
+    "NIEDERSACHSEN": 13,
+    "SCHLESWIG_HOLSTEIN": 9,
+    "SACHSEN_ANHALT": 2
    }
   },
   {
@@ -9786,19 +9787,19 @@
     "Nürnberg": 2
    },
    "regions": {
-    "SACHSEN_ANHALT": 7,
-    "BADEN_WUERTTEMBERG": 3,
-    "SACHSEN": 13,
+    "THUERINGEN": 6,
+    "BAYERN": 11,
     "NORDRHEIN_WESTFALEN": 6,
     "BERLIN": 1,
-    "BAYERN": 11,
-    "BRANDENBURG": 4,
-    "SAARLAND": 1,
-    "NIEDERSACHSEN": 1,
-    "THUERINGEN": 5,
-    "MECKLENBURG_VORPOMMERN": 3,
+    "SACHSEN": 12,
+    "SACHSEN_ANHALT": 7,
     "RHEINLAND_PFALZ": 1,
-    "HESSEN": 1
+    "HESSEN": 1,
+    "MECKLENBURG_VORPOMMERN": 3,
+    "BRANDENBURG": 4,
+    "BADEN_WUERTTEMBERG": 3,
+    "SAARLAND": 1,
+    "NIEDERSACHSEN": 1
    }
   },
   {
@@ -9826,16 +9827,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 17,
-    "SACHSEN": 2,
-    "NIEDERSACHSEN": 5,
-    "SACHSEN_ANHALT": 2,
     "BADEN_WUERTTEMBERG": 13,
-    "NORDRHEIN_WESTFALEN": 4,
     "RHEINLAND_PFALZ": 1,
     "BRANDENBURG": 1,
+    "NIEDERSACHSEN": 5,
+    "SAARLAND": 1,
+    "SACHSEN_ANHALT": 2,
     "HESSEN": 4,
-    "SAARLAND": 1
+    "NORDRHEIN_WESTFALEN": 4,
+    "BAYERN": 17,
+    "SACHSEN": 2
    }
   },
   {
@@ -9863,16 +9864,16 @@
     "Nürnberg": 0
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 4,
-    "BADEN_WUERTTEMBERG": 7,
-    "SACHSEN": 4,
-    "THUERINGEN": 4,
-    "BAYERN": 11,
     "HESSEN": 9,
+    "THUERINGEN": 4,
+    "NORDRHEIN_WESTFALEN": 4,
+    "SACHSEN": 4,
+    "BADEN_WUERTTEMBERG": 7,
+    "BAYERN": 11,
     "NIEDERSACHSEN": 3,
+    "BRANDENBURG": 2,
     "SACHSEN_ANHALT": 1,
-    "RHEINLAND_PFALZ": 2,
-    "BRANDENBURG": 2
+    "RHEINLAND_PFALZ": 2
    }
   },
   {
@@ -9902,15 +9903,15 @@
    "regions": {
     "BAYERN": 17,
     "NIEDERSACHSEN": 7,
-    "SACHSEN": 5,
+    "BRANDENBURG": 1,
     "THUERINGEN": 9,
+    "SACHSEN": 5,
+    "SACHSEN_ANHALT": 2,
     "NORDRHEIN_WESTFALEN": 3,
     "RHEINLAND_PFALZ": 1,
+    "BADEN_WUERTTEMBERG": 1,
     "SCHLESWIG_HOLSTEIN": 1,
-    "BRANDENBURG": 1,
-    "SACHSEN_ANHALT": 2,
-    "HESSEN": 1,
-    "BADEN_WUERTTEMBERG": 1
+    "HESSEN": 1
    }
   },
   {
@@ -9939,14 +9940,14 @@
    },
    "regions": {
     "NORDRHEIN_WESTFALEN": 17,
-    "BAYERN": 12,
     "BADEN_WUERTTEMBERG": 7,
-    "RHEINLAND_PFALZ": 2,
     "HESSEN": 4,
-    "SACHSEN_ANHALT": 1,
     "NIEDERSACHSEN": 1,
+    "RHEINLAND_PFALZ": 2,
+    "BAYERN": 12,
     "HAMBURG": 1,
-    "SCHLESWIG_HOLSTEIN": 1
+    "SCHLESWIG_HOLSTEIN": 1,
+    "SACHSEN_ANHALT": 1
    }
   },
   {
@@ -9974,17 +9975,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 5,
-    "SACHSEN": 6,
-    "HESSEN": 3,
-    "BRANDENBURG": 5,
-    "NORDRHEIN_WESTFALEN": 9,
     "BERLIN": 2,
-    "BREMEN": 2,
-    "BADEN_WUERTTEMBERG": 4,
-    "SACHSEN_ANHALT": 1,
+    "BRANDENBURG": 5,
+    "BAYERN": 5,
+    "NORDRHEIN_WESTFALEN": 9,
+    "HAMBURG": 1,
     "NIEDERSACHSEN": 7,
-    "HAMBURG": 1
+    "SACHSEN_ANHALT": 1,
+    "SACHSEN": 6,
+    "BADEN_WUERTTEMBERG": 4,
+    "HESSEN": 3,
+    "BREMEN": 2
    }
   },
   {
@@ -10012,16 +10013,16 @@
     "Nürnberg": 1
    },
    "regions": {
-    "SACHSEN": 6,
-    "HESSEN": 2,
-    "NORDRHEIN_WESTFALEN": 5,
     "BAYERN": 14,
-    "HAMBURG": 1,
-    "THUERINGEN": 2,
-    "NIEDERSACHSEN": 7,
+    "NORDRHEIN_WESTFALEN": 5,
     "SACHSEN_ANHALT": 2,
+    "BRANDENBURG": 3,
+    "NIEDERSACHSEN": 7,
+    "THUERINGEN": 2,
+    "HESSEN": 2,
+    "SACHSEN": 6,
     "BADEN_WUERTTEMBERG": 1,
-    "BRANDENBURG": 3
+    "HAMBURG": 1
    }
   },
   {
@@ -10049,16 +10050,16 @@
     "Nürnberg": 1
    },
    "regions": {
-    "THUERINGEN": 7,
-    "HESSEN": 9,
-    "BERLIN": 5,
-    "BAYERN": 5,
-    "RHEINLAND_PFALZ": 1,
     "BADEN_WUERTTEMBERG": 7,
-    "NORDRHEIN_WESTFALEN": 5,
     "NIEDERSACHSEN": 3,
+    "THUERINGEN": 7,
+    "BERLIN": 5,
     "SCHLESWIG_HOLSTEIN": 1,
+    "HESSEN": 9,
+    "BAYERN": 5,
     "SACHSEN": 1,
+    "RHEINLAND_PFALZ": 1,
+    "NORDRHEIN_WESTFALEN": 5,
     "HAMBURG": 1
    }
   },
@@ -10087,17 +10088,17 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BERLIN": 1,
     "SACHSEN": 9,
     "BRANDENBURG": 3,
-    "NIEDERSACHSEN": 4,
-    "BADEN_WUERTTEMBERG": 5,
     "BAYERN": 4,
     "NORDRHEIN_WESTFALEN": 5,
+    "BADEN_WUERTTEMBERG": 5,
+    "BERLIN": 1,
     "SACHSEN_ANHALT": 3,
     "THUERINGEN": 2,
+    "SCHLESWIG_HOLSTEIN": 2,
     "RHEINLAND_PFALZ": 2,
-    "SCHLESWIG_HOLSTEIN": 2
+    "NIEDERSACHSEN": 4
    }
   },
   {
@@ -10126,15 +10127,15 @@
    },
    "regions": {
     "BAYERN": 16,
-    "BADEN_WUERTTEMBERG": 7,
+    "MECKLENBURG_VORPOMMERN": 5,
     "NORDRHEIN_WESTFALEN": 3,
     "NIEDERSACHSEN": 2,
-    "SAARLAND": 2,
-    "MECKLENBURG_VORPOMMERN": 5,
+    "THUERINGEN": 1,
+    "BADEN_WUERTTEMBERG": 7,
     "SACHSEN": 3,
+    "SAARLAND": 2,
     "HESSEN": 3,
-    "RHEINLAND_PFALZ": 1,
-    "THUERINGEN": 1
+    "RHEINLAND_PFALZ": 1
    }
   },
   {
@@ -10162,13 +10163,13 @@
     "Nürnberg": 0
    },
    "regions": {
-    "BAYERN": 8,
     "NORDRHEIN_WESTFALEN": 15,
-    "HESSEN": 1,
-    "NIEDERSACHSEN": 2,
-    "THUERINGEN": 1,
+    "BAYERN": 8,
     "BADEN_WUERTTEMBERG": 5,
-    "SACHSEN": 2
+    "NIEDERSACHSEN": 2,
+    "SACHSEN": 2,
+    "HESSEN": 1,
+    "THUERINGEN": 1
    }
   },
   {
@@ -10196,15 +10197,15 @@
     "Nürnberg": 2
    },
    "regions": {
-    "BAYERN": 8,
     "NORDRHEIN_WESTFALEN": 10,
+    "BAYERN": 8,
     "BADEN_WUERTTEMBERG": 5,
+    "SACHSEN": 3,
+    "BRANDENBURG": 2,
     "NIEDERSACHSEN": 1,
     "SACHSEN_ANHALT": 1,
     "SCHLESWIG_HOLSTEIN": 1,
-    "SACHSEN": 3,
     "HESSEN": 1,
-    "BRANDENBURG": 2,
     "SAARLAND": 1,
     "THUERINGEN": 1
    }
@@ -10286,6 +10287,10 @@
   {
    "day": "2026-12-12",
    "total": 203437
+  },
+  {
+   "day": "2026-12-13",
+   "total": 203367
   }
  ]
 }
