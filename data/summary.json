@@ -1,32 +1,32 @@
 {
- "day": "2026-12-12",
- "updated": "2026-12-11T20:58:51.898Z",
+ "day": "2026-12-13",
+ "updated": "2026-12-13T08:54:28.620Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23536,
-  "spec:Gesundheits- und Krankenpfleger": 16022,
-  "spec:Altenpfleger": 17549,
-  "spec:Intensivpflege": 4573,
-  "spec:OP-Pflege": 930,
-  "spec:Kinderkrankenpfleger": 3891,
-  "spec:Pflegehelfer": 3406,
+  "spec:Pflegefachkraft": 23451,
+  "spec:Gesundheits- und Krankenpfleger": 15947,
+  "spec:Altenpfleger": 17477,
+  "spec:Intensivpflege": 4538,
+  "spec:OP-Pflege": 918,
+  "spec:Kinderkrankenpfleger": 3868,
+  "spec:Pflegehelfer": 3388,
   "spec:Hebamme": 137,
-  "all": 23536,
-  "city:Berlin": 1281,
+  "all": 23451,
+  "city:Berlin": 1265,
   "city:Hamburg": 800,
-  "city:München": 439,
+  "city:München": 438,
   "city:Köln": 664,
-  "city:Frankfurt am Main": 495,
-  "city:Stuttgart": 532,
-  "city:Düsseldorf": 912,
-  "city:Leipzig": 330,
-  "city:Dortmund": 782,
-  "city:Essen": 932,
-  "city:Bremen": 411,
-  "city:Dresden": 396,
+  "city:Frankfurt am Main": 492,
+  "city:Stuttgart": 530,
+  "city:Düsseldorf": 909,
+  "city:Leipzig": 320,
+  "city:Dortmund": 774,
+  "city:Essen": 923,
+  "city:Bremen": 410,
+  "city:Dresden": 395,
   "city:Hannover": 421,
-  "city:Nürnberg": 375,
-  "anerkennung": 1183
+  "city:Nürnberg": 374,
+  "anerkennung": 1191
  },
  "regions": [
   {
@@ -35,15 +35,15 @@
   },
   {
    "region": "BADEN_WUERTTEMBERG",
-   "n": 139
+   "n": 140
   },
   {
    "region": "BAYERN",
-   "n": 129
+   "n": 133
   },
   {
    "region": "NIEDERSACHSEN",
-   "n": 123
+   "n": 125
   },
   {
    "region": "HESSEN",
@@ -63,18 +63,18 @@
   },
   {
    "region": "RHEINLAND_PFALZ",
-   "n": 56
+   "n": 57
   },
   {
    "region": "SCHLESWIG_HOLSTEIN",
-   "n": 50
-  },
-  {
-   "region": "THUERINGEN",
-   "n": 36
+   "n": 49
   },
   {
    "region": "SACHSEN_ANHALT",
+   "n": 36
+  },
+  {
+   "region": "THUERINGEN",
    "n": 36
   },
   {
@@ -87,14 +87,14 @@
   },
   {
    "region": "HAMBURG",
-   "n": 20
+   "n": 21
   },
   {
    "region": "SAARLAND",
    "n": 4
   }
  ],
- "newToday": 5,
+ "newToday": 18,
  "history": [
   {
    "day": "2026-11-23",
@@ -235,6 +235,13 @@
    "anerkennung": 1183,
    "active": 1183,
    "new": 5
+  },
+  {
+   "day": "2026-12-13",
+   "all": 23451,
+   "anerkennung": 1191,
+   "active": 1191,
+   "new": 18
   }
  ]
 }
