@@ -1,12 +1,12 @@
 {
  "day": "2026-12-15",
- "updated": "2026-12-14T22:08:29.726Z",
+ "updated": "2026-12-14T22:46:10.494Z",
  "source": "Bundesagentur für Arbeit – Jobsuche (Ausbildung)",
- "total": 202803,
+ "total": 202804,
  "start": {
   "10_01_01-now": 19730,
   "26_12_01-27_01_01": 9533,
-  "27_01_01-27_02_01": 351,
+  "27_01_01-27_02_01": 352,
   "27_02_01-27_03_01": 1061,
   "27_03_01-27_04_01": 410,
   "27_04_01-27_05_01": 1180,
@@ -29,17 +29,17 @@
   "28_11_01-28_12_01": 2
  },
  "school": {
-  "0": 48078,
-  "1": 48357,
-  "2": 117207,
-  "3": 185982,
-  "4": 197513,
-  "5": 199789,
-  "6": 202803,
-  "11": 48422,
-  "12": 133249
+  "0": 48079,
+  "1": 48358,
+  "2": 117208,
+  "3": 185983,
+  "4": 197514,
+  "5": 199790,
+  "6": 202804,
+  "11": 48423,
+  "12": 133250
  },
- "paid": 26496,
+ "paid": 26497,
  "external": 31320,
  "profs": [
   {
@@ -851,7 +851,7 @@
    "g": "sales",
    "d": 3,
    "t": "dual",
-   "total": 2138,
+   "total": 2137,
    "cities": {
     "Berlin": 49,
     "Hamburg": 57,
@@ -892,7 +892,7 @@
    "g": "health",
    "d": 3,
    "t": "dual",
-   "total": 2152,
+   "total": 2153,
    "cities": {
     "Berlin": 47,
     "Hamburg": 38,
@@ -910,14 +910,14 @@
     "Nürnberg": 45
    },
    "regions": {
-    "NORDRHEIN_WESTFALEN": 55,
+    "NORDRHEIN_WESTFALEN": 56,
     "SAARLAND": 3,
     "SCHLESWIG_HOLSTEIN": 7,
     "NIEDERSACHSEN": 25,
     "BADEN_WUERTTEMBERG": 30,
     "HAMBURG": 5,
     "SACHSEN_ANHALT": 1,
-    "BAYERN": 38,
+    "BAYERN": 37,
     "THUERINGEN": 2,
     "RHEINLAND_PFALZ": 9,
     "HESSEN": 7,
@@ -1190,7 +1190,7 @@
    "g": "trans",
    "d": 3,
    "t": "dual",
-   "total": 1510,
+   "total": 1511,
    "cities": {
     "Berlin": 28,
     "Hamburg": 113,
@@ -10291,7 +10291,7 @@
   },
   {
    "day": "2026-12-15",
-   "total": 202803
+   "total": 202804
   }
  ]
 }
