@@ -1,32 +1,32 @@
 {
- "day": "2026-12-19",
- "updated": "2026-12-18T23:55:21.630Z",
+ "day": "2026-12-20",
+ "updated": "2026-12-19T23:33:39.113Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23397,
-  "spec:Gesundheits- und Krankenpfleger": 15943,
-  "spec:Altenpfleger": 17282,
-  "spec:Intensivpflege": 4798,
+  "spec:Pflegefachkraft": 23324,
+  "spec:Gesundheits- und Krankenpfleger": 15891,
+  "spec:Altenpfleger": 17258,
+  "spec:Intensivpflege": 4791,
   "spec:OP-Pflege": 915,
-  "spec:Kinderkrankenpfleger": 3791,
-  "spec:Pflegehelfer": 3368,
-  "spec:Hebamme": 137,
-  "all": 23397,
-  "city:Berlin": 1233,
-  "city:Hamburg": 791,
-  "city:München": 450,
-  "city:Köln": 660,
-  "city:Frankfurt am Main": 483,
-  "city:Stuttgart": 534,
-  "city:Düsseldorf": 872,
-  "city:Leipzig": 345,
-  "city:Dortmund": 782,
-  "city:Essen": 934,
-  "city:Bremen": 414,
-  "city:Dresden": 399,
-  "city:Hannover": 423,
-  "city:Nürnberg": 378,
-  "anerkennung": 1192
+  "spec:Kinderkrankenpfleger": 3783,
+  "spec:Pflegehelfer": 3274,
+  "spec:Hebamme": 136,
+  "all": 23324,
+  "city:Berlin": 1228,
+  "city:Hamburg": 792,
+  "city:München": 451,
+  "city:Köln": 658,
+  "city:Frankfurt am Main": 481,
+  "city:Stuttgart": 533,
+  "city:Düsseldorf": 868,
+  "city:Leipzig": 343,
+  "city:Dortmund": 784,
+  "city:Essen": 932,
+  "city:Bremen": 413,
+  "city:Dresden": 397,
+  "city:Hannover": 422,
+  "city:Nürnberg": 376,
+  "anerkennung": 1191
  },
  "regions": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "region": "BERLIN",
-   "n": 58
+   "n": 57
   },
   {
    "region": "RHEINLAND_PFALZ",
@@ -94,7 +94,7 @@
    "n": 4
   }
  ],
- "newToday": 23,
+ "newToday": 0,
  "history": [
   {
    "day": "2026-11-23",
@@ -284,6 +284,13 @@
    "anerkennung": 1192,
    "active": 1192,
    "new": 23
+  },
+  {
+   "day": "2026-12-20",
+   "all": 23324,
+   "anerkennung": 1191,
+   "active": 1191,
+   "new": 0
   }
  ]
 }
