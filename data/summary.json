@@ -1,41 +1,41 @@
 {
- "day": "2026-12-20",
- "updated": "2026-12-19T23:33:39.113Z",
+ "day": "2026-12-21",
+ "updated": "2026-12-20T23:52:23.289Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23324,
-  "spec:Gesundheits- und Krankenpfleger": 15891,
-  "spec:Altenpfleger": 17258,
-  "spec:Intensivpflege": 4791,
-  "spec:OP-Pflege": 915,
-  "spec:Kinderkrankenpfleger": 3783,
-  "spec:Pflegehelfer": 3274,
-  "spec:Hebamme": 136,
-  "all": 23324,
-  "city:Berlin": 1228,
-  "city:Hamburg": 792,
-  "city:München": 451,
-  "city:Köln": 658,
-  "city:Frankfurt am Main": 481,
-  "city:Stuttgart": 533,
-  "city:Düsseldorf": 868,
-  "city:Leipzig": 343,
-  "city:Dortmund": 784,
-  "city:Essen": 932,
-  "city:Bremen": 413,
-  "city:Dresden": 397,
-  "city:Hannover": 422,
-  "city:Nürnberg": 376,
-  "anerkennung": 1191
+  "spec:Pflegefachkraft": 23186,
+  "spec:Gesundheits- und Krankenpfleger": 15826,
+  "spec:Altenpfleger": 17130,
+  "spec:Intensivpflege": 4774,
+  "spec:OP-Pflege": 913,
+  "spec:Kinderkrankenpfleger": 3773,
+  "spec:Pflegehelfer": 3252,
+  "spec:Hebamme": 135,
+  "all": 23186,
+  "city:Berlin": 1199,
+  "city:Hamburg": 783,
+  "city:München": 446,
+  "city:Köln": 653,
+  "city:Frankfurt am Main": 469,
+  "city:Stuttgart": 529,
+  "city:Düsseldorf": 862,
+  "city:Leipzig": 331,
+  "city:Dortmund": 773,
+  "city:Essen": 928,
+  "city:Bremen": 405,
+  "city:Dresden": 389,
+  "city:Hannover": 411,
+  "city:Nürnberg": 373,
+  "anerkennung": 1183
  },
  "regions": [
   {
    "region": "NORDRHEIN_WESTFALEN",
-   "n": 234
+   "n": 233
   },
   {
    "region": "BADEN_WUERTTEMBERG",
-   "n": 142
+   "n": 141
   },
   {
    "region": "NIEDERSACHSEN",
@@ -43,7 +43,7 @@
   },
   {
    "region": "BAYERN",
-   "n": 130
+   "n": 128
   },
   {
    "region": "HESSEN",
@@ -51,19 +51,19 @@
   },
   {
    "region": "SACHSEN",
-   "n": 82
-  },
-  {
-   "region": "BERLIN",
-   "n": 57
-  },
-  {
-   "region": "RHEINLAND_PFALZ",
-   "n": 56
+   "n": 81
   },
   {
    "region": "BRANDENBURG",
    "n": 56
+  },
+  {
+   "region": "RHEINLAND_PFALZ",
+   "n": 55
+  },
+  {
+   "region": "BERLIN",
+   "n": 55
   },
   {
    "region": "SCHLESWIG_HOLSTEIN",
@@ -82,12 +82,12 @@
    "n": 28
   },
   {
-   "region": "BREMEN",
+   "region": "HAMBURG",
    "n": 21
   },
   {
-   "region": "HAMBURG",
-   "n": 21
+   "region": "BREMEN",
+   "n": 20
   },
   {
    "region": "SAARLAND",
@@ -290,6 +290,13 @@
    "all": 23324,
    "anerkennung": 1191,
    "active": 1191,
+   "new": 0
+  },
+  {
+   "day": "2026-12-21",
+   "all": 23186,
+   "anerkennung": 1183,
+   "active": 1182,
    "new": 0
   }
  ]
