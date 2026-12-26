@@ -1,37 +1,37 @@
 {
- "day": "2026-12-25",
- "updated": "2026-12-25T00:47:43.838Z",
+ "day": "2026-12-26",
+ "updated": "2026-12-26T00:35:54.917Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23295,
-  "spec:Gesundheits- und Krankenpfleger": 15840,
-  "spec:Altenpfleger": 17072,
-  "spec:Intensivpflege": 5010,
-  "spec:OP-Pflege": 899,
-  "spec:Kinderkrankenpfleger": 3779,
-  "spec:Pflegehelfer": 3267,
+  "spec:Pflegefachkraft": 23236,
+  "spec:Gesundheits- und Krankenpfleger": 15796,
+  "spec:Altenpfleger": 17034,
+  "spec:Intensivpflege": 4974,
+  "spec:OP-Pflege": 895,
+  "spec:Kinderkrankenpfleger": 3769,
+  "spec:Pflegehelfer": 3259,
   "spec:Hebamme": 129,
-  "all": 23295,
-  "city:Berlin": 1195,
-  "city:Hamburg": 801,
-  "city:München": 460,
-  "city:Köln": 652,
-  "city:Frankfurt am Main": 492,
-  "city:Stuttgart": 524,
-  "city:Düsseldorf": 865,
-  "city:Leipzig": 340,
-  "city:Dortmund": 794,
-  "city:Essen": 929,
-  "city:Bremen": 412,
-  "city:Dresden": 402,
-  "city:Hannover": 414,
-  "city:Nürnberg": 370,
-  "anerkennung": 1181
+  "all": 23236,
+  "city:Berlin": 1198,
+  "city:Hamburg": 805,
+  "city:München": 458,
+  "city:Köln": 653,
+  "city:Frankfurt am Main": 491,
+  "city:Stuttgart": 517,
+  "city:Düsseldorf": 861,
+  "city:Leipzig": 339,
+  "city:Dortmund": 777,
+  "city:Essen": 926,
+  "city:Bremen": 418,
+  "city:Dresden": 401,
+  "city:Hannover": 413,
+  "city:Nürnberg": 369,
+  "anerkennung": 1182
  },
  "regions": [
   {
    "region": "NORDRHEIN_WESTFALEN",
-   "n": 225
+   "n": 226
   },
   {
    "region": "BADEN_WUERTTEMBERG",
@@ -75,7 +75,7 @@
   },
   {
    "region": "SACHSEN_ANHALT",
-   "n": 35
+   "n": 36
   },
   {
    "region": "MECKLENBURG_VORPOMMERN",
@@ -94,7 +94,7 @@
    "n": 4
   }
  ],
- "newToday": 0,
+ "newToday": 6,
  "history": [
   {
    "day": "2026-11-23",
@@ -326,6 +326,13 @@
    "anerkennung": 1181,
    "active": 1180,
    "new": 0
+  },
+  {
+   "day": "2026-12-26",
+   "all": 23236,
+   "anerkennung": 1182,
+   "active": 1182,
+   "new": 6
   }
  ]
 }
