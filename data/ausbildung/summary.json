@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "updated": "2026-12-29T03:49:16.099Z",
+ "updated": "2026-12-29T04:29:20.125Z",
  "source": "Bundesagentur für Arbeit – Jobsuche (Ausbildung)",
  "total": 198984,
  "start": {
@@ -856,7 +856,7 @@
    "g": "sales",
    "d": 3,
    "t": "dual",
-   "total": 2153,
+   "total": 2152,
    "cities": {
     "Berlin": 51,
     "Hamburg": 59,
