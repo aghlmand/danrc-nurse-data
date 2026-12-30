@@ -1,53 +1,53 @@
 {
- "day": "2026-12-29",
- "updated": "2026-12-29T03:14:36.850Z",
+ "day": "2026-12-30",
+ "updated": "2026-12-30T01:38:42.151Z",
  "source": "Bundesagentur für Arbeit – Jobsuche",
  "counts": {
-  "spec:Pflegefachkraft": 23205,
-  "spec:Gesundheits- und Krankenpfleger": 15779,
-  "spec:Altenpfleger": 17015,
-  "spec:Intensivpflege": 4946,
-  "spec:OP-Pflege": 887,
-  "spec:Kinderkrankenpfleger": 3744,
-  "spec:Pflegehelfer": 3278,
+  "spec:Pflegefachkraft": 23197,
+  "spec:Gesundheits- und Krankenpfleger": 15780,
+  "spec:Altenpfleger": 17013,
+  "spec:Intensivpflege": 4962,
+  "spec:OP-Pflege": 886,
+  "spec:Kinderkrankenpfleger": 3750,
+  "spec:Pflegehelfer": 3283,
   "spec:Hebamme": 129,
-  "all": 23205,
-  "city:Berlin": 1209,
-  "city:Hamburg": 792,
-  "city:München": 452,
-  "city:Köln": 649,
-  "city:Frankfurt am Main": 490,
-  "city:Stuttgart": 513,
-  "city:Düsseldorf": 855,
-  "city:Leipzig": 339,
-  "city:Dortmund": 789,
-  "city:Essen": 925,
-  "city:Bremen": 418,
-  "city:Dresden": 405,
-  "city:Hannover": 411,
-  "city:Nürnberg": 369,
-  "anerkennung": 1183
+  "all": 23197,
+  "city:Berlin": 1207,
+  "city:Hamburg": 782,
+  "city:München": 453,
+  "city:Köln": 648,
+  "city:Frankfurt am Main": 489,
+  "city:Stuttgart": 517,
+  "city:Düsseldorf": 853,
+  "city:Leipzig": 338,
+  "city:Dortmund": 793,
+  "city:Essen": 926,
+  "city:Bremen": 412,
+  "city:Dresden": 408,
+  "city:Hannover": 410,
+  "city:Nürnberg": 375,
+  "anerkennung": 1181
  },
  "regions": [
   {
    "region": "NORDRHEIN_WESTFALEN",
-   "n": 225
+   "n": 226
   },
   {
    "region": "BADEN_WUERTTEMBERG",
-   "n": 146
+   "n": 145
   },
   {
    "region": "NIEDERSACHSEN",
-   "n": 136
+   "n": 137
   },
   {
    "region": "BAYERN",
-   "n": 128
+   "n": 127
   },
   {
    "region": "HESSEN",
-   "n": 92
+   "n": 91
   },
   {
    "region": "SACHSEN",
@@ -55,11 +55,11 @@
   },
   {
    "region": "BERLIN",
-   "n": 58
+   "n": 57
   },
   {
    "region": "BRANDENBURG",
-   "n": 55
+   "n": 54
   },
   {
    "region": "RHEINLAND_PFALZ",
@@ -70,11 +70,11 @@
    "n": 51
   },
   {
-   "region": "SACHSEN_ANHALT",
+   "region": "THUERINGEN",
    "n": 37
   },
   {
-   "region": "THUERINGEN",
+   "region": "SACHSEN_ANHALT",
    "n": 37
   },
   {
@@ -94,7 +94,7 @@
    "n": 4
   }
  ],
- "newToday": 18,
+ "newToday": 9,
  "history": [
   {
    "day": "2026-11-23",
@@ -354,6 +354,13 @@
    "anerkennung": 1183,
    "active": 1183,
    "new": 18
+  },
+  {
+   "day": "2026-12-30",
+   "all": 23197,
+   "anerkennung": 1181,
+   "active": 1180,
+   "new": 9
   }
  ]
 }
