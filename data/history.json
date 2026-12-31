@@ -264,5 +264,12 @@
   "anerkennung": 1181,
   "active": 1180,
   "new": 9
+ },
+ {
+  "day": "2026-12-31",
+  "all": 23020,
+  "anerkennung": 1190,
+  "active": 1190,
+  "new": 18
  }
 ]
