@@ -271,5 +271,12 @@
   "anerkennung": 1190,
   "active": 1190,
   "new": 18
+ },
+ {
+  "day": "2027-01-01",
+  "all": 22400,
+  "anerkennung": 1163,
+  "active": 1161,
+  "new": 25
  }
 ]
